@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>造梦西游：无双 · 新手防劝退与资源规划指南</title>
+<style>
+  :root{
+    --ink:#2b2118; --ink-soft:#5b4b3c; --paper:#fffdf7; --paper-2:#fff8ea;
+    --line:#e8dcc4; --red:#b8342a; --red-soft:#fbe9e6; --gold:#b8862f;
+    --gold-soft:#fdf3dc; --green:#3f7d55; --green-soft:#eaf4ed;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+    line-height:1.75;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px 80px}
+  header{padding:52px 0 34px;text-align:center;border-bottom:2px solid var(--line)}
+  .eyebrow{display:inline-block;font-size:13px;letter-spacing:.25em;color:var(--gold);
+    border:1px solid var(--gold);border-radius:99px;padding:4px 16px;margin-bottom:18px}
+  h1{font-size:33px;line-height:1.35;margin:0 0 14px;color:var(--red);letter-spacing:.02em}
+  .sub{color:var(--ink-soft);font-size:16px;margin:0 auto;max-width:620px}
+  .tags{margin-top:20px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+  .tag{background:var(--paper-2);border:1px solid var(--line);border-radius:6px;
+    padding:4px 12px;font-size:13px;color:var(--ink-soft)}
+  .lead{margin:30px 0 10px;background:var(--gold-soft);border-left:4px solid var(--gold);
+    padding:18px 22px;border-radius:0 10px 10px 0;font-size:15px;color:var(--ink-soft)}
+  .lead b{color:var(--ink)}
+  section{margin-top:46px}
+  .sec-title{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+  .sec-num{background:var(--red);color:#fff;font-size:14px;font-weight:700;
+    width:34px;height:34px;border-radius:8px;display:flex;align-items:center;justify-content:center;flex:none}
+  h2{font-size:23px;margin:0;color:var(--ink)}
+  .sec-desc{color:var(--ink-soft);font-size:14px;margin:0 0 22px 46px}
+  .pit{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;
+    padding:20px 24px;margin-bottom:16px}
+  .pit h3{margin:0 0 8px;font-size:18px;color:var(--red)}
+  .badge{display:inline-block;background:var(--red-soft);color:var(--red);
+    font-size:12px;border-radius:4px;padding:2px 8px;margin-right:8px;vertical-align:middle}
+  .pit p{margin:6px 0;font-size:15px}
+  .case{background:#fff;border:1px dashed var(--gold);border-radius:8px;
+    padding:12px 14px;margin-top:12px;font-size:14px;color:var(--ink-soft)}
+  .case b{color:var(--gold)}
+  .fix{margin-top:10px;font-size:14px;color:var(--green)}
+  .fix b{color:var(--green)}
+  table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;
+    box-shadow:0 1px 3px rgba(0,0,0,.04);font-size:14.5px}
+  th{background:var(--red);color:#fff;text-align:left;padding:13px 16px;font-weight:600}
+  td{padding:13px 16px;border-top:1px solid var(--line);vertical-align:top}
+  tr:nth-child(even) td{background:#fffcf5}
+  td:first-child{font-weight:700;color:var(--red);white-space:nowrap;width:110px}
+  .no{color:var(--red);font-weight:600}
+  .yes{color:var(--green);font-weight:600}
+  .stage{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;
+    padding:18px 22px;margin-bottom:14px}
+  .stage h3{margin:0 0 10px;font-size:17px;color:var(--gold)}
+  .stage ul{margin:0;padding-left:20px}
+  .stage li{margin:6px 0;font-size:15px}
+  .sos{background:var(--green-soft);border:1px solid #cfe3d5;border-radius:12px;padding:18px 22px;margin-top:18px}
+  .sos h3{margin:0 0 10px;color:var(--green);font-size:17px}
+  .sos ol{margin:0;padding-left:20px}
+  .sos li{margin:6px 0;font-size:15px}
+  .appendix{margin-top:56px;border-top:2px solid var(--line);padding-top:10px}
+  .appendix h2{font-size:20px;color:var(--ink-soft);margin-top:30px}
+  .src{font-size:13.5px}
+  .src td:first-child{color:var(--ink-soft);white-space:normal;width:auto;font-weight:600}
+  .src a{color:var(--gold);text-decoration:none;word-break:break-all}
+  .note{font-size:13px;color:var(--ink-soft);background:#f6f2e9;border-radius:8px;padding:14px 18px;margin-top:24px}
+  footer{text-align:center;color:var(--ink-soft);font-size:13px;margin-top:50px;padding-top:24px;border-top:1px solid var(--line)}
+  @media(max-width:600px){h1{font-size:26px}.sec-desc{margin-left:0}table{font-size:13px}td,th{padding:10px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="eyebrow">造 梦 西 游 · 无 双 专 版</span>
+    <h1>《造梦西游：无双》<br>新手防劝退与资源规划指南</h1>
+    <p class="sub">专为零氪与微氪玩家编写。针对无双的宠物捕捉、法宝五行、修心、装备与坐骑系统，讲清楚前期资源该往哪里投、哪些坑不要踩、卡关了去哪刷。</p>
+    <div class="tags">
+      <span class="tag">零氪 / 微氪</span><span class="tag">前 20 级</span>
+      <span class="tag">宠物捕捉</span><span class="tag">资源规划</span><span class="tag">卡关急救</span>
+    </div>
+  </header>
+
+  <div class="lead">
+    <b>写这份指南的原因：</b>小黑盒上一位老玩家在测评里写道：「玩一个游戏因为没有指引和攻略，你只能去另一款游戏查找攻略，目前这个游戏就是。」无双的系统多、道具来源不写明，新手很容易把资源砸错地方。这份指南只回答三个问题：哪三个坑不能踩、金币/灵魂/元宝怎么排优先级、前 20 级卡住了怎么办。所有结论均标注出处。
+  </div>
+
+  <!-- 第一部分 -->
+  <section>
+    <div class="sec-title"><span class="sec-num">一</span><h2>新手最常见的 3 个大坑</h2></div>
+    <p class="sec-desc">每条按「表现—玩家原话—正确做法」三段写，所有原话均来自小黑盒真实评论或公开攻略。</p>
+
+    <div class="pit">
+      <h3><span class="badge">坑 1</span>把元宝花在外观和抽卡上，而不是宠物与关键道具</h3>
+      <p><b>表现：</b>前期把元宝用在时装、随机抽卡或平均培养多只宠物上，战力看起来涨了，实际推图和打 BOSS 时输出不足。无双是数值驱动的游戏，资源分散等于战斗力原地踏步。</p>
+      <div class="case"><b>玩家原话（小黑盒 · 无双深度测评）：</b>「既保留了数值游戏和刷子游戏的弊端，又去除了氪金能够起到的减负作用……不刷你又打不过去，只有无奈的回头刷装备刷材料。」资源投错地方时，零氪比微氪更难受。</div>
+      <div class="case"><b>出处：</b>小黑盒「鼠鼠我呀又来冲浪了」《造梦老玩家无双深度玩家全面测评新作》；机制建议参考 B 站「道上灵桃」《造梦无双1-60级萌新指南》（2025-05-07）。</div>
+      <div class="fix"><b>正确做法：</b>元宝优先用于收服宠物所需的铃铛（白色小金铃开局、实名认证领取蓝色白玉金铃）、关键养成材料与月卡；时装属于外观向内容，前期不投入。</div>
+    </div>
+
+    <div class="pit">
+      <h3><span class="badge">坑 2</span>把系统送的初始宠当主力培养，错过真正好用的宠物</h3>
+      <p><b>表现：</b>新手教程引导抓火火猴，很多玩家就一路把它练到底。但火火猴只是过渡宠，无双中后期推图主要靠宠物带人物过关。把技能和养成材料全砸在初始宠上，后期要重头再来。</p>
+      <div class="case"><b>玩家原话（小黑盒 · 无双深度测评）：</b>「开启宠物系统会指引我们抓一只火猴，但是火猴其实强度一般，这个游戏又叫宠物无双，刚开始不是特别明显，但是到后面大部分时候都靠宠物带人物过关。而三大常驻宠物火猴、蛇、紫鼠中，目前紫鼠是最好的，所以我想一开始就应该抓一只紫鼠培养。」</div>
+      <div class="case"><b>攻略佐证：</b>B 站萌新指南给出的路线一致——开局第一只火火猴用白色小金铃，之后去神兽森林地穴区域抓吱吱鼠（俗称紫鼠），建议风沙天气去，用实名认证获取的蓝色白玉金铃。</div>
+      <div class="fix"><b>正确做法：</b>火火猴只做过渡，尽快抓吱吱鼠（紫鼠）作为主力。宠物前期潜能优先攻击、暴击、穿透，其次减伤与生命；技能残页前期不缺，直接拉满。宠物星级决定资质上限，抓到一星可通过转生升星，不必强求一次到位。</div>
+    </div>
+
+    <div class="pit">
+      <h3><span class="badge">坑 3</span>盲目刷图找道具，不看掉落来源和版本说明</h3>
+      <p><b>表现：</b>无双的捕捉道具不写来源，宠物系统也不解释道具分布。新手在错误的地图里反复刷半天，时间和体力全部浪费。另一类常见情况是照着 OL 或造梦4 的攻略玩无双，版本不对应，越玩越乱。</p>
+      <div class="case"><b>玩家原话（小黑盒 · 无双深度测评）：</b>「我认定抓宠物的道具会在神兽森林掉落，于是我开始了几十年丈的刷道具之旅……这种神奇的分布方法，加上道具没有图鉴，介绍没有来源，以至于我刷了半天。」同一帖还提到：「很多东西不用鼠标不行」「手柄似乎无法使用」等教程未说明的问题。</div>
+      <div class="case"><b>正确掉落来源：</b>抓火火猴用小香蕉——桃花源、水帘洞击杀投掷香蕉的怪物；抓灵木蛇用小螃蟹——浅岸、潜龙渊的螃蟹怪；抓吱吱鼠用小番薯——芭蕉洞、七星洞的钻地怪物。道具不在神兽森林里刷。</div>
+      <div class="fix"><b>正确做法：</b>动手前先查道具掉落与版本对应。进神兽森林前备好地煞葫芦和对应收服道具，别带着已有宠物进场（宠物会把目标打死）。遇到教程没讲清楚的系统，先看攻略再投入资源。</div>
+    </div>
+  </section>
+
+  <!-- 第二部分 -->
+  <section>
+    <div class="sec-title"><span class="sec-num">二</span><h2>前期资源优先级表</h2></div>
+    <p class="sec-desc">金币、灵魂、元宝三类资源，分别列出「优先投什么」和「绝对不要投什么」。按无双系统整理，可直接照着花。</p>
+    <table>
+      <thead>
+        <tr><th>资源</th><th>优先买 / 投什么</th><th>绝对不要买 / 投什么</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>金币</td>
+          <td><span class="yes">装备强化</span>（优先武器、护手、戒指、头盔）；装备打造与重铸的材料；宝石镶嵌（攻击、暴击、命中、回魔）</td>
+          <td><span class="no">平均强化全身装备</span>；给过渡装反复打造；洗炼未重铸的装备；囤着不花</td>
+        </tr>
+        <tr>
+          <td>灵魂</td>
+          <td><span class="yes">修心点满</span>（前期消耗少）；主动技能与宠物技能升级；装备传承（省灵魂）</td>
+          <td><span class="no">炼体系统</span>（前期不推荐，所需地藏灵瓶来源有限）；冷门技能；平均分配给多只宠物</td>
+        </tr>
+        <tr>
+          <td>元宝</td>
+          <td><span class="yes">白玉金铃</span>（实名认证可免费领，优先用于吱吱鼠）；关键捕捉道具与养成材料；月卡</td>
+          <td><span class="no">时装与外观</span>；随机抽卡；用元宝大量买潜能残页（前期活动会送）；重复洗练宠物资质</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="note">依据：B 站《造梦无双1-60级萌新指南》——「修心前期灵魂消耗少，点满」「装备强化优先武器、护手、戒指、头盔」「宝石优先攻击、暴击、命中、回魔」「炼体系统不推荐前期搞」；小黑盒玩家评论与宠物捕捉道具资料。</p>
+  </section>
+
+  <!-- 第三部分 -->
+  <section>
+    <div class="sec-title"><span class="sec-num">三</span><h2>卡关急救包（前 20 级）</h2></div>
+    <p class="sec-desc">按无双的前期解锁节奏整理，卡住时对照处理，不写 20 级以后的内容。</p>
+
+    <div class="stage">
+      <h3>开局–10 级 · 修心与宠物起步</h3>
+      <ul>
+        <li><b>修心优先点满：</b>前期灵魂消耗少，收益直接，不要留着。</li>
+        <li><b>第一只宠物：</b>跟着新手引导抓火火猴，用白色小金铃收服；它只做过渡，别投入大量养成材料。</li>
+        <li><b>法宝五行：</b>金加攻击、木减冷却、水加魔法、火加生命、土加防御。莲花、蓝瓶、毒伞必须带木。法宝成长率越高基础属性越高，升级道具在罗汉堂获取。</li>
+      </ul>
+    </div>
+
+    <div class="stage">
+      <h3>10–15 级 · 换主力宠、补装备</h3>
+      <ul>
+        <li><b>换紫鼠：</b>去花果山主城找 NPC 公冶灵儿进入神兽森林，在地穴区域抓吱吱鼠（俗称紫鼠），建议风沙天气去，用实名认证领取的蓝色白玉金铃，收服道具小番薯来自芭蕉洞、七星洞的钻地怪。</li>
+        <li><b>宠物养成：</b>潜能先升攻击、暴击、穿透，其次减伤与生命；技能残页前期不缺，直接拉满；强化石在葬灵洞获取，用于提升宠物装备。</li>
+        <li><b>装备：</b>强化优先武器、护手、戒指、头盔；宝石镶攻击、暴击、命中、回魔，从噩梦关卡或历练福利获取。</li>
+      </ul>
+    </div>
+
+    <div class="stage">
+      <h3>15–20 级 · 补足体系、开始组队</h3>
+      <ul>
+        <li><b>尽早加入联盟：</b>联盟商店是扫荡券来源之一，坐骑升星材料、坐骑装备（打凶兽分身）都依赖联盟。</li>
+        <li><b>找师傅：</b>成为内门弟子后可做师门任务拿青玉，兑换扫荡券等减负资源；每天可免费请师傅带本一次。混元珠每周可领 21 个，能增加通关奖励次数。</li>
+        <li><b>坐骑：</b>前期只能白嫖海马和地狱马；坐骑装备用骑宠石强化，对战力加成高，但不必在 20 级前投入过多。</li>
+        <li><b>别碰的：</b>神骑速运是坐牢关卡，萌新不推荐打；炼体系统前期不推荐搞。</li>
+      </ul>
+    </div>
+
+    <div class="sos">
+      <h3>卡关时的四步急救</h3>
+      <ol>
+        <li><b>先核对版本：</b>确认你看的是无双攻略，不是 OL 或造梦4。版本不对，照着做只会更卡。</li>
+        <li><b>把资源集中到输出：</b>武器、护手、戒指、头盔优先强化；宝石镶攻击、暴击、命中、回魔；宠物潜能先攻击暴击穿透。别平均分配。</li>
+        <li><b>回头补宠物与修心：</b>打不过往往是宠物没跟上。检查主力宠是否已换成紫鼠、技能是否拉满、修心是否点满，再回头刷一次装备强化材料。</li>
+        <li><b>借力减负系统：</b>加联盟找大佬带凶兽分身，拜师完成师门任务换扫荡券，用混元珠增加奖励次数。单人硬刷是最后选项，不是第一选项。</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 附录 -->
+  <div class="appendix">
+    <h2>附录 A · 真实玩家痛点与出处（10 条）</h2>
+    <p class="sec-desc" style="margin-left:0">完整的逐条整理（含截图编号、版本标注、处理结论）见配套文件《真实素材痛点调研.html》。此处列出与本文直接相关的条目。</p>
+    <table class="src">
+      <thead><tr><th style="width:34px">#</th><th>来源</th><th>玩家原话 / 事实</th><th style="width:60px">用于</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>小黑盒 · 玩家25170443<br>《DLC别填数值了》</td><td>「正常人要刷九把才能出一个紫色装备是何意味」「噩梦牛魔……战斗力飙到五万多，一般新手三万就过普通牛魔了吧」</td><td>已知问题</td></tr>
+        <tr><td>2</td><td>小黑盒 · 鼠鼠我呀又来冲浪了</td><td>「既保留了数值游戏和刷子游戏的弊端，又去除了氪金能够起到的减负作用」「不刷你又打不过去……只有无奈的回头刷装备刷材料」</td><td>坑 1</td></tr>
+        <tr><td>3</td><td>小黑盒 · 同上</td><td>「因为没有指引和攻略，你只能去另一款游戏查找攻略……隐藏关不是误打误撞或者去查网游，大部分人不知道怎么进怎么打」</td><td>开篇</td></tr>
+        <tr><td>4</td><td>小黑盒 · 同上</td><td>「火猴其实强度一般……三大常驻宠物火猴、蛇、紫鼠中，目前紫鼠是最好的」</td><td>坑 2</td></tr>
+        <tr><td>5</td><td>小黑盒 · 同上</td><td>「道具没有图鉴，介绍没有来源，以至于我刷了半天」「捕捉后养成需要花很多材料……获得不确定的养成产物」</td><td>坑 3</td></tr>
+        <tr><td>6</td><td>小黑盒 · 摸鱼快乐小倩<br>《造梦无双宠物攻略》（669 赞）</td><td>「肝了好久通关了，给刚入坑的xdm来点干货。首先现版本宠物有三种，1.火火猴」——宠物选择是新手最高频议题</td><td>坑 2</td></tr>
+        <tr><td>7</td><td>小黑盒 · 心雨宇<br>《造梦无双初体验报告》</td><td>「ui很简陋，配音也很差」「所有技能都没有冷却，只有最关键的烈焰闪有冷却」</td><td>已知问题</td></tr>
+        <tr><td>8</td><td>B 站 · 道上灵桃<br>《造梦无双1-60级萌新指南》</td><td>修心点满；火火猴→吱吱鼠路线；白玉金铃；装备与宝石优先级；炼体前期不推荐</td><td>表 / 急救包</td></tr>
+        <tr><td>9</td><td>宠物捕捉道具资料</td><td>小香蕉→桃花源/水帘洞；小螃蟹→浅岸/潜龙渊；小番薯→芭蕉洞/七星洞</td><td>坑 3</td></tr>
+        <tr><td>10</td><td>腾讯文档 ·《OL详解-造梦百科》</td><td>玩家自维护的免费百科，目录含三界导航（萌新攻略）等章节。注：此为 OL 版本资料，无双玩法请以本文为准。</td><td>资料来源</td></tr>
+      </tbody>
+    </table>
+
+    <h2>附录 B · 资料来源链接</h2>
+    <table class="src">
+      <tbody>
+        <tr><td>B 站 · 1-60级萌新指南</td><td><a href="https://m.bilibili.com/opus/1064270502041747489">https://m.bilibili.com/opus/1064270502041747489</a></td></tr>
+        <tr><td>宠物捕捉方式（战下载）</td><td><a href="https://m.zhange8.com/news/60568.html">https://m.zhange8.com/news/60568.html</a></td></tr>
+        <tr><td>二星宠物与白玉铃铛</td><td><a href="https://www.downjiu.com/news/9505.html">https://www.downjiu.com/news/9505.html</a></td></tr>
+        <tr><td>捕捉道具获得途径</td><td><a href="https://m.485.net/news/57825.html">https://m.485.net/news/57825.html</a></td></tr>
+        <tr><td>OL 详解 · 造梦百科</td><td><a href="https://docs.qq.com/aio/DSkhDbmZ4VVBqVUJs">https://docs.qq.com/aio/DSkhDbmZ4VVBqVUJs</a></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">说明：本文基于玩家公开评论与攻略整理，未覆盖所有版本改动。造梦无双不同版本（手游版、端游 / Steam 版、测试新作）在付费结构与开放内容上存在差异，请以你实际游玩的版本为准。文中涉及的具体数值与掉落来自上述来源，非官方说明。本文不构成充值建议。</p>
+  </div>
+
+  <footer>《造梦西游：无双》新手防劝退与资源规划指南 · 整理于 2026-12-04</footer>
+</div>
+</body>
+</html>

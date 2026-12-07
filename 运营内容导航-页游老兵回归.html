@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>造梦西游：无双 · 页游老兵回归内容导航</title>
+<style>
+  :root{
+    --ink:#2b2118;--soft:#6a5a49;--paper:#fffdf7;--card:#fff;--line:#e8dcc4;
+    --red:#b8342a;--redbg:#fbe9e6;--gold:#b8862f;--goldbg:#fdf3dc;
+    --green:#3f7d55;--greenbg:#eaf4ed;--blue:#2f6b8a;--bluebg:#e8f2f7;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.72}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px 80px}
+  header{padding:44px 0 22px;text-align:center;border-bottom:2px solid var(--line)}
+  .kicker{display:inline-block;font-size:12px;letter-spacing:.18em;color:var(--gold);
+    border:1px solid var(--gold);border-radius:99px;padding:3px 14px;margin-bottom:12px}
+  h1{font-size:29px;margin:0 0 8px;color:var(--red)}
+  .sub{color:var(--soft);font-size:15px;margin:0}
+  .meta{margin-top:16px;font-size:13px;color:var(--soft)}
+  .meta span{margin:0 7px}
+
+  .notice{background:var(--goldbg);border-left:4px solid var(--gold);border-radius:0 8px 8px 0;
+    padding:14px 18px;margin:22px 0;font-size:14.5px}
+  .notice b{color:var(--red)}
+
+  nav{background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:16px 22px;margin:20px 0}
+  nav b{font-size:13px;color:var(--gold);letter-spacing:.1em}
+  nav .links{margin-top:9px;display:flex;gap:9px;flex-wrap:wrap}
+  nav a{font-size:14px;color:var(--soft);background:var(--goldbg);border:1px solid var(--line);
+    border-radius:99px;padding:5px 13px;text-decoration:none}
+  nav a:hover{color:var(--red);border-color:var(--red)}
+
+  section{padding-top:32px;scroll-margin-top:10px}
+  h2{font-size:21px;color:var(--red);margin:0 0 4px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+  h2 small{font-size:13px;color:var(--soft);font-weight:400;margin-left:8px}
+  .lead{font-size:14px;color:var(--soft);margin:10px 0 16px}
+
+  .post{background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:18px 22px;margin-bottom:14px}
+  .post .top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap}
+  .post .ttl{font-size:16px;font-weight:700;color:var(--ink);margin:0}
+  .post .author{font-size:13px;color:var(--soft);margin:5px 0 0}
+  .heat{font-size:12px;color:var(--gold);background:var(--goldbg);border-radius:6px;
+    padding:3px 9px;white-space:nowrap}
+  .pick{background:var(--greenbg);border-left:4px solid var(--green);border-radius:0 8px 8px 0;
+    padding:11px 14px;margin:13px 0;font-size:14.5px;color:#204f34}
+  .pick b{color:#123a24}
+  .kv{font-size:14px;color:var(--soft);margin:7px 0}
+  .kv b{color:var(--ink)}
+  .why{font-size:13.5px;color:var(--soft);background:var(--bluebg);border-radius:6px;
+    padding:9px 12px;margin-top:11px}
+  .why b{color:var(--blue)}
+  .src{margin-top:12px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .src a{font-size:13px;color:var(--red);text-decoration:none;border-bottom:1px dashed var(--red)}
+  .src .tag{font-size:12px;color:var(--soft);background:var(--goldbg);border-radius:5px;padding:2px 8px}
+  .shot{font-size:13px;color:var(--soft);margin:10px 0 0}
+  .shot b{color:var(--gold)}
+
+  table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--card);
+    border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:13.5px}
+  th{background:var(--goldbg);text-align:left;padding:10px 12px;font-size:13px;
+    border-bottom:1px solid var(--line)}
+  td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--soft)}
+  tr:last-child td{border-bottom:none}
+  td b{color:var(--ink)}
+  td a{color:var(--red);text-decoration:none}
+
+  .log{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px}
+  .log div{font-size:13.5px;color:var(--soft);margin:5px 0}
+  .log b{color:var(--gold)}
+  .foot{text-align:center;color:var(--soft);font-size:13px;margin-top:40px;
+    padding-top:20px;border-top:1px solid var(--line);line-height:1.9}
+  @media(max-width:600px){h1{font-size:23px}.post{padding:15px 16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">内 容 导 航 · 非 攻 略 原 创</div>
+  <h1>造梦西游：无双 · 页游老兵回归内容导航</h1>
+  <p class="sub">玩家已经写好的内容，我按场景收拢、标好出处，让你少走弯路。</p>
+  <div class="meta"><span>整理 v1.0</span>·<span>2026-12-04</span>·<span>持续更新</span></div>
+</header>
+
+<div class="notice">
+  <b>这份东西是什么：</b>它不生产攻略，也不和原帖比高低。所有正文内容、数值、截图均来自下方标注的玩家原帖，版权归原作者；我做的是<b>筛选、分类、提炼和指路</b>——把散落在小黑盒、B站、腾讯文档里的内容，按"你现在遇到的问题"重新排一遍。想深入看，点链接去原帖，给原作者点赞。
+</div>
+
+<nav>
+  <b>按 你 现 在 的 问 题 跳 转</b>
+  <div class="links">
+    <a href="#s1">还在犹豫要不要回来</a>
+    <a href="#s2">上手第一步抓什么宠</a>
+    <a href="#s3">卡关 / 隐藏关进不去</a>
+    <a href="#s4">想系统查资料</a>
+    <a href="#s5">全部来源索引</a>
+    <a href="#s6">更新日志</a>
+  </div>
+</nav>
+
+<section id="s1">
+  <h2>一、还在犹豫要不要回来 <small>先看测评，再决定花不花时间</small></h2>
+  <p class="lead">你不是零基础，所以不用看"这游戏是什么"，先看"它改了什么、值不值"。这几篇都是老玩家视角，正好替你做了判断。</p>
+
+  <div class="post">
+    <div class="top">
+      <div><p class="ttl">造梦老玩家无双深度玩家全面测评新作</p>
+        <p class="author">作者：鼠鼠我呀又来冲浪了 · 小黑盒</p></div>
+      <span class="heat">深度长评</span>
+    </div>
+    <div class="pick"><b>一句话提炼：</b>它是刷子游戏，不刷打不过；游戏内没指引，道具和隐藏关要去别的游戏查攻略；系统引导抓的火猴强度一般，三只常驻里紫鼠最好。</div>
+    <p class="kv"><b>关键原话：</b>「目前这个游戏就是，我得去网游找攻略才行，包括一些道具和隐藏。」「火猴其实强度一般……三大常驻宠物火猴、蛇、紫鼠中，目前紫鼠是最好的。」</p>
+    <p class="kv"><b>为什么给页游老兵看：</b>它拿这版和"造二"直接对比，说「造二的图应附带幻境去刷灵丹，坐骑和宠物的培养也缺少很多」——_old 记忆里有的东西，这里没有，先看清楚再回来。</p>
+    <div class="src"><span class="tag">测评</span><span class="tag">版本差异</span><span class="tag">必看</span><span>原帖：小黑盒搜索标题可达</span></div>
+  </div>
+
+  <div class="post">
+    <div class="top">
+      <div><p class="ttl">真悔改还是买情怀？造梦无双初体验报告</p>
+        <p class="author">作者：心雨宇 · 小黑盒</p></div>
+      <span class="heat">初体验</span>
+    </div>
+    <div class="pick"><b>一句话提炼：</b>免费、不逼氪是好评点；UI 简陋、配音差、手感慢、除烈焰闪外技能全无冷却，是老兵最容易不适应的一处。</div>
+    <p class="kv"><b>关键原话：</b>「所有技能都没有冷却，只有最关键的烈焰闪有冷却。」</p>
+    <p class="kv"><b>为什么给页游老兵看：</b>你记得的连招节奏在这版不成立——技能没 CD 意味着输出窗口要自己找，不是按循环丢技能。</p>
+    <div class="src"><span class="tag">体验</span><span class="tag">手感差异</span><span>原帖：小黑盒搜索标题可达</span></div>
+  </div>
+
+  <div class="post">
+    <div class="top">
+      <div><p class="ttl">DLC 别填数值了（及评论区）</p>
+        <p class="author">作者：玩家25170443 · 小黑盒</p></div>
+      <span class="heat">争议帖</span>
+    </div>
+    <div class="pick"><b>一句话提炼：</b>爆率和数值是差评集中点——第二章正常要刷九把才出一个紫装；噩梦牛魔战力飙到五万多，新手三万过普通牛魔。</div>
+    <p class="kv"><b>关键原话：</b>「第二章就原形毕露了，正常人要刷九把才能出一个紫色装备是何意味。」</p>
+    <p class="kv"><b>为什么给页游老兵看：</b>它如实呈现了分歧——有人觉得"刷九把出一紫"太肝，也有评测说"几小时通关"。两边都别全信，回来自己验证。</p>
+    <div class="src"><span class="tag">数值</span><span class="tag">口碑分歧</span><span>原帖：小黑盒搜索标题可达</span></div>
+  </div>
+</section>
+
+<section id="s2">
+  <h2>二、上手第一步：抓什么宠 <small>全板块热度最高的问题</small></h2>
+  <p class="lead">这是你截图里最集中的痛点，也是小黑盒上收藏最高的内容类型。下面这篇直接采用它的原文和截图要点——我只做摘取，攻略归原作者。</p>
+
+  <div class="post">
+    <div class="top">
+      <div><p class="ttl">造梦无双宠物攻略</p>
+        <p class="author">作者：摸鱼快乐小倩 · 小黑盒 · 2025-08-16</p></div>
+      <span class="heat">669 赞 · 576 收藏 · 212 评论</span>
+    </div>
+    <div class="pick"><b>一句话提炼：</b>版本宠物有三种；帖子用游戏内截图给出了火火猴的属性面板、捕捉地点、收服道具和道具掉落怪物——是"怎么抓"这一步目前最完整的图文帖。</div>
+    <p class="shot"><b>原文截图要点（直接采用，未改写）：</b></p>
+    <p class="kv">· 火火猴面板：25 级，宠物战力 16913，攻击 354，生命 7945，暴击 132，闪避 131；力量资质 276/325，体质 312/385，气运 194/350，敏捷 171/330。</p>
+    <p class="kv">· 捕捉地点：神兽森林的树上，原文注明「树的左右都可能会有」。</p>
+    <p class="kv">· 收服道具：小香蕉，道具说明为「收服地煞葫芦中火火猴的道具」，出售价格 75 灵魂。</p>
+    <p class="kv">· 道具来源：原帖配怪物图说明「收服道具掉落自下面图片中的怪物」。</p>
+    <div class="why"><b>提炼者补一句（标注来源，不混同原帖）：</b>这篇讲的是<b>火火猴怎么抓</b>；而上面那篇深度测评说的是<b>火猴强度一般、紫鼠最好</b>。两篇合起来才是完整决策——先看测评定"抓哪只"，再看这篇解决"怎么抓"。<b>这是本导航的价值：替你把两篇对上了。</b></div>
+    <div class="src"><span class="tag">宠物</span><span class="tag">高收藏</span>
+      <a href="https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?h_camp=link&h_session_id=75VGwsJIoUsrUE61&h_src=YXBwX3NoYXJl&link_id=8bc970b47644&new_post_share_style_v2=1" target="_blank">打开原帖 ↗</a>
+    </div>
+  </div>
+
+  <div class="post">
+    <div class="top">
+      <div><p class="ttl">深度测评里的那条关键结论</p>
+        <p class="author">来源：鼠鼠我呀又来冲浪了《全面测评》（同一原帖，拆到本节便于决策）</p></div>
+      <span class="heat">决策依据</span>
+    </div>
+    <div class="pick"><b>提炼：</b>「三大常驻宠物火猴、蛇、紫鼠中，目前紫鼠是最好的，所以我想一开始就应该抓一只紫鼠培养。」另有玩家补充「想养老鼠还必须打到火焰山关卡才行，前面只能养别的。」</div>
+    <p class="kv"><b>怎么用：</b>先把火猴当过渡，推到火焰山后抓紫鼠换主力。这条回答的是"该抓哪只"，上面那篇回答的是"怎么抓"。</p>
+    <div class="src"><span class="tag">决策</span><span class="tag">紫鼠</span><span>原帖：小黑盒搜索标题可达</span></div>
+  </div>
+</section>
+
+<section id="s3">
+  <h2>三、卡关 / 隐藏关进不去 <small>遇到问题才来查，直接给答案</small></h2>
+  <p class="lead">这一节对应那句玩家原话：「隐藏关不是误打误撞或者去查网游，大部分人不知道怎么进」。下面都是别人已经实测过的，直接指路。</p>
+
+  <div class="post">
+    <div class="top">
+      <div><p class="ttl">造梦无双 1-60 级萌新指南</p>
+        <p class="author">来源：B 站攻略帖</p></div>
+      <span class="heat">流程攻略</span>
+    </div>
+    <div class="pick"><b>提炼：</b>前期的修心、法宝、宠物、装备强化顺序都有成体系的图文说明，适合"我已经上手了，但不知道下一步该干嘛"的时候按图索骥。</div>
+    <p class="kv"><b>为什么给页游老兵看：</b>你知道该练级，但这版等级有上限，所以"下一步该干嘛"要按配置而不是按等级——这份指南覆盖的就是配置。</p>
+    <div class="src"><span class="tag">流程</span><span class="tag">前中期</span>
+      <a href="https://m.bilibili.com/opus/1064270502041747489" target="_blank">打开原帖 ↗</a>
+    </div>
+  </div>
+
+  <div class="post">
+    <div class="top">
+      <div><p class="ttl">Steam 版隐藏关位置（实测）</p>
+        <p class="author">来源：17173 Steam 版攻略整理</p></div>
+      <span class="heat">实测</span>
+    </div>
+    <div class="pick"><b>提炼：</b>三个隐藏关——水帘洞第三景跟箱子往下跳／潜龙渊第二景打章鱼触手／赤云颠打爱心（戒指回血回蓝）。按键指令取消了，全改成场景交互。</div>
+    <p class="kv"><b>为什么给页游老兵看：</b>你记得的"水帘洞按 S+K 进水晶宫"是旧版本，这版按了没反应；判断标准改成"场景里长得像装饰、但能被攻击命中的东西，就是入口"。</p>
+    <div class="src"><span class="tag">隐藏关</span><span class="tag">旧经验失效</span><span>原帖：17173 / 小黑盒搜索"造梦无双 隐藏关"</span></div>
+  </div>
+</section>
+
+<section id="s4">
+  <h2>四、想系统查资料 <small>别人已经做完了，不必重做</small></h2>
+
+  <div class="post">
+    <div class="top">
+      <div><p class="ttl">OL 详解 · 造梦百科</p>
+        <p class="author">来源：玩家自维护腾讯文档 · 约 11.7 万字</p></div>
+      <span class="heat">免费公开</span>
+    </div>
+    <div class="pick"><b>提炼：</b>二次增伤公式、混沌压制分级、宠物合成概率、梵天塔低战打法等都有实测数据并标注作者与更新时间，设有「三界导航（萌新攻略）」「真灵与宠物」「装备与阶段相关」等章节。</div>
+    <p class="kv"><b>注意版本：</b>这是 <b>OL 专版</b>，里面的战力门槛、化身、混沌压制等对无双端游不适用。跨版本看思路可以，照搬数值不行。</p>
+    <div class="why"><b>提炼者说明：</b>这份百科已经是"资料层"的天花板，本导航不重复它——只把它放在"想深挖时去哪查"这一格。它也是本导航判断"内容层已饱和"的依据。</div>
+    <div class="src"><span class="tag">百科</span><span class="tag">OL 专版</span>
+      <a href="https://docs.qq.com/aio/DSkhDbmZ4VVBqVUJs" target="_blank">打开百科 ↗</a>
+    </div>
+  </div>
+</section>
+
+<section id="s5">
+  <h2>五、全部来源索引 <small>一条都不漏，全部可追溯</small></h2>
+  <table>
+    <thead><tr><th style="width:44px">编号</th><th>内容</th><th>作者 / 平台</th><th>服务的问题</th><th>链接</th></tr></thead>
+    <tbody>
+      <tr><td><b>S1</b></td><td>DLC 别填数值了 + 评论</td><td>玩家25170443 · 小黑盒</td><td>要不要回来 / 数值劝退</td><td>站内搜索标题</td></tr>
+      <tr><td><b>S2</b></td><td>老玩家深度全面测评</td><td>鼠鼠我呀又来冲浪了 · 小黑盒</td><td>版本差异 / 抓哪只宠</td><td>站内搜索标题</td></tr>
+      <tr><td><b>S3</b></td><td>造梦无双宠物攻略</td><td>摸鱼快乐小倩 · 小黑盒</td><td>火火猴怎么抓 / 道具来源</td><td><a href="https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?h_camp=link&h_session_id=75VGwsJIoUsrUE61&h_src=YXBwX3NoYXJl&link_id=8bc970b47644&new_post_share_style_v2=1" target="_blank">原帖 ↗</a></td></tr>
+      <tr><td><b>S4</b></td><td>真悔改还是买情怀 · 初体验</td><td>心雨宇 · 小黑盒</td><td>手感 / 技能无 CD</td><td>站内搜索标题</td></tr>
+      <tr><td><b>B1</b></td><td>1-60 级萌新指南</td><td>B 站攻略作者</td><td>下一步练什么</td><td><a href="https://m.bilibili.com/opus/1064270502041747489" target="_blank">原帖 ↗</a></td></tr>
+      <tr><td><b>G1</b></td><td>Steam 版隐藏关位置</td><td>17173 攻略整理</td><td>隐藏关 / 旧经验失效</td><td>站内搜索标题</td></tr>
+      <tr><td><b>D1</b></td><td>OL 详解 · 造梦百科</td><td>玩家自维护 · 腾讯文档</td><td>系统查资料（OL 专版）</td><td><a href="https://docs.qq.com/aio/DSkhDbmZ4VVBqVUJs" target="_blank">百科 ↗</a></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="s6">
+  <h2>六、更新日志 <small>持续更新是运营该做的事</small></h2>
+  <div class="log">
+    <div><b>v1.0 · 2026-12-04</b>　首版。收拢 7 篇玩家内容，按"要不要回来 / 抓什么宠 / 卡关 / 查资料"四类场景组织；每条标注作者、出处与原文链接；宠物攻略直接采用原帖截图要点。</div>
+    <div><b>待补：</b>① 三只宠物的完整道具来源对照（原帖目前只覆盖火火猴）；② 火猴 / 紫鼠同条件伤害对比；③ 缺失的站内原帖直链（现为搜索标题可达）。</div>
+    <div><b>纠错说明：</b>发现内容有误、版本混淆或链接失效，告诉我，修正后在此留痕。内容归原作者，本页只做整理。</div>
+  </div>
+</section>
+
+<div class="foot">
+  造梦西游：无双 · 页游老兵回归内容导航 · v1.0 · 2026-12-04<br>
+  内容版权归各原作者所有；本页仅作筛选、分类、提炼与指路，不替代原帖。<br>
+  版本边界：Steam 端游《造梦西游：无双》；OL 百科仅作跨版本参考。
+</div>
+</div>
+</body>
+</html>

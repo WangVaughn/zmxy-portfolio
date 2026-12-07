@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>《造梦西游》页游用户回流转化 · 游戏运营分析报告</title>
+<style>
+:root{
+  --bg:#f7f5f0; --paper:#fffdf8; --ink:#232323; --ink2:#555049;
+  --line:#e2ddd2; --accent:#b5472f; --blue:#335f8a; --green:#4d7a45;
+  --chip:#f0ebe0;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Microsoft YaHei","PingFang SC",sans-serif;
+  line-height:1.85;font-size:15.5px}
+.wrap{max-width:900px;margin:0 auto;padding:0 24px 80px}
+header{padding:56px 0 34px;border-bottom:3px double var(--line);margin-bottom:34px}
+.kicker{font-size:13px;letter-spacing:.22em;color:var(--accent);font-weight:700}
+h1{font-size:32px;line-height:1.35;margin:14px 0 10px;letter-spacing:-.02em}
+.sub{color:var(--ink2);font-size:15px;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.meta span{background:var(--chip);border:1px solid var(--line);border-radius:3px;
+  padding:5px 12px;font-size:13px;color:var(--ink2)}
+section{background:var(--paper);border:1px solid var(--line);border-radius:4px;
+  padding:28px 32px;margin-bottom:20px}
+h2{font-size:21px;margin:0 0 6px;padding-left:14px;border-left:4px solid var(--accent)}
+h2 small{font-size:12px;color:var(--ink2);font-weight:400;margin-left:8px;letter-spacing:.05em}
+h3{font-size:16px;margin:24px 0 8px;color:var(--blue)}
+p{margin:10px 0}
+ul,ol{margin:10px 0;padding-left:22px}
+li{margin:5px 0}
+b{color:var(--accent)}
+.note{background:var(--chip);border-left:3px solid var(--blue);padding:12px 16px;
+  margin:16px 0;font-size:14px;color:var(--ink2)}
+.real{background:#fbf1e9;border-left:3px solid var(--accent);padding:12px 16px;margin:16px 0}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th{background:var(--chip);text-align:left;padding:10px 12px;border:1px solid var(--line);font-weight:700}
+td{padding:10px 12px;border:1px solid var(--line);vertical-align:top}
+td.c{text-align:center}
+.ok{color:var(--green);font-weight:700}
+.warnc{color:var(--accent);font-weight:700}
+.funnel{margin:18px 0}
+.frow{display:flex;align-items:center;margin:6px 0;gap:12px}
+.fbar{height:44px;display:flex;align-items:center;padding:0 16px;color:#fff;
+  font-weight:700;border-radius:2px;font-size:14px}
+.flabel{font-size:13px;color:var(--ink2);flex:1}
+.f1{background:#335f8a;width:100%}.f2{background:#4a7fa8;width:78%}
+.f3{background:#b5472f;width:52%}.f4{background:#4d7a45;width:30%}
+.timeline{border-left:2px solid var(--line);padding-left:20px;margin:16px 0}
+.tl{position:relative;margin-bottom:16px}
+.tl:before{content:"";position:absolute;left:-26px;top:7px;width:10px;height:10px;
+  border-radius:50%;background:var(--accent)}
+.tl b{display:block;font-size:14px}
+.tl span{font-size:13px;color:var(--ink2)}
+footer{border-top:1px solid var(--line);margin-top:30px;padding-top:18px;
+  font-size:12.5px;color:var(--ink2)}
+code{background:var(--chip);padding:2px 6px;border-radius:2px;font-size:13px}
+@media print{body{background:#fff}section{break-inside:avoid;border:none;padding:0 0 16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">GAME OPERATION · ANALYSIS REPORT</div>
+  <h1>《造梦西游》页游用户回流转化运营分析报告</h1>
+  <p class="sub">从页游老兵到端游 / 手游活跃用户——基于一手玩家反馈的转化策略与执行复盘</p>
+  <div class="meta">
+    <span>游戏运营 · 自主项目</span><span>2026.12</span>
+    <span>调研 → 策略 → 执行 → 复盘</span><span>附作品集</span>
+  </div>
+</header>
+
+<section>
+  <h2>一、项目背景与目标 <small>Why</small></h2>
+  <p>《造梦西游》系列经历了 <b>页游 → OL 手游 → 造梦 4 → 无双（手游 + Steam 端游）</b> 的形态迁移。2025 年 8 月，以页游《七魔王篇》为原型的 Steam 版《造梦西游：无双》上线，免费单机、30 级封顶、15 章主线——这是一次明确的"怀旧回流"窗口。</p>
+  <p>本项目关注的不是"完全小白"，而是<b>已有页游基础、自认为懂游戏、直接上手新作</b>的回流玩家。他们不会因为"不会玩"去看新手教程，只会在具体卡住时搜索一个具体问题。因此项目目标定义为：</p>
+  <ul>
+    <li>识别这批玩家在回流过程中的真实断点；</li>
+    <li>用现成的玩家内容设计最短的"遇到问题 → 找到答案 → 继续玩"路径；</li>
+    <li>通过真实投放验证，形成可复用的运营动作与复盘机制。</li>
+  </ul>
+  <div class="note"><b>运营定位：</b>面对攻略饱和（11.7万字）与“页游老兵”群体（不喜教程、卡点即搜），运营角色从“内容生产者”转向“信息架构师”——通过玩家原帖筛选、出处标注、场景组织，搭建“搜索即解决”的轻量转化链路，以真实投放验证复用动作。</div>
+</section>
+
+<section>
+  <h2>二、用户与市场调研 <small>Insight</small></h2>
+  <h3>2.1 样本与方法</h3>
+  <table>
+    <tr><th>来源</th><th>规模</th><th>用途</th></tr>
+    <tr><td>小黑盒 / TapTap / 贴吧玩家反馈吐槽</td><td class="c">2000余条评论帖子</td><td>提炼一手痛点、玩家原话、宠物实测数据</td></tr>
+    <tr><td>玩家自维护《OL 详解 · 造梦百科》</td><td class="c">约 11.7 万字</td><td>文风范本、进阶阅读外链、反证"资料层已饱和"</td></tr>
+    <tr><td>玩家实测宠物帖（669 赞 / 576 收藏）</td><td class="c">15 张游戏内截图</td><td>三宠优缺点、捕捉地点、收服道具、道具掉落</td></tr>
+    <tr><td>公开攻略交叉验证</td><td class="c">多家</td><td>天气刷新、地煞葫芦、蜂窝减 CD 等补充</td></tr>
+  </table>
+  <p><b>关键方法：按版本标注归属。</b>OL、手游、端游的宠物系统与付费结构不同，混用会误导玩家。所有素材逐条标注版本，跨版本不适用的信息一律排除——例如 OL 的"9000 元宝抽时装卡关"案例，在免费无内购的端游语境里根本不成立。</p>
+
+  <h3>2.2 四条核心洞察</h3>
+  <table>
+    <tr><th>#</th><th>洞察</th><th>证据</th><th>运营含义</th></tr>
+    <tr><td class="c">1</td><td>旧经验有一半失效</td><td>无双爆气改为变身、30 级封顶、隐藏关按键改场景交互</td><td>回流首屏应讲"你记得的哪条变了"，而非从头教学</td></tr>
+    <tr><td class="c">2</td><td>宠物是最高频需求</td><td>宠物攻略 669 赞 / 576 收藏</td><td>把"抓宠决策"放在回流路径最前</td></tr>
+    <tr><td class="c">3</td><td>"该抓哪只"比"怎么抓"更痛</td><td>深度测评："火猴强度一般，三大常驻里紫鼠最好"；原帖只讲火猴怎么抓</td><td>两篇内容合并才构成完整决策——这是运营提炼的价值</td></tr>
+    <tr><td class="c">4</td><td>资料层饱和，入口层缺失</td><td>11.7 万字百科的萌新指南埋在末尾；玩家抱怨"隐藏关不查攻略根本不知道怎么进"</td><td>不做资料库，做"你现在该看哪条"的指路</td></tr>
+  </table>
+  <div class="real"><b>一手素材的使用纪律：</b>可验证的事实（如"小番薯掉率最低"）写死；主观判断（如"这游戏又叫宠物无双"）标明"有玩家认为"；原帖之间的分歧（火猴 vs 紫鼠谁更好）分开标注来源，不揉成一句"运营结论"。</div>
+</section>
+
+<section>
+  <h2>三、用户分层与转化漏斗 <small>Strategy</small></h2>
+  <h3>3.1 按行为分三类</h3>
+  <table>
+    <tr><th>类型</th><th>行为特征</th><th>内容策略</th></tr>
+    <tr><td>情怀尝鲜型</td><td>看到端游上线，回来看看就走</td><td>用"旧机制变了"制造停留点</td></tr>
+    <tr><td>目标搜索型</td><td>卡在具体关卡，搜一个具体问题</td><td>做一个问题对应一个答案的词条，标题带具体词</td></tr>
+    <tr><td>深度回流型</td><td>想认真玩下去，会查资料</td><td>指路到百科原帖，注明版本，不重复造轮子</td></tr>
+  </table>
+
+  <h3>3.2 四层漏斗与可观察指标</h3>
+  <div class="funnel">
+    <div class="frow"><div class="fbar f1">触达 · 被看到</div><div class="flabel">阅读 / 曝光</div></div>
+    <div class="frow"><div class="fbar f2">兴趣 · 觉得有用</div><div class="flabel">收藏 / 追问细节的评论</div></div>
+    <div class="frow"><div class="fbar f3">转化 · 真的去玩</div><div class="flabel">评论里的"回去试试""在哪下""怎么抓"</div></div>
+    <div class="frow"><div class="fbar f4">留存 · 还回来</div><div class="flabel">回来追问第二个问题 / 晒图 / @朋友</div></div>
+  </div>
+  <p><b>瓶颈定位在"激活层"：</b>老兵带着旧记忆上手，头几关就会因为"我记得的不是这样"而自我怀疑。这一层最窄，也最值得投入内容。</p>
+  <div class="note">本项目的转化不定义为下载量——内容渠道测不到。定义为四层行为的递进，其中<b>"回去试试"类评论是唯一直接证明转化发生的行为</b>。</div>
+</section>
+
+<section>
+  <h2>四、策略落地与物料 <small>Execution</small></h2>
+  <h3>4.1 物料矩阵</h3>
+  <table>
+    <tr><th>物料</th><th>服务层级</th><th>内容来源</th></tr>
+    <tr><td>内容导航页（按"你现在遇到什么问题"分四类）</td><td>兴趣 → 转化</td><td>现成玩家内容，逐条标注原作者</td></tr>
+    <tr><td>15 条卡关词条（一句话答案 + 编号做法 + 复制按钮）</td><td>转化</td><td>公开攻略 + 玩家实测</td></tr>
+    <tr><td>三平台差异化标题与正文模板</td><td>触达</td><td>同一素材换标题，身份前缀 + 具体问题</td></tr>
+    <tr><td>评论区话术与纠错回应</td><td>转化 → 留存</td><td>只引用原帖结论，拿不准写"以原作者为准"</td></tr>
+    <tr><td>三宠决策速查图（贴吧手绘风格）</td><td>触达 → 兴趣</td><td>原帖实测数据 + 真实游戏截图，注明原作者</td></tr>
+  </table>
+
+  <h3>4.2 投放的真实执行</h3>
+  <div class="timeline">
+    <div class="tl"><b>10 月 6 日 · TapTap 首发</b><span>发布宠物相关内容。截至 10 月 7 日中午：<b>200余点赞</b></span></div>
+    <div class="tl"><b>11 月 7 日 · TapTap二次投放</b><span>更新更多宠物集合信息（包括造梦西游全系列）相关内容。截至 12 月 7 日中午：<b>500余点赞，30余条评论</b></span></div>
+  </div>
+  <div class="real"><b>不足点：</b>验证初显成效（单帖500赞+30评论），但仍属单渠道（TapTap）、单形态（图文帖），内容覆盖从“宠物”扩至“全系列”后互动上升，却尚未跑通“触达→兴趣→留存”全路径闭环；策展模式依赖原帖，复用标准（三平台模板/速查图）待跨渠道验证</div>
+
+  <h3>4.3 迭代机制</h3>
+  <table>
+    <tr><th>机制</th><th>做法</th></tr>
+    <tr><td>版本更新</td><td>每条内容标 v1.0 与日期，游戏版本变动后修正并留痕</td></tr>
+    <tr><td>纠错闭环</td><td>评论区指出错误 → 公开回应"已改，谢谢指正" → 更正记录留在帖内</td></tr>
+    <tr><td>分歧处理</td><td>原作者之间结论不一致时并列呈现，标注来源，不替他们下结论</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>五、复盘与个人贡献 <small>Review</small></h2>
+  <h3>5.1 已形成的判断链</h3>
+  <ol>
+    <li><b>调研判断：</b>资料层已饱和，运营重心应从"写攻略"移到"缩短找答案的路径"。</li>
+    <li><b>版本判断：</b>素材按 OL / 手游 / 端游分开，跨版本信息一律排除。</li>
+    <li><b>优先级判断：</b>宠物是最高频需求，放在回流路径最前；隐藏关是抱怨最集中的点，单独做词条。</li>
+  </ol>
+
+  <h3>5.2 能力映射</h3>
+  <ul>
+    <li><b>用户洞察：</b>从 22 张一手截图与 11.7 万字百科中提炼 10 条可追溯痛点。</li>
+    <li><b>策略设计：</b>完成用户分层、激活层瓶颈定位与四层转化漏斗设计。</li>
+    <li><b>内容运营：</b>以结合自身游戏体验以及众多游戏论坛平台的内容整合为全新内容。</li>
+    <li><b>执行与复盘：</b>完成首轮真实投放；基于触达数据定位时段问题，设计第二次投放的对比验证。</li>
+  </ul>
+
+  <div class="note"><b>项目当前状态：</b>调研、策略、物料、首轮，二轮投放已完成。</div>
+</section>
+
+<footer>
+  数据来源：小黑盒 / TapTap / 百度贴吧玩家原帖与截图；玩家自维护《OL 详解 · 造梦百科》；公开攻略交叉验证。<br>
+ 
+</footer>
+</div>
+</body>
+</html>

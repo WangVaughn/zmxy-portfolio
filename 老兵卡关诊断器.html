@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>造梦西游：无双 · 老兵卡关诊断器</title>
+<style>
+  :root{
+    --ink:#2b2118;--soft:#6a5a49;--paper:#fffdf7;--card:#fff;--line:#e8dcc4;
+    --red:#b8342a;--redbg:#fbe9e6;--gold:#b8862f;--goldbg:#fdf3dc;
+    --green:#3f7d55;--greenbg:#eaf4ed;--blue:#2f5d7c;--bluebg:#eaf1f6;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.7}
+  .wrap{max-width:760px;margin:0 auto;padding:0 18px 70px}
+  header{padding:42px 0 26px;text-align:center;border-bottom:2px solid var(--line)}
+  .kicker{display:inline-block;font-size:12px;letter-spacing:.24em;color:var(--gold);
+    border:1px solid var(--gold);border-radius:99px;padding:3px 14px;margin-bottom:14px}
+  h1{font-size:29px;margin:0 0 10px;color:var(--red);line-height:1.35}
+  .sub{color:var(--soft);font-size:14.5px;margin:0}
+  .hint{background:var(--goldbg);border-left:4px solid var(--gold);border-radius:0 8px 8px 0;
+    padding:12px 16px;margin:22px 0;font-size:14px;color:var(--soft)}
+
+  .q{background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:17px 20px;margin-bottom:12px}
+  .q .t{font-weight:700;font-size:15.5px;margin-bottom:10px}
+  .q .t span{display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;
+    background:var(--red);color:#fff;border-radius:6px;font-size:12px;margin-right:9px}
+  .opts{display:flex;flex-wrap:wrap;gap:8px}
+  .opt{border:1px solid var(--line);background:#fffdf8;border-radius:8px;
+    padding:7px 14px;font-size:14px;color:var(--soft);cursor:pointer;user-select:none;transition:.15s}
+  .opt:hover{border-color:var(--gold)}
+  .opt.on{background:var(--red);border-color:var(--red);color:#fff;font-weight:600}
+
+  .result{background:var(--card);border:2px solid var(--gold);border-radius:14px;
+    padding:22px 24px;margin-top:24px;display:none}
+  .result.show{display:block}
+  .verdict{font-size:17px;font-weight:700;color:var(--red);margin-bottom:4px}
+  .diagnosis{font-size:14px;color:var(--soft);margin-bottom:16px;padding-bottom:14px;border-bottom:1px dashed var(--line)}
+  .rx{display:flex;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+  .rx:last-of-type{border-bottom:none}
+  .rank{flex:none;width:26px;height:26px;border-radius:50%;background:var(--goldbg);
+    color:var(--gold);font-weight:700;font-size:13px;text-align:center;line-height:26px}
+  .rx.hot .rank{background:var(--redbg);color:var(--red)}
+  .rx b{display:block;font-size:15px;margin-bottom:3px}
+  .rx p{margin:0;font-size:13.8px;color:var(--soft)}
+  .rx.hot b{color:var(--red)}
+  .act{display:inline-block;background:var(--green);color:#fff;border:none;border-radius:8px;
+    padding:10px 18px;font-size:14px;cursor:pointer;margin-top:18px;font-weight:600}
+  .act:hover{opacity:.9}
+  .foot{text-align:center;color:var(--soft);font-size:13px;margin-top:34px;line-height:1.9}
+  @media(max-width:560px){h1{font-size:24px}.q{padding:14px 16px}.result{padding:18px 16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">页 游 老 兵 专 用</div>
+  <h1>卡关诊断器</h1>
+  <p class="sub">不问你"战力多少"，只问四个能改的东西。<br>选完直接给出下一步该干什么。</p>
+</header>
+
+<div class="hint">用法：按你<b>现在的实际状态</b>选，不要按"应该是什么样"选。判定错了处方就错了。</div>
+
+<div class="q">
+  <div class="t"><span>1</span>你现在卡在哪一段？</div>
+  <div class="opts" data-k="stage">
+    <div class="opt" data-v="flower">花果山</div>
+    <div class="opt" data-v="water">水帘洞</div>
+    <div class="opt" data-v="dragon">潜龙渊</div>
+    <div class="opt" data-v="valley">牛魔谷</div>
+    <div class="opt" data-v="red">赤云颠</div>
+    <div class="opt" data-v="fire">火焰山</div>
+    <div class="opt" data-v="boss">牛魔王（终局）</div>
+  </div>
+</div>
+
+<div class="q">
+  <div class="t"><span>2</span>你现在的主力宠物是？</div>
+  <div class="opts" data-k="pet">
+    <div class="opt" data-v="none">还没有</div>
+    <div class="opt" data-v="fire">火猴（教程送的）</div>
+    <div class="opt" data-v="snake">蛇</div>
+    <div class="opt" data-v="rat">紫鼠</div>
+  </div>
+</div>
+
+<div class="q">
+  <div class="t"><span>3</span>法宝五行刷到哪一步了？</div>
+  <div class="opts" data-k="law">
+    <div class="opt" data-v="none">没怎么刷</div>
+    <div class="opt" data-v="partial">三五行，还没木</div>
+    <div class="opt" data-v="wood">有木属性减 CD</div>
+    <div class="opt" data-v="full">全五行了</div>
+  </div>
+</div>
+
+<div class="q">
+  <div class="t"><span>4</span>隐藏关那枚回血回蓝戒指拿了没？</div>
+  <div class="opts" data-k="ring">
+    <div class="opt" data-v="no">没拿 / 不知道有这东西</div>
+    <div class="opt" data-v="yes">拿了</div>
+  </div>
+</div>
+
+<div class="q">
+  <div class="t"><span>5</span>你是不是玩过页游？</div>
+  <div class="opts" data-k="old">
+    <div class="opt" data-v="yes">是，我玩过七魔王篇或造二</div>
+    <div class="opt" data-v="no">不是，第一次玩</div>
+  </div>
+</div>
+
+<div class="result" id="result">
+  <div class="verdict" id="verdict"></div>
+  <div class="diagnosis" id="diagnosis"></div>
+  <div id="rxs"></div>
+  <button class="act" id="copy">复制这份处方，发到群里</button>
+</div>
+
+<div class="foot">
+  依据：TapTap / 小黑盒玩家实测与 17173 攻略整理。<br>
+  数字与掉落会随版本变化，以你实际看到的为准。发现不对的，欢迎来评论区纠正。
+</div>
+</div>
+
+<script>
+const S = {stage:'',pet:'',law:'',ring:'',old:''};
+document.querySelectorAll('.opts').forEach(g=>{
+  g.addEventListener('click',e=>{
+    const b=e.target.closest('.opt'); if(!b)return;
+    g.querySelectorAll('.opt').forEach(x=>x.classList.remove('on'));
+    b.classList.add('on');
+    S[g.dataset.k]=b.dataset.v;
+    run();
+  });
+});
+
+const stageTip={
+  flower:'这一段别急着推，专门用来把手感找回来：浮空连能不能接上、闪避判定多宽。老玩家的旧连段在这里试最省事。',
+  water:'猕猴王的通风回旋是横向突进，往它背后绕。第三景跟着箱子往下跳，是隐藏关 1。',
+  dragon:'第二景有个章鱼触手，打一下进隐藏关 2。顺手刷螃蟹——那是蛇的捕捉道具来源。',
+  valley:'这里开始攻击和暴击的收益明显高于防御，带"守护"词条的装备可以先放一放。',
+  red:'赤云颠里有个爱心，打一下进隐藏关 3，给的戒指回血回蓝，性价比最高的一件。',
+  fire:'火焰山解锁老鼠，也就是紫鼠——三只常驻宠物里最强的一只。',
+  boss:'第三形态大招覆盖面广，硬碰硬必被秒。变身留在它出招后摇时开，别开场就交。'
+};
+
+function rx(title,detail,hot){return {title,detail,hot:!!hot};}
+
+function run(){
+  if(Object.values(S).some(v=>!v))return;
+  const list=[];
+  let verdict='',diag='';
+
+  // 1. 隐藏关戒指
+  if(S.ring==='no'){
+    list.push(rx('先去把隐藏关戒指拿了','三个隐藏关：水帘洞第三景跟箱子往下跳 / 潜龙渊第二景打章鱼触手 / 赤云颠打爱心。赤云颠那枚回血回蓝，是这里最直接的容错来源。你不是打不过，是少了一件装备。',true));
+  }
+
+  // 2. 宠物
+  if(S.pet==='none'||S.pet==='fire'){
+    list.push(rx('宠物位别空着，也别把火猴练到底','教程引你抓火猴，先凑用可以，但它强度一般。三只常驻（火猴 / 蛇 / 紫鼠）里紫鼠最强，要推到火焰山才解锁。中途先用蛇过渡，蛇的捕捉道具去刷螃蟹。',true));
+  }else if(S.pet==='snake'){
+    list.push(rx('推到火焰山换紫鼠','蛇能用，但紫鼠是三只常驻里最强的。到火焰山之后把资源转过去，别两只一起养。'));
+  }
+
+  // 3. 法宝五行
+  if(S.law==='none'||S.law==='partial'){
+    list.push(rx('法宝先刷五行，不要先刷成长','五行比成长难出，而且<b>木属性减 CD</b> 是第一优先。前期三五行过渡就行，但至少要有木。顺序反了等于白刷。',true));
+  }
+
+  // 4. 固定项：被动
+  list.push(rx('被动槽装吸血','每个技能槽只能装一个被动，吸血是这版最直接的容错来源。先解决活得下来，再谈加伤。'));
+
+  // 5. 关卡专项
+  list.push(rx('当前这一段怎么做',stageTip[S.stage]));
+
+  // 6. 老兵专属
+  if(S.old==='yes'){
+    const oldTips=[];
+    if(S.stage==='boss'||S.stage==='fire'||S.stage==='red'){
+      oldTips.push('别再等"无双爆气"——这版没有爆气，改成变身了，它是输出窗口技能，不是存着翻盘的保命符。');
+    }
+    oldTips.push('打不过别想着回头练级：30 级封顶，经验条不会动。满级之后差距只在装备、法宝、宠物这三处。');
+    oldTips.push('技能几乎全无 CD，只有烈焰闪有。你下意识"留技能"的习惯是多余的，直接连。');
+    list.push(rx('给你这个页游老兵的单独提醒',oldTips.join(' '),true));
+  }
+
+  // 判定
+  const hotCount=list.filter(x=>x.hot).length;
+  if(hotCount>=2){
+    verdict='诊断：不是你操作不行，是配置缺了东西。';
+    diag='当前有 '+hotCount+' 项高优先级缺口。按下面顺序补完再回头打，比硬磨十次都快。';
+  }else if(hotCount===1){
+    verdict='诊断：差一处关键配置。';
+    diag='基础已经差不多了，把下面标红的那条补上，再按关卡专项调整。';
+  }else{
+    verdict='诊断：配置到位了，问题在手。';
+    diag='该有的都有了。剩下的就是熟悉 BOSS 出手节奏——不再堆装备，去练走位和变身时机。';
+  }
+
+  document.getElementById('verdict').textContent=verdict;
+  document.getElementById('diagnosis').textContent=diag;
+  document.getElementById('rxs').innerHTML=list.map((x,i)=>
+    '<div class="rx'+(x.hot?' hot':'')+'"><div class="rank">'+(i+1)+'</div><div><b>'+x.title+'</b><p>'+x.detail+'</p></div></div>'
+  ).join('');
+  document.getElementById('result').classList.add('show');
+}
+
+document.getElementById('copy').addEventListener('click',async()=>{
+  const txt='【造梦西游：无双 · 卡关诊断】\n'+document.getElementById('verdict').textContent+'\n'
+    +document.getElementById('diagnosis').textContent+'\n'
+    +[...document.querySelectorAll('.rx')].map((x,i)=>(i+1)+'. '+x.querySelector('b').textContent+'：'+x.querySelector('p').textContent).join('\n');
+  try{await navigator.clipboard.writeText(txt);document.getElementById('copy').textContent='已复制 ✓';
+    setTimeout(()=>document.getElementById('copy').textContent='复制这份处方，发到群里',1800);}
+  catch(e){document.getElementById('copy').textContent='请手动选中复制';}
+});
+</script>
+</body>
+</html>

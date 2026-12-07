@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>造梦西游新手痛点调研表（真实截图版）</title>
+<style>
+  :root{
+    --bg:#f7f8fa; --card:#fff; --ink:#2d3748; --soft:#64748b;
+    --primary:#2c5282; --accent:#3182ce; --line:#e2e8f0;
+    --light:#ebf4ff; --ok:#2f855a; --ok-bg:#f0fff4; --warn:#c05621; --warn-bg:#fffaf0;
+    --purple:#6b46c1; --purple-bg:#faf5ff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+    line-height:1.8;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px 80px}
+  header{background:var(--card);border-bottom:3px solid var(--primary);padding:44px 40px 32px;margin:0 -24px 32px}
+  .kicker{font-size:12px;letter-spacing:.22em;color:var(--accent);font-weight:600;margin-bottom:14px}
+  h1{font-size:30px;margin:0 0 12px;color:var(--primary);line-height:1.4}
+  .sub{font-size:15px;color:var(--soft);margin:0 0 20px}
+  .meta{font-size:13px;color:var(--soft);border-top:1px solid var(--line);padding-top:16px}
+  .meta span{margin-right:22px}
+  section{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:26px 30px;margin-bottom:20px}
+  h2{font-size:20px;color:var(--primary);margin:0 0 4px;padding-bottom:12px;border-bottom:2px solid var(--light)}
+  h3{font-size:16px;margin:22px 0 8px}
+  .lead{background:var(--light);border-left:3px solid var(--accent);padding:14px 18px;margin:14px 0 20px;border-radius:0 6px 6px 0;font-size:14.5px}
+  .lead b{color:var(--primary)}
+  table{width:100%;border-collapse:collapse;font-size:13.5px;margin:14px 0}
+  th{background:var(--primary);color:#fff;text-align:left;padding:10px 12px;font-weight:600}
+  td{padding:11px 12px;border:1px solid var(--line);vertical-align:top}
+  tr:nth-child(even) td{background:#fafcff}
+  td.id{text-align:center;font-weight:700;color:var(--primary);width:44px}
+  .tag{display:inline-block;font-size:11px;padding:2px 7px;border-radius:4px;white-space:nowrap}
+  .t-w{background:var(--warn-bg);color:var(--warn);border:1px solid #feebc8}
+  .t-p{background:var(--purple-bg);color:var(--purple);border:1px solid #e9d8fd}
+  .t-o{background:var(--ok-bg);color:var(--ok);border:1px solid #c6f6d5}
+  .quote{font-size:13.5px;color:#4a5568;border-left:2px solid var(--line);padding-left:10px;margin-top:6px}
+  .verdict{background:var(--ok-bg);border:1px solid #c6f6d5;border-radius:6px;padding:14px 18px;margin-top:20px;font-size:14.5px}
+  .verdict b{color:var(--ok)}
+  .note{background:var(--warn-bg);border:1px solid #feebc8;border-radius:6px;padding:14px 18px;font-size:14px;color:var(--warn);margin:16px 0}
+  .src-list{font-size:14px}
+  .src-list li{margin:8px 0}
+  footer{text-align:center;color:var(--soft);font-size:13px;margin-top:30px}
+  @media(max-width:600px){header{padding:30px 20px}h1{font-size:24px}section{padding:20px 16px}
+    table{font-size:12px}td,th{padding:8px}.meta span{display:block;margin:4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">用户痛点调研 · 真实素材</div>
+  <h1>造梦西游新手痛点调研表<br>（真实截图版）</h1>
+  <p class="sub">基于小黑盒、TapTap 玩家原帖评论与公开攻略文档整理。每条记录均标注来源，可直接追溯到截图。</p>
+  <div class="meta">
+    <span>整理日期：2026-12-04</span><span>素材数量：7 张截图 + 1 份在线文档</span><span>用途：指南正文的事实依据</span>
+  </div>
+</header>
+
+<section style="border-left:4px solid #b8862f;background:#fdf3dc">
+  <h2 style="margin-top:0;font-size:17px">这份文档的定位（后补说明）</h2>
+  <p style="font-size:14.5px;margin:6px 0">这是<b>原始素材归档（research log）</b>，不是成品。它的作用是保留玩家原话、截图编号和出处，供追溯使用；成品的结论、取舍与写法见 <b>《页游老兵迁移指南》</b>，那份文档的附录 B 逐条交代了本文每一条素材的最终去向。</p>
+  <p style="font-size:14.5px;margin:6px 0"><b>版本更正：</b>S1–S4 的截图全部指向 Steam 端游《造梦西游：无双》（2025-08-15 上线），<b>不是手游《造梦无双》</b>。判断依据：S2 的作者在文中直接拿它与"造二"（页游第二代）对比，并讨论后续角色是否收费——只有单机端游才有这种语境。早前口头判断为手游，此处更正。</p>
+</section>
+
+<section>
+  <h2>一、素材清单与版本标注</h2>
+  <div class="lead"><b>重要说明：</b>这批素材中，截图 1–7 主要讨论《造梦西游：无双》（含单机版新作），腾讯文档为《造梦西游 OL》百科。两者在宠物系统、付费结构、数值设计上不同。下表逐条标注版本，避免跨版本误用。</div>
+  <table>
+    <thead><tr><th style="width:50px">编号</th><th>来源平台</th><th>发帖人 / 主题</th><th>对应版本</th><th>素材性质</th></tr></thead>
+    <tbody>
+      <tr><td class="id">S1</td><td>小黑盒</td><td>玩家25170443《DLC别填数值了》及评论区</td><td><span class="tag t-w">无双</span></td><td>玩家吐槽 + 评论</td></tr>
+      <tr><td class="id">S2</td><td>小黑盒</td><td>鼠鼠我呀又来冲浪了《造梦老玩家无双深度玩家全面测评新作》</td><td><span class="tag t-w">无双</span></td><td>深度测评</td></tr>
+      <tr><td class="id">S3</td><td>小黑盒</td><td>摸鱼快乐小倩《造梦无双宠物攻略》</td><td><span class="tag t-w">无双</span></td><td>高热度攻略（669 赞）</td></tr>
+      <tr><td class="id">S4</td><td>小黑盒</td><td>心雨宇《真悔改还是买情怀？造梦无双初体验报告》</td><td><span class="tag t-w">无双</span></td><td>老玩家体验报告</td></tr>
+      <tr><td class="id">D1</td><td>腾讯文档</td><td>《OL详解-造梦百科》（免费攻略文档）</td><td><span class="tag t-o">OL</span></td><td>公开百科攻略</td></tr>
+    </tbody>
+  </table>
+  <p class="note">S2、S4 各跨两张截图（正文上半 / 下半），按同一篇帖子合并为一条来源。</p>
+</section>
+
+<section>
+  <h2>二、10 条痛点记录</h2>
+  <p style="font-size:14.5px;color:var(--soft);margin-top:0">归类标签：<span class="tag t-w">卡关</span> 数值与难度　<span class="tag t-p">资源</span> 养成与浪费　<span class="tag t-o">信息</span> 指引与攻略缺失</p>
+  <table>
+    <thead><tr><th style="width:44px">#</th><th style="width:180px">痛点</th><th>玩家原话（可追溯）</th><th style="width:78px">归类</th><th style="width:50px">来源</th></tr></thead>
+    <tbody>
+      <tr>
+        <td class="id">1</td>
+        <td>装备爆率低，刷图收益与投入不匹配</td>
+        <td>「第二章就原形毕露了，正常人要刷九把才能出一个紫色装备是何意味。」<div class="quote">补充：第一章五把出一个不算挺好吗，刚好打腻？</div></td>
+        <td><span class="tag t-w">卡关</span></td><td style="text-align:center">S1</td>
+      </tr>
+      <tr>
+        <td class="id">2</td>
+        <td>数值设计粗糙，新手期战力跨度不合理</td>
+        <td>「噩梦牛魔都有问题，你要么加伤害，要么加生命，你两个都加，战斗力飙到五万多，一般新手三万就过普通牛魔了吧，剩下一万多你给我补啊？」</td>
+        <td><span class="tag t-w">卡关</span></td><td style="text-align:center">S1</td>
+      </tr>
+      <tr>
+        <td class="id">3</td>
+        <td>坐骑与宠物培养内容缺失</td>
+        <td>评论原话：「他删了很多，造二的图应附带幻境 去刷灵丹。坐骑和宠物的培养也缺少很多。」</td>
+        <td><span class="tag t-p">资源</span></td><td style="text-align:center">S1</td>
+      </tr>
+      <tr>
+        <td class="id">4</td>
+        <td>本质是刷子游戏，不刷就打不过，挫败感强</td>
+        <td>「本质还是个刷子游戏，不断的刷材料升战力属性才好推关，但是作为单机游戏太过枯燥，不刷你又打不过去。打不过你第一反应大概率不会是我操作不过关太烂了要多刷几遍boss练练手，而且数值属性太差了，继续去堆战力才能打。爽不起来。只有无奈的回头刷装备刷材料。」</td>
+        <td><span class="tag t-w">卡关</span></td><td style="text-align:center">S2</td>
+      </tr>
+      <tr>
+        <td class="id">5</td>
+        <td>缺少游戏内指引，玩家要去别的游戏查攻略</td>
+        <td>「不知道你们尝没尝试过玩一个游戏因为没有指引和攻略，你只能去另一款游戏查找攻略，目前这个游戏就是，我得去网游找攻略才行，包括一些道具和隐藏。比如戒指装备，隐藏关不是误打误撞或者去查网游，大部分人不知道怎么进怎么打。」</td>
+        <td><span class="tag t-o">信息</span></td><td style="text-align:center">S2</td>
+      </tr>
+      <tr>
+        <td class="id">6</td>
+        <td>新手教程引导抓的宠物强度一般，选错浪费资源</td>
+        <td>「开启宠物系统会指引我们抓一只火猴，但是火猴其实强度一般，这个游戏又叫宠物无双，刚开始不是特别明显，但是到后面大部分时候都靠宠物带人物过关。而三大常驻宠物火猴、蛇、紫鼠中，目前紫鼠是最好的，所以我想一开始就应该抓一只紫鼠培养。」</td>
+        <td><span class="tag t-p">资源</span></td><td style="text-align:center">S2</td>
+      </tr>
+      <tr>
+        <td class="id">7</td>
+        <td>捕捉道具无图鉴、无来源说明，导致无效刷图</td>
+        <td>「我认定抓宠物的道具会在神兽森林掉落，于是我开始了几十年丈的刷道具之旅……这种神奇的分布方法，加上道具没有图鉴，介绍没有来源，以至于我刷了半天。」<div class="quote">另：想养老鼠还必须打到火焰山关卡才行，前面只能养别的。</div></td>
+        <td><span class="tag t-o">信息</span></td><td style="text-align:center">S2</td>
+      </tr>
+      <tr>
+        <td class="id">8</td>
+        <td>宠物/坐骑放生刷新随机养成，材料成本不确定</td>
+        <td>「特别是捕捉后养成需要花很多材料，一想到我要不停的去抓宠物抓坐骑放生来刷新随机养成道具，我就两眼一黑……你得不断的去打捕捉材料，再不断花时间去捉宠物完放生，获得不确定的养成产物。」</td>
+        <td><span class="tag t-p">资源</span></td><td style="text-align:center">S2</td>
+      </tr>
+      <tr>
+        <td class="id">9</td>
+        <td>付费结构不透明，角色大概率收费</td>
+        <td>「后续唐僧免费，其他角色八戒，沙僧，小白龙等5个角色大概率收费，主线地图应该不收费，但是可能会有额外的时装、坐骑宠物等作为收费点。」</td>
+        <td><span class="tag t-p">资源</span></td><td style="text-align:center">S2</td>
+      </tr>
+      <tr>
+        <td class="id">10</td>
+        <td>新手教程体验差，UI 与操作劝退</td>
+        <td>「ui很简陋，配音也很差，我打新手教程时候那配音突然一出来差点吓死我。」「人物手感很差，跑起来都是慢吞吞的感觉……最关键的是，所有技能都没有冷却，只有最关键的烈焰闪有冷却。」</td>
+        <td><span class="tag t-o">信息</span></td><td style="text-align:center">S4</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2>三、补充观察：宠物选择是最高频议题</h2>
+  <div class="lead">小黑盒《造梦无双宠物攻略》一帖获得 <b>669 赞、576 收藏、212 评论</b>，明显高于同板块测评类帖子。发帖人写道：「肝了好久通关了，给刚入坑的xdm来点干货。首先现版本宠物有三种，1.火火猴」，配图显示宠物界面与资质数值。<b>这说明"新手该选哪只宠物"是真实且旺盛的需求</b>，应在指南中单列，而不是笼统写"好好培养宠物"。</div>
+  <p style="font-size:14.5px">另，腾讯文档《OL详解-造梦百科》设有完整目录，包含「三界导航（萌新攻略）」「真灵与宠物」「装备与阶段相关」等章节，并声明「无条件、免费攻略文档」。这类由玩家自发维护的百科，是新手获取系统信息的重要渠道，值得在指南的"资料来源"中收录。</p>
+</section>
+
+<section>
+  <h2>四、对指南正文的处理结论</h2>
+  <div class="verdict">
+    <p><b>纳入正文（跨版本通用）：</b>第 1、4、5、6 条。理由——"刷图收益与投入不匹配""打不过就堆战力的挫败感""缺指引只能外部查攻略""系统送的初始宠未必最优"这四类问题在 OL、造梦4、无双中均存在，可安全写入通用指南。</p>
+    <p><b>单独标注（无双专属）：</b>第 2、3、7、8、9、10 条。理由——涉及具体数值设计、道具掉落分布、放生机制、角色收费策略，属于《造梦无双》特有内容。若写入通用指南会误导 OL 玩家，故在附录中保留原文并标注版本。</p>
+    <p><b>建议：</b>如果你的目标读者主要是《造梦无双》玩家，应另起一版指南，以上 10 条可直接作为该版的核心素材；当前《OL/造梦4 通用版》只需补充通用部分即可。</p>
+  </div>
+</section>
+
+<footer>造梦西游新手痛点调研表（真实截图版） · 整理于 2026-12-04</footer>
+</div>
+</body>
+</html>

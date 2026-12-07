@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>造梦西游：零氪/微氪新手防劝退与资源规划指南</title>
+<style>
+  :root{
+    --ink:#2b2118; --ink-soft:#5b4b3c; --paper:#fffdf7; --paper-2:#fff8ea;
+    --line:#e8dcc4; --red:#b8342a; --red-soft:#fbe9e6; --gold:#b8862f;
+    --gold-soft:#fdf3dc; --green:#3f7d55; --green-soft:#eaf4ed;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+    line-height:1.75;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px 80px}
+  header{padding:56px 0 34px;text-align:center;border-bottom:2px solid var(--line)}
+  .eyebrow{display:inline-block;font-size:13px;letter-spacing:.25em;color:var(--gold);
+    border:1px solid var(--gold);border-radius:99px;padding:4px 16px;margin-bottom:18px}
+  h1{font-size:34px;line-height:1.35;margin:0 0 14px;color:var(--red);letter-spacing:.02em}
+  .sub{color:var(--ink-soft);font-size:16px;margin:0 auto;max-width:600px}
+  .tags{margin-top:20px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+  .tag{background:var(--paper-2);border:1px solid var(--line);border-radius:6px;
+    padding:4px 12px;font-size:13px;color:var(--ink-soft)}
+  .lead{margin:30px 0 10px;background:var(--gold-soft);border-left:4px solid var(--gold);
+    padding:18px 22px;border-radius:0 10px 10px 0;font-size:15px;color:var(--ink-soft)}
+  .lead b{color:var(--ink)}
+  section{margin-top:46px}
+  .sec-title{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+  .sec-num{background:var(--red);color:#fff;font-size:14px;font-weight:700;
+    width:34px;height:34px;border-radius:8px;display:flex;align-items:center;justify-content:center;flex:none}
+  h2{font-size:23px;margin:0;color:var(--ink)}
+  .sec-desc{color:var(--ink-soft);font-size:14px;margin:0 0 22px 46px}
+  .pit{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;
+    padding:20px 24px;margin-bottom:16px}
+  .pit h3{margin:0 0 8px;font-size:18px;color:var(--red)}
+  .pit .badge{display:inline-block;background:var(--red-soft);color:var(--red);
+    font-size:12px;border-radius:4px;padding:2px 8px;margin-right:8px;vertical-align:middle}
+  .pit p{margin:6px 0;font-size:15px}
+  .case{background:#fff;border:1px dashed var(--gold);border-radius:8px;
+    padding:12px 14px;margin-top:12px;font-size:14px;color:var(--ink-soft)}
+  .case b{color:var(--gold)}
+  .fix{margin-top:10px;font-size:14px;color:var(--green)}
+  .fix b{color:var(--green)}
+  table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;
+    box-shadow:0 1px 3px rgba(0,0,0,.04);font-size:14.5px}
+  th{background:var(--red);color:#fff;text-align:left;padding:13px 16px;font-weight:600}
+  td{padding:13px 16px;border-top:1px solid var(--line);vertical-align:top}
+  tr:nth-child(even) td{background:#fffcf5}
+  td:first-child{font-weight:700;color:var(--red);white-space:nowrap;width:110px}
+  .no{color:var(--red);font-weight:600}
+  .yes{color:var(--green);font-weight:600}
+  .stage{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;
+    padding:18px 22px;margin-bottom:14px}
+  .stage h3{margin:0 0 10px;font-size:17px;color:var(--gold)}
+  .stage ul{margin:0;padding-left:20px}
+  .stage li{margin:5px 0;font-size:15px}
+  .sos{background:var(--green-soft);border:1px solid #cfe3d5;border-radius:12px;padding:18px 22px;margin-top:18px}
+  .sos h3{margin:0 0 10px;color:var(--green);font-size:17px}
+  .sos ol{margin:0;padding-left:20px}
+  .sos li{margin:6px 0;font-size:15px}
+  .appendix{margin-top:56px;border-top:2px solid var(--line);padding-top:10px}
+  .appendix h2{font-size:20px;color:var(--ink-soft)}
+  .src{font-size:13.5px}
+  .src td:first-child{color:var(--ink-soft);white-space:normal;width:auto;font-weight:600}
+  .src a{color:var(--gold);text-decoration:none;word-break:break-all}
+  .note{font-size:13px;color:var(--ink-soft);background:#f6f2e9;border-radius:8px;padding:14px 18px;margin-top:24px}
+  footer{text-align:center;color:var(--ink-soft);font-size:13px;margin-top:50px;padding-top:24px;border-top:1px solid var(--line)}
+  @media(max-width:600px){h1{font-size:26px}.sec-desc{margin-left:0}table{font-size:13px}td,th{padding:10px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="eyebrow">新 手 生 存 手 册</span>
+    <h1>造梦西游：零氪/微氪新手<br>防劝退与资源规划指南</h1>
+    <p class="sub">不追求战力数字好看，只追求「打得过」。把有限的点券、灵魂、金币花在刀刃上，避开那些让 82% 新手弃游的坑。</p>
+    <div class="tags">
+      <span class="tag">零氪 / 微氪</span><span class="tag">前期 1–20 级</span>
+      <span class="tag">避坑</span><span class="tag">资源规划</span><span class="tag">卡关急救</span>
+    </div>
+  </header>
+
+  <div class="lead">
+    <b>写在前面：</b>造梦西游是养成游戏，急不得。据玩家调研，约 <b>82%</b> 的新入坑零氪玩家会在 30–50 级因卡关放弃，其中超过七成的原因不是「数值不够」，而是<b>资源错配导致的战力虚高</b>。这份指南只讲三件事：别踩哪三个坑、资源怎么排优先级、前 20 级卡关了去哪刷。
+  </div>
+
+  <!-- 第一部分 -->
+  <section>
+    <div class="sec-title"><span class="sec-num">一</span><h2>新手最常见的 3 个大坑</h2></div>
+    <p class="sec-desc">来自 4399、TapTap、贴吧等平台真实求助与避坑帖的归纳。每一条都附玩家原话或真实案例。</p>
+
+    <div class="pit">
+      <h3><span class="badge">坑 1</span>把点券/元宝砸在「虚战」上——时装、抽卡、抽宠物</h3>
+      <p>战力面板涨得很快，但打 BOSS 时输出不够，就是典型的「虚战」。时装、外观坐骑加的战力水分大，对实际伤害帮助极低；转盘抽整只宠物保底约需五万元宝，新手很容易把攒了很久的资源一次性抽空。</p>
+      <div class="case"><b>真实案例：</b>一位回归玩家把系统送的近 9000 元宝全抽了新春时装，仙石全砸在初始宠物上，结果 45 级打青狮王，18 万战力仍然打不动，卡了整整一周。</div>
+      <div class="case"><b>玩家原话（小黑盒·无双）：</b>「从氪金网游到单机的修改……既保留了数值游戏和刷子游戏的弊端，又去除了氪金能够起到的减负作用」，结果是「不刷你又打不过去……只有无奈的回头刷装备刷材料」。把资源投错地方，比不氪更难受。</div>
+      <div class="fix"><b>正确做法：</b>点券优先用于打折的强力宠物、关键养成材料、体力扫荡券和月卡；时装前期用合金过渡即可，不要碰 4500 一套的罗刹时装。</div>
+    </div>
+
+    <div class="pit">
+      <h3><span class="badge">坑 2</span>资源「平均主义」——多角色多宠平均养、低阶装备乱强化</h3>
+      <p>把灵魂摊给冷门技能、给低阶装备和饰品乱强化、给多个角色和宠物均分资源，结果谁都练不精。前期把资源全砸在初始宠物上，后期拿到高资质免费宠物时已经没钱培养，前期积累全部浪费。</p>
+      <div class="case"><b>玩家原话：</b>「集中资源培养 1 只主战宠物，不要平均分散资源」「灵魂全部留存升级经文，绝对不要乱消耗在低阶装备强化上」。</div>
+      <div class="case"><b>玩家原话（小黑盒·无双）：</b>「开启宠物系统会指引我们抓一只火猴，但是火猴其实强度一般……到后面大部分时候都靠宠物带人物过关。而三大常驻宠物火猴、蛇、紫鼠中，目前紫鼠是最好的，所以我想一开始就应该抓一只紫鼠培养。」<b>系统引导不等于最优解</b>——把资源砸在系统送的初始宠上，是跨版本共有的坑。</div>
+      <div class="fix"><b>正确做法：</b>每个阶段只养一套过渡装、一只主力宠；灵魂优先投经文和被动（暴击、生命、回魔），其余一律先存着。选宠物前先查当前版本的宠物梯度，不要只跟着新手教程走。</div>
+    </div>
+
+    <div class="pit">
+      <h3><span class="badge">坑 3</span>不看机制与节奏——卡关就退游</h3>
+      <p>属性点攻防血平均加、站着硬吃 BOSS 技能、不知道开多倍战券、不领每日免费增益和悬赏……这些让新手在同样战力下比别人弱一大截。很多萌新被教官带到九尾后就卡住，直接退游。</p>
+      <div class="case"><b>玩家原话：</b>「说的就是你，教官带到九尾然后打不过去退游的萌新」「带过好多萌新都不知道在准备按钮的上面可以调多倍战，开倍战相当于打一把拿四把奖励，稳赚不亏」。</div>
+      <div class="case"><b>玩家原话（小黑盒·无双）：</b>「玩一个游戏因为没有指引和攻略，你只能去另一款游戏查找攻略……比如戒指装备，隐藏关不是误打误撞或者去查网游，大部分人不知道怎么进怎么打。」教程讲不到的地方，正是新手最容易卡死的地方。</div>
+      <div class="fix"><b>正确做法：</b>输出属性优先，学会走位和二段跳躲技能；每天领满「新手起航」buff、悬赏和周末双倍；打不过就回头刷前一张图，不要硬刚复活硬耗。遇到教程没讲的系统，先查攻略再动手。</div>
+    </div>
+  </section>
+
+  <!-- 第二部分 -->
+  <section>
+    <div class="sec-title"><span class="sec-num">二</span><h2>前期资源优先级表</h2></div>
+    <p class="sec-desc">金币、灵魂、点券三类资源，分别「优先买什么」和「绝对不要买什么」。打印出来照着花就行。</p>
+    <table>
+      <thead>
+        <tr><th>资源</th><th>✅ 优先买 / 投什么</th><th>❌ 绝对不要买 / 投什么</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>金币</td>
+          <td><span class="yes">常用输出技能升级</span>、武器强化与打造、强化石、必要药品；饰品前期只主升 1/3/6 号位</td>
+          <td><span class="no">低阶过渡装反复打造</span>、高级宝石频繁拆装、外观向道具；闲置的玉如意/金砖/灵魂药水该卖就卖，别囤</td>
+        </tr>
+        <tr>
+          <td>灵魂</td>
+          <td><span class="yes">经文升级（伤害核心）</span>、角色被动（暴击→生命→回魔）、唯一一只主力宠物</td>
+          <td><span class="no">低阶装备/饰品强化</span>、冷门技能、平均分配给多个角色和宠物；后期灵魂缺口极大，前期乱花必然后悔</td>
+        </tr>
+        <tr>
+          <td>点券 / 元宝</td>
+          <td><span class="yes">打折的强力宠物</span>（如鸟团）、关键养成材料、体力扫荡券、月卡、活动限定强力法宝</td>
+          <td><span class="no">4500 罗刹时装</span>、盲目抽卡/抽宠（整只保底约 5 万元宝）、改名、性价比低的一次性礼包</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="note">注：不同版本叫法略有差异——造梦西游 OL / 手游多称「元宝、点券、仙气」，网页版多称「灵魂、金币」。表中按通用逻辑归类，对照自己版本即可。</p>
+  </section>
+
+  <!-- 第三部分 -->
+  <section>
+    <div class="sec-title"><span class="sec-num">三</span><h2>卡关急救包（前 20 级）</h2></div>
+    <p class="sec-desc">不用写太深，前 20 级卡住时按阶段对照处理。</p>
+
+    <div class="stage">
+      <h3>1–8 级 · 开图期</h3>
+      <ul>
+        <li>主线优先打通第一张图（南瞻部洲），打不过的 BOSS 直接用<b>教官辅助</b>通关，省时间。</li>
+        <li>5 级开启法宝系统；7 日登录记得领前期神器<b>奢天化雪令</b>（大范围清怪，前中期刷图刚需）。</li>
+        <li>金币别急着砸饰品，先留着后期打造装备。</li>
+      </ul>
+    </div>
+
+    <div class="stage">
+      <h3>8–15 级 · 攒资源期</h3>
+      <ul>
+        <li>8 级解锁饰品升级系统，前期<b>不要大量投入金币</b>；闲置道具卖掉换金币和灵魂。</li>
+        <li>15 级解锁<b>经文系统</b>（伤害提升核心）——老君处可免费抽二星大招经文过渡，<b>灵魂全部留给经文</b>，别强化低阶装备。</li>
+        <li>打不过就重复刷奈何桥这类稳定产出灵魂的图，攒够资源再来推主线。</li>
+      </ul>
+    </div>
+
+    <div class="stage">
+      <h3>15–20 级 · 成型期</h3>
+      <ul>
+        <li>20 级开启星宿与宠物系统；确定<b>一只主力宠物</b>培养，不要多头并进。</li>
+        <li>装备梯度：主线/昆仑山刷武器和衣服，<b>强化 +8 过渡</b>，武器镶嵌<b>雷灵珠</b>提暴击；防具饰品适度即可。</li>
+        <li>每日必刷：玄风洞（灵魂+强化石）、悬赏任务、双倍活动时段。</li>
+      </ul>
+    </div>
+
+    <div class="sos">
+      <h3>🚑 卡关时的四步急救</h3>
+      <ol>
+        <li><b>停手别硬刚：</b>打不过就复活重来是资源黑洞，先回头刷前一张主线图，攒灵魂和金币。</li>
+        <li><b>武器优先：</b>强化石集中喂武器，武器镶嵌攻击/暴击类宝石；防具饰品靠后。</li>
+        <li><b>换技能与走位：</b>清小怪带范围伤害技能，打 BOSS 换单体爆发；用二段跳躲大范围技能，别站着吃伤害。</li>
+        <li><b>开多倍战券：</b>准备界面上方调多倍战，花券换多倍奖励，稳赚不亏；同时领满每日悬赏和周末双倍。</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 附录 -->
+  <div class="appendix">
+    <h2>附录 A · 10 条用户痛点调研（真实帖子出处）</h2>
+    <p class="sec-desc" style="margin-left:0">以下为网络检索到的真实玩家原话/攻略内容，可据此到小黑盒、TapTap、百度贴吧找到对应帖子补充截图。</p>
+    <table class="src">
+      <thead><tr><th style="width:34px">#</th><th>平台 / 来源</th><th>玩家痛点（原文摘录）</th><th style="width:70px">对应</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>4399 论坛<br>《造梦西游新手玩家攻略：思路篇》</td><td>「说的就是你，教官带到九尾然后打不过去退游的萌新」</td><td>坑 3</td></tr>
+        <tr><td>2</td><td>4399 论坛 · 同上</td><td>「时装……不要去贪图那 4500 一套的罗刹时装，丑就算了，还浪费」</td><td>坑 1</td></tr>
+        <tr><td>3</td><td>4399 论坛 · 同上</td><td>「元宝不要乱用……途径较少，所以珍惜元宝」「转盘抽一整只保底在五万元宝那样子」</td><td>坑 1</td></tr>
+        <tr><td>4</td><td>4399 官网<br>《造梦西游4手机版前期角色养成全攻略》</td><td>「得到的元宝前期千万别用，攒起来用于购买关键道具，如打折后的强力宠物」</td><td>坑 1</td></tr>
+        <tr><td>5</td><td>微信公众号<br>《造梦西游 OL 新手开荒全攻略》</td><td>「宠物……集中资源培养 1 只主战宠物，不要平均分散资源」</td><td>坑 2</td></tr>
+        <tr><td>6</td><td>777 游戏网 · 2026 玩家调研</td><td>「82% 的新入坑零氪玩家会在 30–50 级阶段因卡关放弃，其中超过七成是资源错配导致的战力虚高」</td><td>坑 1/2</td></tr>
+        <tr><td>7</td><td>777 游戏网 · 玩家案例</td><td>「近 9000 元宝全抽了新春时装，仙石砸在初始宠物猴六六上，45 级 18 万战力打不动青狮王，卡了整整一周」</td><td>坑 1/2</td></tr>
+        <tr><td>8</td><td>sng《造梦西游4手游完整攻略》</td><td>新手误区：「平均主义，把资源摊给多个角色和宠物，结果谁都练不精」「乱花钻石」</td><td>坑 2</td></tr>
+        <tr><td>9</td><td>微信公众号<br>《造梦西游 4 2026 最新版新手完整攻略》</td><td>「灵魂全部留存升级经文，绝对不要乱消耗在低阶装备强化上」「金币优先留着后期打造装备」</td><td>坑 2</td></tr>
+        <tr><td>10</td><td>昆多手游网<br>《造梦西游OL零基础保姆级新手攻略》</td><td>「带过好多萌新都不知道在准备按钮的上面可以调多倍战，开倍战相当于打一把拿四把的奖励，稳赚不亏」</td><td>坑 3</td></tr>
+      </tbody>
+    </table>
+
+    <h2 style="margin-top:34px">附录 B · 资料来源链接</h2>
+    <table class="src">
+      <tbody>
+        <tr><td>4399 论坛 · 思路篇</td><td><a href="https://bbs.4399.cn/thread-tid-45755654">https://bbs.4399.cn/thread-tid-45755654</a></td></tr>
+        <tr><td>4399 官网 · 前期养成</td><td><a href="https://www.4399.com/pcgame/topic/50281666.html">https://www.4399.com/pcgame/topic/50281666.html</a></td></tr>
+        <tr><td>造梦西游 OL 开荒攻略</td><td><a href="http://mp.weixin.qq.com/s?__biz=Mzk0MDE2ODY0Nw==&mid=2247486133&idx=3&sn=97a28e161f3e7ecbc246a5e45bb5d89f">微信公众号文章链接</a></td></tr>
+        <tr><td>777 游戏网 · 零氪提战</td><td><a href="https://www.777game.com.cn/pro-talk/2026lkqcyxmxykstztgdyzmdnzdm/">https://www.777game.com.cn/pro-talk/2026lkqcyxmxykstztgdyzmdnzdm/</a></td></tr>
+        <tr><td>造梦西游 4 手游攻略</td><td><a href="https://m.sng.cn/pt/sy/647042.html">https://m.sng.cn/pt/sy/647042.html</a></td></tr>
+        <tr><td>OL 零基础保姆级攻略</td><td><a href="https://m.kunduo.com/strategy/33977.html">https://m.kunduo.com/strategy/33977.html</a></td></tr>
+        <tr><td>OL 详解 · 造梦百科（免费攻略文档）</td><td><a href="https://docs.qq.com/aio/DSkhDbmZ4VVBqVUJs">https://docs.qq.com/aio/DSkhDbmZ4VVBqVUJs</a></td></tr>
+      </tbody>
+    </table>
+
+    <h2 style="margin-top:34px">附录 C · 真实截图调研（小黑盒 / TapTap）</h2>
+    <p class="sec-desc" style="margin-left:0">以下为玩家实机截图来源，完整逐条整理见配套文件《真实素材痛点调研.html》。注意：<b>这批评论主要针对《造梦西游：无双》</b>，与本文主体（OL / 造梦4）版本不同，仅将跨版本通用的观点写入了正文。</p>
+    <table class="src">
+      <thead><tr><th style="width:34px">#</th><th>来源</th><th>原话摘录</th><th style="width:70px">用于</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>小黑盒 · 玩家25170443<br>《DLC别填数值了》</td><td>「正常人要刷九把才能出一个紫色装备是何意味」「噩梦牛魔……战斗力飙到五万多，一般新手三万就过普通牛魔了吧」</td><td>无双专属</td></tr>
+        <tr><td>2</td><td>小黑盒 · 鼠鼠我呀又来冲浪了<br>《无双深度玩家全面测评新作》</td><td>「既保留了数值游戏和刷子游戏的弊端，又去除了氪金能够起到的减负作用」「不刷你又打不过去……只有无奈的回头刷装备刷材料」</td><td>坑 1</td></tr>
+        <tr><td>3</td><td>小黑盒 · 同上</td><td>「因为没指引和攻略，你只能去另一款游戏查找攻略……隐藏关不是误打误撞或者去查网游，大部分人不知道怎么进怎么打」</td><td>坑 3</td></tr>
+        <tr><td>4</td><td>小黑盒 · 同上</td><td>「开启宠物系统会指引我们抓一只火猴，但是火猴其实强度一般……目前紫鼠是最好的，所以我想一开始就应该抓一只紫鼠培养」</td><td>坑 2</td></tr>
+        <tr><td>5</td><td>小黑盒 · 同上</td><td>「道具没有图鉴，介绍没有来源，以至于我刷了半天」「捕捉后养成需要花很多材料……获得不确定的养成产物」</td><td>无双专属</td></tr>
+        <tr><td>6</td><td>小黑盒 · 摸鱼快乐小倩<br>《造梦无双宠物攻略》（669 赞）</td><td>「肝了好久通关了，给刚入坑的xdm来点干货。首先现版本宠物有三种，1.火火猴」——宠物选择是最高频的新手议题</td><td>坑 2</td></tr>
+        <tr><td>7</td><td>小黑盒 · 心雨宇<br>《造梦无双初体验报告》</td><td>「ui很简陋，配音也很差」「所有技能都没有冷却，只有最关键的烈焰闪有冷却」</td><td>坑 3</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">说明：本文为玩家经验整理，具体数值与系统名称随版本更新可能有变化，请以你所在服务器的当前版本为准。本文不构成充值建议。若你的目标读者主要是《造梦西游：无双》玩家，建议另起专版，配套调研表中的 10 条痛点可直接作为该版素材。</p>
+  </div>
+
+  <footer>造梦西游 · 零氪/微氪新手防劝退与资源规划指南 · 整理于 2026-12-01 · 补充真实截图调研于 2026-12-04</footer>
+</div>
+</body>
+</html>

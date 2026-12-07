@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>造梦西游：无双 · 页游老兵转化运营执行方案</title>
+<style>
+  :root{
+    --ink:#2b2118;--soft:#6a5a49;--paper:#fffdf7;--card:#fff;--line:#e8dcc4;
+    --red:#b8342a;--redbg:#fbe9e6;--gold:#b8862f;--goldbg:#fdf3dc;
+    --green:#3f7d55;--greenbg:#eaf4ed;--blue:#2f6b8a;--bluebg:#e8f2f7;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.72}
+  .wrap{max-width:920px;margin:0 auto;padding:0 20px 80px}
+  header{padding:44px 0 22px;text-align:center;border-bottom:2px solid var(--line)}
+  .kicker{display:inline-block;font-size:12px;letter-spacing:.18em;color:var(--gold);
+    border:1px solid var(--gold);border-radius:99px;padding:3px 14px;margin-bottom:12px}
+  h1{font-size:28px;margin:0 0 8px;color:var(--red)}
+  .sub{color:var(--soft);font-size:15px;margin:0}
+  .meta{margin-top:16px;font-size:13px;color:var(--soft)}
+  .meta span{margin:0 7px}
+
+  .notice{background:var(--goldbg);border-left:4px solid var(--gold);border-radius:0 8px 8px 0;
+    padding:14px 18px;margin:22px 0;font-size:14.5px}
+  .notice b{color:var(--red)}
+
+  nav{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 22px;margin:20px 0}
+  nav b{font-size:13px;color:var(--gold);letter-spacing:.1em}
+  nav .links{margin-top:9px;display:flex;gap:9px;flex-wrap:wrap}
+  nav a{font-size:14px;color:var(--soft);background:var(--goldbg);border:1px solid var(--line);
+    border-radius:99px;padding:5px 13px;text-decoration:none}
+  nav a:hover{color:var(--red);border-color:var(--red)}
+
+  section{padding-top:32px;scroll-margin-top:10px}
+  h2{font-size:21px;color:var(--red);margin:0 0 4px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+  h2 small{font-size:13px;color:var(--soft);font-weight:400;margin-left:8px}
+  h3{font-size:16px;color:var(--gold);margin:18px 0 8px}
+  .lead{font-size:14px;color:var(--soft);margin:10px 0 16px}
+  p{font-size:14.5px;margin:9px 0}
+  b{color:var(--ink)}
+
+  table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--card);
+    border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:13.5px}
+  th{background:var(--goldbg);text-align:left;padding:10px 12px;font-size:13px;border-bottom:1px solid var(--line)}
+  td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--soft)}
+  tr:last-child td{border-bottom:none}
+  td b{color:var(--ink)}
+  .blank{color:#b9a98f}
+
+  .copy{background:var(--bluebg);border-left:4px solid var(--blue);border-radius:0 8px 8px 0;
+    padding:13px 16px;margin:12px 0;font-size:14.5px;color:#1f4d63}
+  .copy b{color:var(--blue)}
+  .warn{background:var(--redbg);border-left:4px solid var(--red);border-radius:0 8px 8px 0;
+    padding:13px 16px;margin:12px 0;font-size:14.5px;color:#7a2620}
+  .warn b{color:var(--red)}
+  .ok{background:var(--greenbg);border-left:4px solid var(--green);border-radius:0 8px 8px 0;
+    padding:13px 16px;margin:12px 0;font-size:14.5px;color:#204f34}
+
+  .step{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:15px 18px;margin-bottom:11px}
+  .step .h{font-size:15px;font-weight:700;color:var(--ink);margin:0 0 6px}
+  .step .h span{color:var(--gold);font-size:12px;margin-right:8px}
+  .step p{margin:5px 0;font-size:14px;color:var(--soft)}
+
+  ul.clean{padding-left:20px;margin:10px 0}
+  ul.clean li{font-size:14.5px;margin:6px 0}
+
+  .foot{text-align:center;color:var(--soft);font-size:13px;margin-top:40px;
+    padding-top:20px;border-top:1px solid var(--line);line-height:1.9}
+  @media(max-width:600px){h1{font-size:23px}table{font-size:12px}th,td{padding:8px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">运 营 执 行 方 案 · 可 直 接 照 做</div>
+  <h1>页游老兵转化 · 运营执行方案</h1>
+  <p class="sub">《造梦西游：无双》Steam 版 · 不写新攻略，用现成内容做转化</p>
+  <div class="meta"><span>v1.0</span>·<span>2026-12-04</span>·<span>两周执行周期</span></div>
+</header>
+
+<div class="notice">
+  <b>执行原则：</b>所有发布内容都来自玩家原帖（下表列了出处），运营只做三件事——<b>选素材、换标题、指路</b>。不原创攻略、不与原帖比高低、不改原作者结论。目标是让页游老兵用最短路径完成"回来看看 → 上手 → 留下来"。
+</div>
+
+<nav>
+  <b>六 个 执 行 模 块</b>
+  <div class="links">
+    <a href="#s1">1 目标与指标</a>
+    <a href="#s2">2 渠道与标题</a>
+    <a href="#s3">3 两周排期</a>
+    <a href="#s4">4 互动动作与话术</a>
+    <a href="#s5">5 数据追踪表</a>
+    <a href="#s6">6 复盘与迭代</a>
+  </div>
+</nav>
+
+<section id="s1">
+  <h2>一、目标与指标 <small>把"转化"落到可填的数字</small></h2>
+  <p class="lead">总目标：把玩过页游的存量用户转成端游活跃玩家。分解为三层，数值为<b>建议起点，按你实际数据填</b>——我不编造基线。</p>
+  <table>
+    <tr><th>层级</th><th>指标</th><th>建议目标</th><th>为什么是这个指标</th></tr>
+    <tr><td><b>触达</b></td><td>三平台内容总曝光</td><td class="blank">____ 次</td><td>先看有没有人看到，再看别的</td></tr>
+    <tr><td><b>兴趣</b></td><td>收藏 / 关注数</td><td class="blank">____ 个</td><td>宠物攻略原帖 576 收藏，证明"收藏"是这品类的真实需求信号</td></tr>
+    <tr><td><b>转化</b></td><td>评论区"下载了 / 回去试试"出现次数</td><td class="blank">____ 条</td><td>不做诱导，只数真实反馈，比点击更可信</td></tr>
+    <tr><td><b>留存</b></td><td>7 天后仍在互动的用户</td><td class="blank">____ 人</td><td>运营看的是留下来的人，不是一次性流量</td></tr>
+  </table>
+  <div class="warn"><b>注意：</b>不要一上来追求"下载量"。你只有内容渠道，没有投放和渠道包，能准确测到的是互动与反馈。用真实反馈倒推转化，比编一个下载数字诚实。</div>
+</section>
+
+<section id="s2">
+  <h2>二、渠道与标题 <small>同一个素材，换标题就是新内容</small></h2>
+  <p class="lead">页游老兵在哪遇到问题就在哪搜。同样一篇素材，三个平台用三个标题——都指向原帖，不重复搬运正文。</p>
+  <table>
+    <tr><th>平台</th><th>用户状态</th><th>直接可用的标题</th><th>用什么素材</th></tr>
+    <tr><td><b>小黑盒</b></td><td>看评测、看攻略</td><td>「给页游老兵：这版你记得的机制有一半变了」</td><td>深度测评 S2 + 初体验 S4</td></tr>
+    <tr><td><b>百度贴吧</b></td><td>搜具体问题</td><td>「【老兵回归】火猴别急着养，看完这两篇再决定」</td><td>宠物攻略 S3 + 测评里的紫鼠结论</td></tr>
+    <tr><td><b>TapTap</b></td><td>看评价、下决定</td><td>「从页游过来的，隐藏关按 S+K 没反应？答案在这里」</td><td>17173 隐藏关实测 G1 + 测评 S2</td></tr>
+  </table>
+  <div class="copy"><b>标题写法规则（照着套）：</b>身份前缀（页游老兵 / 从页游过来的）+ 具体问题（火猴 / 隐藏关 / 技能没 CD）+ 答案指向（看完这两篇 / 答案在这里）。<b>不写</b>"震惊""必看""血泪史"，这类词在老兵社区反而降低信任。</div>
+</section>
+
+<section id="s3">
+  <h2>三、两周内容排期 <small>哪天发什么，已经排好</small></h2>
+  <p class="lead">第一周拉触达、测哪个话题有人理；第二周按反馈加码。每条都标明"用哪篇现成素材"，执行时不用再做选择。</p>
+  <table>
+    <tr><th style="width:60px">时间</th><th>平台</th><th>动作</th><th>素材来源</th><th>形式</th></tr>
+    <tr><td><b>D1</b></td><td>小黑盒</td><td>发"给页游老兵：这版你记得的机制有一半变了"，正文只放三条旧经验失效点 + 原帖链接</td><td>S2 深度测评</td><td>短帖 + 链接</td></tr>
+    <tr><td><b>D2</b></td><td>贴吧</td><td>发"火猴别急着养"，把宠物攻略和测评的紫鼠结论并列，指向两篇原帖</td><td>S3 + S2</td><td>短帖 + 双链接</td></tr>
+    <tr><td><b>D3</b></td><td>TapTap</td><td>发隐藏关问答帖，正文一句话答案 + 实测来源</td><td>G1 隐藏关</td><td>问答帖</td></tr>
+    <tr><td><b>D4</b></td><td>小黑盒</td><td>起话题 #造梦老兵回归#，让玩家晒宠物 / 隐藏关截图</td><td>无（UGC 拉动）</td><td>话题</td></tr>
+    <tr><td><b>D5</b></td><td>三平台</td><td>把当周评论里的高赞问题整理成一条"补充问答"，再指回原帖</td><td>用户评论</td><td>跟帖</td></tr>
+    <tr><td><b>D7</b></td><td>—</td><td>第一次数据复盘，填第 5 节表格，决定第二周加码方向</td><td>—</td><td>内部</td></tr>
+    <tr><td><b>D8–D11</b></td><td>反馈最好的平台</td><td>按第 6 节规则加码同类内容，每天 1 条</td><td>按反馈选</td><td>短帖</td></tr>
+    <tr><td><b>D14</b></td><td>—</td><td>第二次复盘，更新内容导航 v1.1，公开纠错记录</td><td>—</td><td>内部 + 更新</td></tr>
+  </table>
+  <div class="ok"><b>为什么这样排：</b>先发"旧经验失效"而不是攻略——因为你的目标用户是有基础的页游老兵，他们不会从头学，只会因为"我记得的不是这样"而停下来。这条最可能触发互动。</div>
+</section>
+
+<section id="s4">
+  <h2>四、互动动作与话术 <small>可以直接复制</small></h2>
+  <p class="lead">运营的另一半工作是"接话"。玩家评论里出现的痛点，当场补一条答案并指回原帖——不写新攻略，只做指路。</p>
+
+  <h3>动作 A · 话题引导（D4 发）</h3>
+  <div class="copy">
+    <b>话题：</b>#造梦老兵回归#<br><br>
+    <b>发帖文案（可复制）：</b><br>
+    「从页游过来的，说说你在这版第一件懵了的事。我先来：隐藏关按 S+K 没反应，后来才知道改成场景交互了。有同样经历的兄弟，答案我放评论区了，原帖是 17173 的实测帖。」<br><br>
+    <b>目的：</b>用"我也懵过"开场，降低老兵的自尊门槛——他们不会因为不懂而问，但会因为"别人也错了"而开口。
+  </div>
+
+  <h3>动作 B · 评论区补答案（每天做）</h3>
+  <div class="copy">
+    <b>触发条件：</b>评论里出现"火猴 / 隐藏关 / 没 CD / 打不过"任一关键词。<br><br>
+    <b>话术（可复制，替换关键词即可）：</b><br>
+    「这个楼上说得对，补充一句：火猴强度一般，三大常驻里紫鼠最好，但老鼠要推到火焰山才解锁。详细数据在这两篇原帖里 → [宠物攻略链接] + [深度测评链接]」<br><br>
+    <b>规矩：</b>只引用原帖结论，不自己下判断；拿不准的写"原帖里是这么说的，以实际游戏为准"。
+  </div>
+
+  <h3>动作 C · 纠错回应（全程）</h3>
+  <div class="copy">
+    <b>话术（可复制）：</b><br>
+    「这条是我整理错了，已改，谢谢指正。原帖在这里 → [链接]，以原作者为准。」<br><br>
+    <b>目的：</b>把错误公开修正并留痕，比装作没出错更能建立信任——这是运营账号起步阶段最有效的姿态。
+  </div>
+</section>
+
+<section id="s5">
+  <h2>五、数据追踪表 <small>每天填，空栏自己补</small></h2>
+  <p class="lead">只看四个数：曝光、收藏、评论、"回去试试"出现次数。表里的空栏是给你每天记的，我不填假数据。</p>
+  <table>
+    <tr><th>日期</th><th>平台</th><th>内容标题</th><th>曝光</th><th>收藏</th><th>评论</th><th>"回去试试"</th><th>备注</th></tr>
+    <tr><td>D1</td><td>小黑盒</td><td>机制变了</td><td class="blank">___</td><td class="blank">___</td><td class="blank">___</td><td class="blank">___</td><td class="blank">___</td></tr>
+    <tr><td>D2</td><td>贴吧</td><td>火猴别急着养</td><td class="blank">___</td><td class="blank">___</td><td class="blank">___</td><td class="blank">___</td><td class="blank">___</td></tr>
+    <tr><td>D3</td><td>TapTap</td><td>隐藏关问答</td><td class="blank">___</td><td class="blank">___</td><td class="blank">___</td><td class="blank">___</td><td class="blank">___</td></tr>
+    <tr><td>D4</td><td>小黑盒</td><td>话题 #造梦老兵回归#</td><td class="blank">___</td><td class="blank">___</td><td class="blank">___</td><td class="blank">___</td><td class="blank">___</td></tr>
+    <tr><td>D5</td><td>三平台</td><td>补充问答</td><td class="blank">___</td><td class="blank">___</td><td class="blank">___</td><td class="blank">___</td><td class="blank">___</td></tr>
+    <tr><td colspan="8" style="text-align:center;color:var(--gold)">第二周按第一周反馈方向继续填</td></tr>
+  </table>
+  <div class="warn"><b>别漏掉这一列：</b>"回去试试"出现次数——这是唯一能直接证明转化发生的数据。收藏多但不转化，说明内容有用但没打动；评论多但不转化，说明争议大但方向可能偏了。</div>
+</section>
+
+<section id="s6">
+  <h2>六、复盘与迭代 <small>一周后照这张表做决定</small></h2>
+  <table>
+    <tr><th>看到的现象</th><th>判断</th><th>下一周动作</th></tr>
+    <tr><td>某平台收藏明显高于其他</td><td>这个人群认这类内容</td><td>把该平台的发布频率翻倍，复用同素材换标题</td></tr>
+    <tr><td>"火猴 / 紫鼠"评论最多</td><td>宠物决策是真痛点</td><td>补齐三宠道具来源对照，做成一条可复制长图</td></tr>
+    <tr><td>"隐藏关"评论最多</td><td>入口缺失是真痛点</td><td>把隐藏关实测做成第一屏答案帖，其他内容后置</td></tr>
+    <tr><td>评论多但"回去试试"为零</td><td>内容引发了讨论但没推动行动</td><td>检查是否缺"点哪下载"的明确指路，补上</td></tr>
+    <tr><td>有人指出内容错误</td><td>信任机会，不是危机</td><td>用动作 C 话术公开修正，在内容导航的更新日志留痕</td></tr>
+    <tr><td>三平台都没什么互动</td><td>渠道或时机不对，不是内容不对</td><td>换发布时间（晚 8–10 点），别急着换素材</td></tr>
+  </table>
+  <div class="ok"><b>两周结束的交付：</b>一份填完的数据表 + 一份更新的内容导航 v1.1 + 一份公开纠错记录。这三样加在一起，才是一个能拿得出手的"运营项目贡献"——不是因为文章写得好，是因为有动作、有数据、有迭代。</div>
+</section>
+
+<div class="foot">
+  页游老兵转化 · 运营执行方案 · v1.0 · 2026-12-04<br>
+  全部素材来自玩家原帖：小黑盒 S1–S4、B 站 B1、17173 G1、腾讯文档 D1；运营只做筛选、换标题、指路。<br>
+  指标数值为建议起点，实际以执行后填写为准；内容版权归原作者。
+</div>
+</div>
+</body>
+</html>

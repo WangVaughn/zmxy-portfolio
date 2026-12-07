@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>造梦西游：无双 · 卡关急救词条库</title>
+<style>
+  :root{
+    --ink:#2b2118;--soft:#6a5a49;--paper:#fffdf7;--card:#fff;--line:#e8dcc4;
+    --red:#b8342a;--redbg:#fbe9e6;--gold:#b8862f;--goldbg:#fdf3dc;
+    --green:#3f7d55;--greenbg:#eaf4ed;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.72}
+  .wrap{max-width:820px;margin:0 auto;padding:0 18px 70px}
+  header{padding:40px 0 20px;text-align:center;border-bottom:2px solid var(--line)}
+  .kicker{display:inline-block;font-size:12px;letter-spacing:.22em;color:var(--gold);
+    border:1px solid var(--gold);border-radius:99px;padding:3px 14px;margin-bottom:12px}
+  h1{font-size:28px;margin:0 0 8px;color:var(--red)}
+  .sub{color:var(--soft);font-size:14px;margin:0}
+
+  .searchbox{margin:22px 0 8px;background:var(--card);border:2px solid var(--gold);
+    border-radius:12px;padding:14px 18px}
+  .searchbox label{display:block;font-size:12px;color:var(--gold);font-weight:700;
+    letter-spacing:.1em;margin-bottom:7px}
+  .searchbox input{width:100%;border:none;border-bottom:1px solid var(--line);
+    padding:6px 0;font-size:16px;background:transparent;color:var(--ink);outline:none;
+    font-family:inherit}
+  .searchbox input:focus{border-color:var(--gold)}
+  .count{font-size:13px;color:var(--soft);margin:12px 0 8px}
+
+  .item{background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:18px 22px;margin-bottom:12px;scroll-margin-top:12px}
+  .item .q{font-size:16px;font-weight:700;color:var(--ink);margin:0 0 10px}
+  .item .q em{font-style:normal;color:var(--red)}
+  .answer{background:var(--greenbg);border-left:4px solid var(--green);
+    border-radius:0 8px 8px 0;padding:11px 14px;font-size:15px;color:#204f34;margin-bottom:12px}
+  .answer b{color:#123a24}
+  .why{font-size:14px;color:var(--soft);margin:0 0 8px}
+  .steps{margin:0;padding-left:20px}
+  .steps li{font-size:14px;color:var(--soft);margin:5px 0}
+  .tags{margin-top:12px;display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+  .tag{font-size:12px;color:var(--soft);background:var(--goldbg);
+    border-radius:5px;padding:2px 8px;cursor:pointer;border:1px solid transparent}
+  .tag:hover{border-color:var(--gold)}
+  .cp{font-size:12px;color:var(--soft);background:#fff;border:1px solid var(--line);
+    border-radius:5px;padding:2px 8px;cursor:pointer;margin-left:auto}
+  .cp:hover{color:var(--red);border-color:var(--red)}
+  .empty{text-align:center;color:var(--soft);padding:40px 0;font-size:15px;display:none}
+  .foot{text-align:center;color:var(--soft);font-size:13px;margin-top:36px;line-height:1.9}
+  @media(max-width:560px){h1{font-size:23px}.item{padding:15px 16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">遇 到 问 题 再 来 看</div>
+  <h1>卡关急救词条库</h1>
+  <p class="sub">不用从头学。把你正在搜的那句话打进下面的框，答案在第一屏。</p>
+</header>
+
+<div class="searchbox">
+  <label>你搜的是什么？（输关键词即可，如"牛魔王""紫鼠""隐藏关"）</label>
+  <input id="q" type="text" placeholder="在这里输入你卡住的问题……" autocomplete="off">
+</div>
+<div class="count" id="count"></div>
+
+<div id="list">
+
+<div class="item" data-k="牛魔王 第三形态 打不过 变身 boss 大招">
+  <p class="q">牛魔王第三形态打不过，是不是战力不够？</p>
+  <div class="answer"><b>不是战力问题，是变身时机问题。</b>第三形态大招覆盖面广，硬碰硬会被秒；变身留到它出招后的硬直窗口再开，别开场就交。</div>
+  <p class="why">很多页游老兵把怒气当"存着翻盘的保命符"，这版没有无双爆气，改成变身，是输出窗口技能。存到残血再用等于把爆发当回血。</p>
+  <ol class="steps"><li>先别贪刀，看清三阶段的起手动作。</li><li>它出完招有硬直，那一下开变身。</li><li>血量低于三成时拉开距离，不要贴身连。</li></ol>
+  <div class="tags"><span class="tag">牛魔王</span><span class="tag">变身</span><span class="tag">页游老兵</span><button class="cp">复制</button></div>
+</div>
+
+<div class="item" data-k="噩梦牛魔 战力 数值 五万 三万 难度 打不过">
+  <p class="q">噩梦牛魔战力差一万多，是不是要继续刷级？</p>
+  <div class="answer"><b>刷不了级，30 级就封顶了。</b>满级之后差距只在三处：装备词条、法宝五行、宠物。按"隐藏关戒指 → 宠物 → 法宝木属性"这个顺序查，比刷小怪有用。</div>
+  <p class="why">有玩家实测吐槽「噩梦牛魔战斗力飙到五万多，一般新手三万就过普通牛魔」。这不是让你堆到五万，是提示你配置漏了东西——等级这条路已经封死。</p>
+  <ol class="steps"><li>赤云颠隐藏关戒指拿了没？回血回蓝，最直接的容错。</li><li>宠物是不是还空着或只有火猴？</li><li>法宝有没有木属性减 CD？</li></ol>
+  <div class="tags"><span class="tag">噩梦牛魔</span><span class="tag">30级封顶</span><button class="cp">复制</button></div>
+</div>
+
+<div class="item" data-k="隐藏关 怎么进 水帘洞 潜龙渊 赤云颠 箱子 触手 爱心 S+K 水晶宫">
+  <p class="q">隐藏关怎么进？我在水帘洞一直按 S+K 没反应</p>
+  <div class="answer"><b>按键指令取消了，全改成场景交互。</b>三个隐藏关：水帘洞第三景跟箱子往下跳／潜龙渊第二景打章鱼触手／赤云颠打爱心。</div>
+  <p class="why">页游里水帘洞第一处有水的地方按 S+K 进水晶宫，那是旧版本。端游的判断标准变了：<b>场景里长得像装饰、但能被攻击命中的东西，就是入口。</b></p>
+  <ol class="steps"><li>水帘洞第三景 → 跟着箱子往下跳。</li><li>潜龙渊第二景 → 有个章鱼触手，打一下。</li><li>赤云颠 → 有个爱心，打一下，给的戒指回血回蓝不错。</li></ol>
+  <div class="tags"><span class="tag">隐藏关</span><span class="tag">水帘洞</span><span class="tag">潜龙渊</span><span class="tag">赤云颠</span><button class="cp">复制</button></div>
+</div>
+
+<div class="item" data-k="紫鼠 怎么抓 捕捉道具 火焰山 神兽森林 老鼠 宠物">
+  <p class="q">紫鼠怎么抓？捕捉道具在哪刷？</p>
+  <div class="answer"><b>紫鼠要推到火焰山才解锁。</b>它是火猴／蛇／紫鼠三只常驻里最强的，教程送的火猴只适合过渡。</div>
+  <p class="why">游戏里<b>没有道具图鉴、也不写来源</b>。有玩家认定"道具应该在神兽森林"，刷了几十趟全是空的。别凭印象猜掉落。</p>
+  <ol class="steps"><li>前期先用蛇过渡，蛇的捕捉道具去刷螃蟹。</li><li>推到火焰山后把资源转给紫鼠。</li><li>只养一只，不要火猴、蛇、紫鼠一起喂。</li></ol>
+  <div class="tags"><span class="tag">紫鼠</span><span class="tag">捕捉道具</span><span class="tag">火焰山</span><button class="cp">复制</button></div>
+</div>
+
+<div class="item" data-k="火猴 要不要养 教程 初始宠 强度 宠物无双">
+  <p class="q">教程让我抓火猴，这个要不要练？</p>
+  <div class="answer"><b>凑合用可以，别投入资源。</b>玩家实测原话：「火猴其实强度一般……三大常驻里紫鼠是最好的，所以我想一开始就应该抓一只紫鼠培养。」</div>
+  <p class="why">系统引导不等于最优解，这是这版最典型的一个坑。宠物在这里权重很高，有人戏称"宠物无双"——后期大部分时候靠宠物带人物过关。</p>
+  <ol class="steps"><li>火猴先用来开荒，强化材料别往它身上砸。</li><li>蛇过渡（道具刷螃蟹）。</li><li>火焰山解锁后换紫鼠，集中养这一只。</li></ol>
+  <div class="tags"><span class="tag">火猴</span><span class="tag">宠物</span><button class="cp">复制</button></div>
+</div>
+
+<div class="item" data-k="法宝 五行 木属性 减CD 成长 怎么刷 莲花 花瓣">
+  <p class="q">法宝是先刷五行还是先刷成长？</p>
+  <div class="answer"><b>先刷五行，其中木属性减 CD 最优先。</b>五行比成长难刷；顺序反了等于白刷。前期三五行过渡即可，但至少要有木。</div>
+  <p class="why">玩家攻略原话：「法宝最好先刷出全五行属性，再去刷成长，五行比成长难刷。前期可以先三五行先过渡，但最好要有木属性减 CD。」</p>
+  <ol class="steps"><li>先锁五行目标，别一上来堆成长。</li><li>木属性减 CD 出了就停手，先去推图。</li><li>后期再补成长。</li></ol>
+  <div class="tags"><span class="tag">法宝</span><span class="tag">五行</span><span class="tag">木属性</span><button class="cp">复制</button></div>
+</div>
+
+<div class="item" data-k="无双爆气 没有 怒气 变身 为什么 改名">
+  <p class="q">无双爆气怎么放？怒气满了按不出</p>
+  <div class="answer"><b>这版没有爆气，改成"变身"了。</b>名字里的"无双"就是从这来的。它是输出窗口技能，不是攒满就全屏清场的翻盘按钮。</div>
+  <p class="why">TapTap 玩家原话：「游戏里的无双变成了变身，那无双爆气呢，当然是把无双移到了名字里……那我缺的无双爆气谁给我补」。老玩家最容易卡在这一条。</p>
+  <ol class="steps"><li>怒气满就找机会用，不要存。</li><li>优先在 BOSS 硬直窗口开。</li><li>别把它当保命技能留到残血。</li></ol>
+  <div class="tags"><span class="tag">无双爆气</span><span class="tag">变身</span><span class="tag">页游老兵</span><button class="cp">复制</button></div>
+</div>
+
+<div class="item" data-k="技能 没有冷却 只有烈焰闪 CD 手感 连招">
+  <p class="q">为什么技能都没有冷却？是不是我设置错了</p>
+  <div class="answer"><b>没设置错，这版本来就几乎全无 CD，只有烈焰闪有。</b>连招从"排技能表"变成了手速和浮空衔接。</div>
+  <p class="why">玩家测评原话：「所有技能都没有冷却，只有最关键的烈焰闪有冷却」「人物手感很差，跑起来都是慢吞吞的感觉」。页游老兵会下意识留技能，结果是多余的。</p>
+  <ol class="steps"><li>别留技能，能连就连。</li><li>烈焰闪是唯一有 CD 的，当位移和保命用。</li><li>旧连段（闪→挑空→火魔斩）仍能接，但伤害曲线重算过。</li></ol>
+  <div class="tags"><span class="tag">技能冷却</span><span class="tag">烈焰闪</span><button class="cp">复制</button></div>
+</div>
+
+<div class="item" data-k="被动技能 吸血 装哪个 技能槽 一个">
+  <p class="q">被动技能装哪个？每个槽只能装一个</p>
+  <div class="answer"><b>先装吸血。</b>它是这版最直接的容错来源。先解决"活得下来"，再考虑加伤。</div>
+  <p class="why">开局主动技能全解锁，但被动要靠专门道具解锁，而且每个技能槽只能装一个。选择焦虑从"学不到"变成了"装哪个"。</p>
+  <ol class="steps"><li>优先解锁吸血被动。</li><li>生存稳了再换输出类被动。</li><li>别指望每个槽都装满。</li></ol>
+  <div class="tags"><span class="tag">被动</span><span class="tag">吸血</span><button class="cp">复制</button></div>
+</div>
+
+<div class="item" data-k="守护属性 装备词条 攻击 暴击 强化石 宝石">
+  <p class="q">装备强化先强化什么？守护属性有用吗？</p>
+  <div class="answer"><b>先武器、再防具；守护属性基本没用。</b>词条往攻击、暴击走。30 级封顶的前提下，防御类收益最低。</div>
+  <p class="why">攻略作者原话：「因为 30 级最高级，装备属性其实没啥侧重，攻击、暴击可以优先，不过守护属性确实没啥用，不建议带上。」</p>
+  <ol class="steps"><li>强化石先喂武器和防具。</li><li>宝石选攻击／暴击。</li><li>带守护词条的装备可以放一放。</li></ol>
+  <div class="tags"><span class="tag">装备</span><span class="tag">强化</span><span class="tag">守护</span><button class="cp">复制</button></div>
+</div>
+
+<div class="item" data-k="30级 满级 之后 干什么 练级 经验 上限">
+  <p class="q">30 级满级之后还能干什么？经验条不动了</p>
+  <div class="answer"><b>满级是设计好的，不是 BUG。</b>之后战力只来自三条线：装备词条、法宝、宠物。经验条不会动，别再回去刷小怪。</div>
+  <p class="why">老玩家的反射是"打不过就练级"，这条在端游同时失效——没有练级这条解法，也没有氪金这条解法（免费单机无内购）。</p>
+  <ol class="steps"><li>查隐藏关戒指拿了没。</li><li>查宠物是不是空着／只有火猴。</li><li>查法宝有没有木属性减 CD。</li></ol>
+  <div class="tags"><span class="tag">30级</span><span class="tag">满级</span><button class="cp">复制</button></div>
+</div>
+
+<div class="item" data-k="紫色装备 爆率 刷几把 九把 第二章 肝">
+  <p class="q">紫装爆率是不是太低了？要刷多少把？</p>
+  <div class="answer"><b>有玩家实测是"九把出一个"，但也有人说几小时就能通关。</b>两种说法都对，差别在你有没有抓对宠物、有没有拿隐藏关那枚戒指。</div>
+  <p class="why">单机版把爆率专门调高了，不需要刷到吐。真正浪费时间的不是刷装备，是<b>凭猜测刷错图</b>——比如去找根本不存在的道具掉落点。</p>
+  <ol class="steps"><li>先把宠物和戒指补齐，再回头刷装备。</li><li>每关对应固定几件装备，认准了再刷。</li><li>有提升会直接提示穿上，别自己比对半天。</li></ol>
+  <div class="tags"><span class="tag">爆率</span><span class="tag">紫装</span><button class="cp">复制</button></div>
+</div>
+
+<div class="item" data-k="内容少 删了很多 幻境 灵丹 坐骑 宠物 培养 评价 差评">
+  <p class="q">为什么评价两极？是不是内容删了很多</p>
+  <div class="answer"><b>确实少，但少得有原因。</b>这是 14 周年怀旧作，只有七魔王篇、15 道主线、30 级封顶。玩家原话：「端上桌内容太少」「造二的图应附带幻境去刷灵丹，坐骑和宠物的培养也缺少很多」。</div>
+  <p class="why">上线 48 小时好评率一度 68%。差评集中在内容量和"没那味了"；好评集中在免费、无内购。想要当年 1:1 复刻会失望，想花一个周末重走七魔王篇则性价比很高。</p>
+  <ol class="steps"><li>把它当一轮完整体验，不要当长线养成。</li><li>想深挖坐骑宠物系统的，这版确实不够。</li><li>后续角色和内容可能走 DLC，别按"等唐僧出了再玩"规划。</li></ol>
+  <div class="tags"><span class="tag">评价</span><span class="tag">内容量</span><button class="cp">复制</button></div>
+</div>
+
+<div class="item" data-k="页游 账号 存档 继承 角色 唐僧 八戒 沙僧 能不能 转职">
+  <p class="q">页游的号能继承吗？能不能选唐僧八戒？</p>
+  <div class="answer"><b>都不能。</b>这是单机新作，只有悟空一个可操控角色，页游账号不继承，Steam 云存档重新开始。</div>
+  <p class="why">官方定位是怀旧之作、以孙悟空为主角。玩家社区判断后续角色可能以 DLC 形式加入，但官方没承诺。</p>
+  <ol class="steps"><li>不要为了等角色而推迟体验。</li><li>现在的 15 关就是一轮完整内容。</li><li>渠道服/官服数据不互通的老经验，在这一版不适用。</li></ol>
+  <div class="tags"><span class="tag">角色</span><span class="tag">存档</span><span class="tag">页游老兵</span><button class="cp">复制</button></div>
+</div>
+
+<div class="item" data-k="分身流 技能流派 燃血 悟空 技能搭配">
+  <p class="q">悟空技能怎么点？分身流还是燃血流？</p>
+  <div class="answer"><b>分身流。</b>玩家攻略的结论是「悟空技能流派建议分身流，燃血还差点意思」。</div>
+  <p class="why">技能开局全解锁，不用一层层学，所以真正的选择在流派和被动上。这版技能几乎无 CD，分身的持续输出更容易打满。</p>
+  <ol class="steps"><li>主点分身方向。</li><li>被动槽先给吸血。</li><li>燃血流可以先放着，不急着试。</li></ol>
+  <div class="tags"><span class="tag">分身流</span><span class="tag">技能</span><button class="cp">复制</button></div>
+</div>
+
+</div>
+
+<div class="empty" id="empty">没找到这个关键词。试试"牛魔王""紫鼠""隐藏关""爆气""被动"。</div>
+
+<div class="foot">
+  每条都可以单独复制去发帖。找到不对的欢迎指出——尤其是掉落和数值，版本更新最容易让它们过期。<br>
+  内容来自玩家实测与公开攻略整理，非官方说明。
+</div>
+</div>
+
+<script>
+const items=[...document.querySelectorAll('.item')];
+const q=document.getElementById('q'),count=document.getElementById('count'),empty=document.getElementById('empty');
+function filter(){
+  const k=q.value.trim().toLowerCase();
+  let n=0;
+  items.forEach(it=>{
+    const text=it.textContent+it.dataset.k;
+    const ok=!k||text.toLowerCase().includes(k);
+    it.style.display=ok?'':'none';
+    if(ok)n++;
+  });
+  count.textContent=k?'找到 '+n+' 条词条':'共 '+items.length+' 条词条 · 直接输关键词筛选';
+  empty.style.display=n?'none':'block';
+}
+q.addEventListener('input',filter);
+filter();
+
+document.getElementById('list').addEventListener('click',e=>{
+  const b=e.target.closest('.cp'); if(!b)return;
+  const it=b.closest('.item');
+  const txt=it.querySelector('.q').textContent+'\n'+it.querySelector('.answer').textContent+'\n'
+    +[...it.querySelectorAll('.steps li')].map((x,i)=>(i+1)+'. '+x.textContent).join('\n');
+  navigator.clipboard.writeText(txt).then(()=>{
+    b.textContent='已复制 ✓';setTimeout(()=>b.textContent='复制',1600);
+  }).catch(()=>{b.textContent='手动复制';});
+});
+
+document.querySelectorAll('.tag').forEach(t=>{
+  t.addEventListener('click',()=>{q.value=t.textContent;filter();window.scrollTo({top:0,behavior:'smooth'});});
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-page-node-id="L2kXdWqmVzPUEI1cCVKcqy" data-dm-ref="1"><head data-page-node-id="fWGx4BkYeNuNfvJgtxVA7p">
+<meta charset="UTF-8" data-page-node-id="8GnfrolBHwqz1Z1Xhnhkqq">
+<meta name="viewport" content="width=device-width, initial-scale=1.0" data-page-node-id="s1zrLIqUsMkgmrquFqc7f3">
+<title>《造梦西游：无双》老兵迁移指南 · 你记得的，和你记错的</title>
+<style>
+  :root{
+    --ink:#2b2118; --ink-soft:#5b4b3c; --paper:#fffdf7; --paper-2:#fff8ea;
+    --line:#e8dcc4; --red:#b8342a; --red-soft:#fbe9e6; --gold:#b8862f;
+    --gold-soft:#fdf3dc; --green:#3f7d55; --green-soft:#eaf4ed; --blue:#2f5d7c; --blue-soft:#eaf1f6;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+    line-height:1.78;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px 80px}
+
+  header{padding:52px 0 34px;text-align:center;border-bottom:2px solid var(--line)}
+  .eyebrow{display:inline-block;font-size:13px;letter-spacing:.22em;color:var(--gold);
+    border:1px solid var(--gold);border-radius:99px;padding:4px 16px;margin-bottom:18px}
+  h1{font-size:32px;line-height:1.38;margin:0 0 14px;color:var(--red);letter-spacing:.02em}
+  .sub{color:var(--ink-soft);font-size:16px;margin:0 auto;max-width:640px}
+  .meta{margin-top:18px;font-size:13px;color:var(--ink-soft)}
+  .meta span{display:inline-block;margin:0 8px}
+  .tags{margin-top:18px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+  .tag{background:var(--paper-2);border:1px solid var(--line);border-radius:6px;
+    padding:4px 12px;font-size:13px;color:var(--ink-soft)}
+
+  .lead{margin:32px 0 0;background:var(--gold-soft);border-left:4px solid var(--gold);
+    padding:18px 22px;border-radius:0 10px 10px 0;font-size:15px;color:var(--ink-soft)}
+  .lead b{color:var(--ink)}
+  .lead p{margin:0 0 8px}
+  .lead p:last-child{margin:0}
+
+  /* 本节目录 */
+  .toc{margin:26px 0 0;background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 24px}
+  .toc h4{margin:0 0 12px;font-size:14px;color:var(--gold);letter-spacing:.1em}
+  .toc ol{margin:0;padding-left:22px;columns:2;column-gap:34px}
+  .toc li{margin:6px 0;font-size:14.5px}
+  .toc a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--line)}
+  .toc a:hover{color:var(--red);border-color:var(--red)}
+  @media(max-width:620px){.toc ol{columns:1}}
+
+  section{margin-top:48px;scroll-margin-top:20px}
+  .sec-title{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+  .sec-num{background:var(--red);color:#fff;font-size:14px;font-weight:700;
+    width:34px;height:34px;border-radius:8px;display:flex;align-items:center;justify-content:center;flex:none}
+  h2{font-size:23px;margin:0;color:var(--ink)}
+  .sec-desc{color:var(--ink-soft);font-size:14px;margin:0 0 22px 46px}
+
+  /* 惯用语 */
+  .gloss{background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px 0;font-size:14.5px}
+  .gloss div{display:flex;gap:14px;padding:11px 22px;border-top:1px dashed var(--line)}
+  .gloss div:first-child{border-top:none}
+  .gloss dt{flex:none;width:132px;font-weight:700;color:var(--red)}
+  .gloss dd{margin:0;color:var(--ink-soft)}
+  @media(max-width:620px){.gloss div{flex-direction:column;gap:2px}.gloss dt{width:auto}}
+
+  table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;
+    box-shadow:0 1px 3px rgba(0,0,0,.04);font-size:14.5px;margin-top:6px}
+  th{background:var(--red);color:#fff;text-align:left;padding:13px 16px;font-weight:600;font-size:14px}
+  td{padding:13px 16px;border-top:1px solid var(--line);vertical-align:top}
+  tr:nth-child(even) td{background:#fffcf5}
+  .tbl-old td:first-child{font-weight:700;color:var(--ink-soft);width:132px;white-space:nowrap}
+  .tbl-res td:first-child{font-weight:700;color:var(--red);white-space:nowrap;width:120px}
+  .no{color:var(--red);font-weight:600}
+  .yes{color:var(--green);font-weight:600}
+  @media(max-width:640px){
+    table{font-size:13px}
+    td,th{padding:10px 11px}
+    .tbl-old td:first-child,.tbl-res td:first-child{width:auto;white-space:normal}
+  }
+
+  .pit{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;
+    padding:20px 24px;margin-bottom:16px}
+  .pit h3{margin:0 0 4px;font-size:18px;color:var(--red)}
+  .badge{display:inline-block;background:var(--red-soft);color:var(--red);
+    font-size:12px;border-radius:4px;padding:2px 8px;margin-right:8px;vertical-align:middle}
+  .pit .why{margin:8px 0;font-size:15px}
+  .lab{display:inline-block;font-size:12px;color:var(--gold);border:1px solid var(--gold);
+    border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
+  .case{background:#fff;border:1px dashed var(--gold);border-radius:8px;
+    padding:12px 14px;margin-top:12px;font-size:14px;color:var(--ink-soft)}
+  .case b{color:var(--gold)}
+  .fix{margin-top:12px;font-size:14.5px;color:var(--green);background:var(--green-soft);
+    border-radius:8px;padding:12px 14px}
+  .fix b{color:var(--green)}
+
+  /* 箭头流程 */
+  .flow{margin-top:6px}
+  .step{position:relative;background:#fff;border:1px solid var(--line);border-radius:10px;
+    padding:15px 20px 15px 54px;margin-bottom:10px}
+  .step::before{content:"⬇";position:absolute;left:20px;top:14px;color:var(--gold);font-size:14px}
+  .step .k{display:block;font-weight:700;color:var(--ink);font-size:15.5px;margin-bottom:3px}
+  .step .v{display:block;font-size:14px;color:var(--ink-soft)}
+  .step .lv{font-size:12px;color:var(--gold);border:1px solid var(--gold);border-radius:4px;
+    padding:0 6px;margin-left:8px;vertical-align:1px}
+  .step.last::before{content:"✔";color:var(--green)}
+  .warn{background:#fff5f2;border:1px solid #f2cfc6;border-left:4px solid var(--red);
+    border-radius:0 8px 8px 0;padding:13px 16px;margin:14px 0;font-size:14px;color:var(--ink-soft)}
+  .warn b{color:var(--red)}
+
+  .faq{border-top:1px solid var(--line);margin-top:6px}
+  .faq .qa{padding:16px 0;border-bottom:1px solid var(--line)}
+  .faq .q{font-weight:700;font-size:15.5px;color:var(--ink);margin:0 0 6px}
+  .faq .q span{color:var(--gold);margin-right:8px}
+  .faq .a{margin:0;font-size:14.5px;color:var(--ink-soft)}
+
+  .appendix{margin-top:60px;border-top:2px solid var(--line);padding-top:10px}
+  .appendix h2{font-size:20px;color:var(--ink-soft);margin-top:30px}
+  .src{font-size:13.5px}
+  .src td:first-child{color:var(--ink-soft);white-space:normal;width:auto;font-weight:600}
+  .src a{color:var(--gold);text-decoration:none;word-break:break-all}
+  .note{font-size:13px;color:var(--ink-soft);background:#f6f2e9;border-radius:8px;padding:14px 18px;margin-top:24px}
+  .sign{margin-top:30px;padding:18px 22px;background:var(--blue-soft);border-radius:10px;
+    font-size:14px;color:var(--blue);border:1px solid #cfdfe9}
+  footer{text-align:center;color:var(--ink-soft);font-size:13px;margin-top:50px;padding-top:24px;border-top:1px solid var(--line)}
+</style>
+<style id="__dm_no_drag_style__">* { -webkit-user-drag: none !important; }</style><style id="__dm_bindable_badge_style__">[data-sp-bindable="database"]{outline:1px dashed #0088ff;outline-offset:2px;border-radius:4px;}[data-sp-bindable="database"] *{pointer-events:none !important;transition:none !important;animation:none !important;}[data-sp-bindable="database"]{transition:none !important;animation:none !important;}</style></head>
+<body data-page-node-id="AUo9X2xcTJ4Ib8CfqFa43Q" style="">
+<div class="wrap" data-page-node-id="nyim2FkZz09nx4xb4zyV7n">
+
+<header data-page-node-id="1RLkoveLBKq3jM955ioi8S">
+  <div class="eyebrow" data-page-node-id="NcJ5BGsBS8aA3U0lMcT3aq">老 兵 迁 移 手 册</div>
+  <h1 data-page-node-id="CiBy5dIgApR4PgWvOM0GaK">《造梦西游：无双》<br data-page-node-id="FObUiCksnAl54YGMDBuyAF">你记得的，和你记错的</h1>
+  <p class="sub" data-page-node-id="T4Vyf3JfnDy5v4XNzi6y0m">写给玩过 4399 页游《七魔王篇》、现在想在 Steam 上重走一遍的上仙——你不需要从零开始，你需要改掉五个旧习惯。</p>
+  <div class="meta" data-page-node-id="6lR3ctj1ZQC0tKGvVvvv6D"><span data-page-node-id="rNUacFJeBbpl0RQVez0TCM">版本：Steam 免费单机版</span><span data-page-node-id="bKc766eOKeBwyiMyoOpxJi">等级上限 30 级</span><span data-page-node-id="wZRUp5v5WRWS3NEteF8NaI">整理于 2026-12</span></div>
+  <div class="tags" data-page-node-id="20nFSczVR1o7j2UMfZHzIJ"><span class="tag" data-page-node-id="nREaL5TG39pbwOuBQn6zmQ">页游 → 端游</span><span class="tag" data-page-node-id="aGslDG41SkXl6s2kfiDADk">非新手向</span><span class="tag" data-page-node-id="dLXjoGMTaPwsoZgX9MTfJh">含 3 个隐藏关位置</span><span class="tag" data-page-node-id="RhdjfMnCZnXtmv7QyjJd1E">全流程可查</span></div>
+</header>
+
+<div class="lead" data-page-node-id="BsvmAgDmL8UusBDBZD9JYD">
+  <p data-page-node-id="lKsDKk5SM5BPigCoYl8p8w"><b data-page-node-id="GhRa3SyGwghXqz0UnjtXlG">这份文档不教你怎么玩造梦西游。</b>你早就会了——烈焰闪接升龙斩接火魔斩，牛魔王第三形态别贪刀，这些都是肌肉记忆。</p>
+  <p data-page-node-id="z5c3eMFZJMQF1qVNzZOjmY">它只解决一件事：<b data-page-node-id="6Kdh0QGOdzAvVB3JrXeN2p">十四年过去，游戏重做了，而你的手感还停在 2011 年。</b>哪些经验能直接带走，哪些会把你带进坑里，这份手册一条条标出来。</p>
+</div>
+
+<div class="toc" data-page-node-id="Ri5WBcfDJhFuSIhKkgx1qy">
+  <h4 data-page-node-id="meumVbyPdECZa3IlpcLk40">本节目录（点击可跳转）</h4>
+  <ol data-page-node-id="pFmOLMfbrFmErvNjqYkoDj">
+    <li data-page-node-id="4WvaBrlEsNMmzzCz9KbBTE"><a href="#s0" data-page-node-id="NMiDVEN91xIGf6dgwwJv11">惯用语：本文专用</a></li>
+    <li data-page-node-id="gkcC3Y7Jiezb7BV4v3q45G"><a href="#s1" data-page-node-id="YqlQqUU6VeRLfwuXzB6TLG">记忆校准：六处"看着一样"</a></li>
+    <li data-page-node-id="KmW79irx1sJqFG6pqj6NpI"><a href="#s2" data-page-node-id="2ywjujEPId862E0rZotRbS">你带得走的三样东西</a></li>
+    <li data-page-node-id="PrwkQXON4aQtcSZAjBFSv4"><a href="#s3" data-page-node-id="kjGYJzfwTqe8OUSKYfz32p">专坑老玩家的三个坑</a></li>
+    <li data-page-node-id="ug1EnqQlbhMkIsRjtZb3is"><a href="#s4" data-page-node-id="HivE5LZLq24bOZmUZTLpBn">0→30 级迁移路线</a></li>
+    <li data-page-node-id="wpyZeqBVPflkRu8O17D40Q"><a href="#s5" data-page-node-id="Y35GSIaFLCu9NfNEnDK3Vu">资源优先级表</a></li>
+    <li data-page-node-id="qA7hzTlVOXrL7ibt6lkWKG"><a href="#s6" data-page-node-id="BwnoYAshWQggBHsAT7PL2V">老玩家五问</a></li>
+    <li data-page-node-id="hhuDsR0kIHwbFuOnMYNRyY"><a href="#s7" data-page-node-id="eIGgbyPDDNYzjwKhiB9Lw4">资料来源与版本说明</a></li>
+    <li data-page-node-id="ZFeztHSQ96h2u9be4rYSTY"><a href="#s8" data-page-node-id="6madptQvmO0y2oJDbdUawG">附录 B · 素材使用台账</a></li>
+  </ol>
+</div>
+
+<!-- ========== 0 惯用语 ========== -->
+<section id="s0" data-page-node-id="tyFC9j8IOh8YTIzTyR0fls">
+  <div class="sec-title" data-page-node-id="LPW7yzMHc9vSJGQzGKpzSj"><div class="sec-num" data-page-node-id="OFEq427FwdvRHLEhrbpPiH">0</div><h2 data-page-node-id="IALSk0TJmmftx3JbUGGEGK">惯用语：本文专用</h2></div>
+  <p class="sec-desc" data-page-node-id="86tnZv17eo6kaiMZSCdAcY">先统一口径，避免后文看不懂。这套写法参考了玩家自维护的《OL 详解·造梦百科》，它把黑话先定义再使用的做法是对的，这里沿用。</p>
+
+  <dl class="gloss" data-page-node-id="rQCMoJR1jn57s4cOMjvxj9">
+    <div data-page-node-id="cXaIGNVr7d3tlZNlZcYDUn"><dt data-page-node-id="VKtqspvG3o2oBdpfZCEuMe">页游 / 初代</dt><dd data-page-node-id="AHYR2iciZrdrS3PUo46DwF">特指 4399《造梦西游·七魔王篇》，2011 年前后的第一代网页版。本文说的"你记得的"全部指这一代。</dd></div>
+    <div data-page-node-id="wwyFuNsEBdJA7E86vr2xxv"><dt data-page-node-id="texFX2pjPzmlyKogrMOvJh">端游</dt><dd data-page-node-id="makOSdHGeHrjOT6aN9rdd9">2025 年 8 月 15 日上线 Steam 的《造梦西游：无双》，免费、单机、无内购。不是手游《造梦无双》，两者同名但不是一个东西。</dd></div>
+    <div data-page-node-id="uDUhuAEQCoMdiHZKpD5Ixl"><dt data-page-node-id="dCQ1iPbsx3mpwkDt5xWtw2">无双爆气</dt><dd data-page-node-id="NIsgu7kJlKCAlWPtfJEjSH" style="">页游里怒气攒满后按 空格键 释放的无双状态。端游<b data-page-node-id="cMqzE7Vb79KgsaAKN0hHPy">没有这个机制</b>，改成了"变身"。</dd></div>
+    <div data-page-node-id="4EKhfZ59UeSSssSpSie4La"><dt data-page-node-id="XY0d1fmtM38OAAvVijSSuT">变身</dt><dd data-page-node-id="EdtGLeSuq1Hf1CVVp19CuJ">端游的替代机制，效果接近变身系技能，不再是全屏爆气清场。名字里的"无双"就是这么来的。</dd></div>
+    <div data-page-node-id="rsaFOHwVcLP2Oov0V22FCc"><dt data-page-node-id="gLuKX2J7r1pgsu0t9HVBqf">五行 / 成长</dt><dd data-page-node-id="wmkyeEgFZPExG4x2IKT7UH">法宝的两个独立词条维度。五行（金木水火土）决定法宝特效方向，成长决定数值上限。两者要分开刷。</dd></div>
+    <div data-page-node-id="aYoSphph4uZfbUNwC37f8w"><dt data-page-node-id="1pjPg9tHeAizD3mzAU1pBN">捕捉道具</dt><dd data-page-node-id="EEamegm0IgONCrXAnYYYOr">喂给野生兽宠使其可捕捉的消耗品。不同宠要不同道具，不是通用的。</dd></div>
+    <div data-page-node-id="fq4H41dauad0BuAKmE9TZ0"><dt data-page-node-id="GC9p4Aa9bM0AMJGWB4HSK9">三阶段</dt><dd data-page-node-id="GteDrWAvYnWpIvEBCBDDrP">BOSS 血量分段触发的形态变化。端游的牛魔王沿用页游三形态设计，但出招节奏有调整。</dd></div>
+    <div data-page-node-id="BulnGwGYmaq3xi0L8jYjss"><dt data-page-node-id="lGfyA0mMYCxjv9ES6tdcMM">隐藏关</dt><dd data-page-node-id="HTlKZxnDFBnHYLpfqVlnYH">不进主线也能拿装备的支线图。端游三个，进入方式全部改成了场景交互，<b data-page-node-id="AAfZ8FYnUlV8OHuxsbCHtV">不再有按键指令</b>。</dd></div>
+  </dl>
+</section>
+
+<!-- ========== 1 记忆校准 ========== -->
+<section id="s1" data-page-node-id="cL57K7Rkc1MstOP1YQQ1fQ">
+  <div class="sec-title" data-page-node-id="drE1s6M9uTeqaXDwICepkl"><div class="sec-num" data-page-node-id="pWc87tq7x18wTgTUwMI1sk">1</div><h2 data-page-node-id="BcxJXvKqlU4mJcZQTUkYUU">记忆校准：六处"看着一样"</h2></div>
+  <p class="sec-desc" data-page-node-id="mCJSPlfzgwrtwqHtnqqWE2">下面六条，是老兵进来第一天最容易判断失误的地方。不是新东西不会，而是旧经验在这儿会给出错误答案。</p>
+
+  <table class="tbl-old" data-page-node-id="LNmsr9mcTCYs78rxsWq99y">
+    <thead data-page-node-id="yosEK6eqaR8DL1kraCH6zv"><tr data-page-node-id="bupAjWSbFrvHpbpWEoB89D"><th data-page-node-id="JnBts8fEaUCHsrzaCldCMx">系统</th><th data-page-node-id="xH9hy2R1s85zzIrszWZB9s">你记得的（页游）</th><th data-page-node-id="yOtudVYMVpuMJk0m8sMAhG">端游实际</th></tr></thead>
+    <tbody data-page-node-id="SvipLQm6r2qIgih3n2W9ye">
+      <tr data-page-node-id="4GKor1rW1XOCpbDByaGTV7">
+        <td data-page-node-id="vQb1FxwgxI6M9Srb0ZCuu5">可选角色</td>
+        <td data-page-node-id="oEcelfdwI3Fjj3GqYgLvbw">悟空 / 八戒 / 沙僧 / 唐僧，四选一，各有流派</td>
+        <td data-page-node-id="4Ek9CnPWrdC7ml9pP4JM0x"><b data-page-node-id="dDbeXpyG9jJwRxAsGpj8xw">只有悟空一个可操控角色。</b>官方说法是"以孙悟空作为游戏主角"，后续角色可能走 DLC。想玩唐僧奶妈流这条线，这一版没有。</td>
+      </tr>
+      <tr data-page-node-id="AaYvkN7tIrGLhaP81Gv0JY">
+        <td data-page-node-id="yXiBAo4C4TxzqQg3cMYuJz">怒气机制</td>
+        <td data-page-node-id="RBNFUhPDwYt5ZEhCui6XLG">攒满怒气 → 放无双爆气，全屏清场</td>
+        <td data-page-node-id="EMxV0i6XDwrvzfoRPL18pI"><b data-page-node-id="yKBRJn7QZ0tjL4cIdNRJBK">爆气没了，换成"变身"。</b>怒气不再是一个"攒满就放"的保险，而是一个需要判断时机的资源。老习惯是留着当保命符，现在留着就是浪费。</td>
+      </tr>
+      <tr data-page-node-id="EHXZn2WHYaDv9KDk75T8CA">
+        <td data-page-node-id="LZRqJM5q6CypD1Qrr44ToE">技能获取</td>
+        <td data-page-node-id="DUCzTC4peHloUpI5ThV0jY">打怪掉技能书，一本本学，慢慢成型</td>
+        <td data-page-node-id="8x6yGekkCy8xoy3KRN8wNz"><b data-page-node-id="ku0OFMgJxGb0eeBHVCoBjG">开局技能全解锁。</b>但每个技能槽<b data-page-node-id="vPEMmFVrBXrb2BDTkoX179">只能装一个被动</b>，被动要靠专门道具解锁。选择焦虑从"学不到"变成了"装哪个"。</td>
+      </tr>
+      <tr data-page-node-id="DavDhw1VXzpJxo1t2DHeZB">
+        <td data-page-node-id="np7CcQLliTJ8Bh7PVenI3T">等级</td>
+        <td data-page-node-id="Cwj9tOqBLSLTh5Be4wE3DT">能一直练，等级是硬通货</td>
+        <td data-page-node-id="Wi2TyqmszRTpISrYzFkAO0"><b data-page-node-id="kDDCnDvtMX4AVlWUmnWIKW">30 级封顶。</b>满级之后战力只来自装备词条、法宝、宠物三条线。<span class="no" data-page-node-id="hfP8xRDx6NsBJBqlaUxSTh">"再练两级就打得过了"这条路，这一版没有。</span></td>
+      </tr>
+      <tr data-page-node-id="XTFcNzRY4WHrQzzTz3WbjY">
+        <td data-page-node-id="0Mx5R8PMweVlfIGKIJTS79">付费</td>
+        <td data-page-node-id="Nb9qLouhjtjm7Ao7wIAtbx">点券、时装、充值礼包，氪金能省时间</td>
+        <td data-page-node-id="ZCDg8qwsb2EFSdrGJ63Lvn"><b data-page-node-id="ow0W4zF4eWG2Vw3js91ifw">免费单机，无内购。</b>没有商城、没有月卡、没有"氪一点就顺了"。卡关只能靠刷和改配置，钱解决不了。</td>
+      </tr>
+      <tr data-page-node-id="2CcWJ6bjwcbFr7gmQXXSME">
+        <td data-page-node-id="xk3MQKVAoTq1Lq0kncCxAQ">隐藏入口</td>
+        <td data-page-node-id="J9jBCek3uwYopoG13BMNFP">水帘洞第一处有水的地方按 <b data-page-node-id="egwhpvdDSFfi1beSnBII5c">S+K</b> 进水晶宫</td>
+        <td data-page-node-id="5wApm5o1VsP3e2uXVu1yUb"><b data-page-node-id="08GQs5IgHh1OZmIDqrzzAg">按键指令没了，全部改成场景交互</b>：跳箱子、打触手、打爱心。三个隐藏关的准确位置见<a href="#s3" style="color:var(--gold)" data-page-node-id="IBLelMkAbFzudoF2NcrEgo">第三部分坑三</a>。</td>
+      </tr>
+      <tr data-page-node-id="OU8dSkaGmFGbf0XCLvvC8w">
+        <td data-page-node-id="CJjwFFws1GbwM1ovUHy3Dn">技能冷却</td>
+        <td data-page-node-id="xSkOL03Meq5KKiq54nfwxm">每个技能都有 CD，要算着放，一套连招是有节奏的</td>
+        <td data-page-node-id="DGGDOeRKcHKdLwXdLsa7o0"><b data-page-node-id="YS9GkXc8vSrlb9AXr8ZxZc">几乎所有技能都没有冷却，只有烈焰闪有。</b>玩家原话——「最关键的是，所有技能都没有冷却，只有最关键的烈焰闪有冷却」。这意味着连招从"排技能表"变成了"手速和浮空衔接"，<span class="no" data-page-node-id="CLnnz6A1bOcMQqeYWEbPhZ">老玩家的节奏感会过剩</span>：你会下意识留着技能，结果发现根本不用留。</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="warn" data-page-node-id="BPAMnE9M8W6bQh5OEC1ZY9">
+    <b data-page-node-id="jknE6Wh0MlG06dXU7qOOmy">注意！</b>最容易出事的是第 4 条和第 5 条。页游养成的"卡关就练级""卡关就氪一点"两个反射，在端游里<b data-page-node-id="F9iuLMIdbndUheSKHY4F5l">同时失效</b>。很多人上线两天给差评，说的其实就是这件事——不是游戏难，是旧解法不管用了。
+  </div>
+</section>
+
+<!-- ========== 2 你能带走的 ========== -->
+<section id="s2" data-page-node-id="BrjUTEkZJ0EVT132mvulyP">
+  <div class="sec-title" data-page-node-id="c7EDQ73EmlZg3WWtkxMZCn"><div class="sec-num" data-page-node-id="Oo3RzQI0Ecd26CWfHRiqeg">2</div><h2 data-page-node-id="Wcq8uGIhHqnBfwyQGSsdbF">你带得走的三样东西</h2></div>
+  <p class="sec-desc" data-page-node-id="jLFTcmaJTAsSFqleSXKf6B">先说好消息。老玩家在这版里不是弱势群体，有三样东西是纯新手要花十几个小时才能建立的。</p>
+
+  <div class="pit" style="border-color:#cfe3d5;background:var(--green-soft)" data-page-node-id="iQuUxmE7w4sirl6pYcBrGK">
+    <h3 style="color:var(--green)" data-page-node-id="DQm77KtUGglQjrsQrWxHDG">一、BOSS 的出手节奏</h3>
+    <p class="why" data-page-node-id="5ZwLgFgGphA8gfQAE3jypV">端游的关卡是七魔王篇原样复刻，猕猴王、蛟魔王、牛魔王的招式骨架没变。老玩家第一次见到牛魔王第三形态就知道要拉开距离——这个反应新手练不出来。</p>
+    <p class="why" style="color:var(--ink-soft);font-size:14px" data-page-node-id="KTbz8VmvGkJddSOmJaDVaQ">能带走的程度：<b class="yes" data-page-node-id="jiWXDIl1PQS2KjbkJU6lxM">高</b>。数值和前摇有调整，但"这招要往哪躲"的判断基本通用。</p>
+  </div>
+
+  <div class="pit" style="border-color:#cfe3d5;background:var(--green-soft)" data-page-node-id="bq7nC8FPsmlBdQzUG3W2mu">
+    <h3 style="color:var(--green)" data-page-node-id="W8E2kIwBvGxnCtFg90DypG">二、掉落逻辑的直觉</h3>
+    <p class="why" data-page-node-id="7gnwix2yFkZdNGAoyMWh5N">页游时代你就知道"戒指在哪个位置打爆率高""这件装备该去哪一关刷"。端游沿用同一套思路：<b data-page-node-id="kO14q3EcaLGnVmNJBE8jZH">每关对应固定几件装备，可反复挑战，爆率被刻意调高了</b>（单机版专门做的减负）。</p>
+    <p class="why" style="color:var(--ink-soft);font-size:14px" data-page-node-id="SrWuHSvevPo64ePENjtGMf">能带走的程度：<b class="yes" data-page-node-id="zyUw4RASY02wfQJGacZx83">高</b>。认图、认怪、认该刷什么，这套老本行仍然是效率的核心。</p>
+  </div>
+
+  <div class="pit" style="border-color:#cfe3d5;background:var(--green-soft)" data-page-node-id="ROWKDIiWfVYBzm8hnhLex7">
+    <h3 style="color:var(--green)" data-page-node-id="EbCncBgzZoj3LFASH3pXQC">三、连招体系</h3>
+    <p class="why" data-page-node-id="JIbmRxV3AxunzA4qDDrito">烈焰闪、升龙斩、火魔斩、火眼金睛、筋斗云——招式名和衔接逻辑都还在，"烈焰闪接近 → 升龙斩挑空 → 火魔斩收尾"依旧是悟空的通用起手。端游还加了浮空连段和必杀慢镜头。</p>
+    <p class="why" style="color:var(--ink-soft);font-size:14px" data-page-node-id="tzhsXeVmCefQffwDLU6OME">能带走的程度：<b class="yes" data-page-node-id="Pr6QQceSV9SkWePz14x7Kd">中高</b>。手感更顺了，但别指望旧连段能一套打死——伤害曲线重算过。</p>
+  </div>
+</section>
+
+<!-- ========== 3 三个坑 ========== -->
+<section id="s3" data-page-node-id="u777NfYDYGmh5aoJsYx8oR">
+  <div class="sec-title" data-page-node-id="otoSZTDgBupngsCVbGpcqW"><div class="sec-num" data-page-node-id="VB3fgPOY8OYOAu2ExNRAGX">3</div><h2 data-page-node-id="iNdDNWWr1GUw496RMSPaCV">专坑老玩家的三个坑</h2></div>
+  <p class="sec-desc" data-page-node-id="TTgx1nETqgzXW3wKhUQsZ1">这三个坑新手基本踩不到，只有玩过页游的人会踩。因为它们的触发条件，正是你的"经验"。</p>
+
+  <div class="pit" data-page-node-id="ZvkN3FdzgERJ7RTafjJkmD">
+    <h3 data-page-node-id="FiaCS5rxB5E2tDscARCC1V"><span class="badge" data-page-node-id="avRYPb9B98PnK5emXpJAiV">坑一</span>怒气满了不敢用，一直在等"无双"</h3>
+    <p class="why" data-page-node-id="WS1KiUQiqGzoNIG69CZDAb"><span class="lab" data-page-node-id="ZGF9qceRb71D4DGRfJLx7I">表现</span>打 BOSS 时怒气条满了却一直不放，想留到最后一阶段当保命技，结果被耗死；或者放完发现"怎么没清屏"，怀疑自己按错了键。</p>
+    <p class="why" data-page-node-id="pHyijMAgF3FL3uJCzSeTfW"><span class="lab" data-page-node-id="an4sykdMsNFpav41CZQ4a9">为什么老玩家会踩</span>页游的无双爆气是全屏清场 + 无敌帧，是"翻盘按钮"。这个记忆太深，端游把机制换成变身后，<b data-page-node-id="U2JR4pewPlyF1tPoGWWgJQ">逻辑已经从"存着翻盘"变成"卡着输出"</b>。</p>
+    <div class="case" data-page-node-id="4iqjgFQtp2WSzkarhb3OIP"><b data-page-node-id="o1MWkyfCGDxbZNDYBRAM7n">实测反馈：</b>玩家评测原文——「游戏里的无双变成了变身，那无双爆气呢，当然是把无双移到了名字里……那我缺的无双爆气谁给我补」。这条吐槽说的就是机制替换带来的落差。</div>
+    <div class="fix" data-page-node-id="1DSknTujMhl7sV3GoKT8mJ"><b data-page-node-id="mWikPHmFzrfvpfCcswrXo4">正确做法：</b>把怒气当成一段爆发输出的开关，出现在 BOSS<b data-page-node-id="aqBtkjVUYoTbGtVC4sVhOE">破防或硬直窗口</b>时就用掉，不要存。存到残血再放，等于把一个输出技能用成回血技能，亏。</div>
+  </div>
+
+  <div class="pit" data-page-node-id="QjmbMXimXEkAx3WHC715Wj">
+    <h3 data-page-node-id="49HQbTWXHyInoD6rYOryoA"><span class="badge" data-page-node-id="GCF6kQzw2UGbjFOfPdkSHV">坑二</span>打不过就回头练级——可这一版 30 级就满了</h3>
+    <p class="why" data-page-node-id="86eWsvZVqpyGczPBlw4yi2"><span class="lab" data-page-node-id="m6lb9gWjeDbzWmXdDh9X0S">表现</span>卡在牛魔王，第一反应是"回去刷两波小怪升两级"；发现经验条不动了，再怀疑是不是漏了什么系统没开。</p>
+    <p class="why" data-page-node-id="loJrduGpfYmICtgRmKly9o"><span class="lab" data-page-node-id="Jn4TBhSBvOmDqQxraXHBWj">为什么老玩家会踩</span>页游里等级是硬通货，练级是最稳的解法。端游上限 30 级，官方截图里就直接标着"30 级 已达版本最大等级"。<span class="no" data-page-node-id="PddtMKmyjyTwQq0Viiq2qS">满级之后，你和小怪之间只差配置。</span></p>
+    <div class="case" data-page-node-id="3AMoIiXIi7aVybeEafTqz7"><b data-page-node-id="8sbNJelUjCGxwTYYciFTxV">实测反馈：</b>攻略作者的原话——「因为 30 级最高级，装备属性其实没啥侧重，攻击、暴击可以优先，不过守护属性确实没啥用，不建议带上」。这句话的潜台词是：<b data-page-node-id="4toGogHDBEFpKvJrOXGC0V">等级不再稀释装备，所以每一条属性都开始变得重要</b>。</div>
+    <div class="case" data-page-node-id="UcgedKJlak8FR5ej0rznIy"><b data-page-node-id="4fWsOELoVLawyE0qXqSRU3">玩家原话（小黑盒长测评）：</b>「本质还是个刷子游戏，不断的刷材料升战力属性才好推关，但是作为单机游戏太过枯燥，不刷你又打不过去……只有无奈的回头刷装备刷材料。」同一篇里还有一句更具体的：<b data-page-node-id="Nv3AddfW1WJqBDXx0vPI3h">「第二章就原形毕露了，正常人要刷九把才能出一个紫色装备。」</b><br data-page-node-id="quI6p43WIGsffaO8tuU0HF">
+    <span style="font-size:13px" data-page-node-id="YUVFyMPHNtbDees6JMOjvJ">但 TapTap 上的评测说"几小时即可轻松通关"。<b data-page-node-id="su104kXueW3FTin6WVQHRw">两个说法都是真的</b>——差别在于有没有抓对宠物、有没有拿隐藏关那枚戒指。这正是我要说的：<span class="yes" data-page-node-id="QUpRt4g1zQP29qzm0zQDO7">刷的量你控制不了，刷的方向你可以。</span></span></div>
+    <div class="fix" data-page-node-id="QMqzCzdONaMoNuXrjJxczj"><b data-page-node-id="1OH9NzFdzXSa69bSBFq8EH">正确做法：</b>卡关先查三件事，按顺序——① 武器和防具的强化等级是不是同级里最低的；② 法宝五行有没有刷出<b data-page-node-id="FcJIEZ670zP1yrO4rKmkeH">木属性减 CD</b>；③ 宠物是不是还空着。这三件补完，比刷十波怪有用。</div>
+  </div>
+
+  <div class="pit" data-page-node-id="VJGtyTKzETClNrMd5HKUYP">
+    <h3 data-page-node-id="ILpDZcPrMxY12z2xI04znX"><span class="badge" data-page-node-id="2pwY0ZtbqKir10eF4m3ajW">坑三</span>满地图找 S+K，找不到隐藏关</h3>
+    <p class="why" data-page-node-id="VaRvXFspL2IaHGXzD3Qb6L"><span class="lab" data-page-node-id="QAPI4o8w6uA3GfcOuhsvNh">表现</span>在水帘洞的每处水面按 S+K，按到怀疑键盘坏了；最后通关了才发现自己漏了三个隐藏关，戒指和回血回蓝属性全没拿到。</p>
+    <p class="why" data-page-node-id="yICma5MoB82heCRJZ6jZvu"><span class="lab" data-page-node-id="HLqyhAWQ1pF5uH5JEuHSCR">为什么老玩家会踩</span>页游的隐藏入口是<b data-page-node-id="neeADpB3KNw6Z4PK2444Wf">操作指令</b>——水帘洞第一处有水的地方按 S+K 进水帘洞水晶宫。端游取消了指令式入口，改成<b data-page-node-id="DJorR2n2eCoCr1y6C467LD">场景交互</b>：打一下、跳一下。老玩家根本不会想到"那个箱子是可以跳的"。</p>
+    <div class="case" data-page-node-id="34qDZCFhyzJ14tHtZ2BONL">
+      <b data-page-node-id="F9tUMMt5bP2WLYFa4Tr77a">玩家原话（小黑盒）：</b>「隐藏关不是误打误撞或者去查网游，大部分人不知道怎么进」。<br data-page-node-id="YijerR3gzIrUCiYqo4eFKh">
+      <span style="font-size:13px" data-page-node-id="KYab7WCKjaNFlrRLECKk2j">这条评论是本文坑三的起点——它说明问题不在"难"，而在"没提示"，而老玩家恰恰是最容易被自己的旧经验误导的一批人。</span>
+    </div>
+    <div class="case" data-page-node-id="w2GzeexF2BaR8brQjRabsE">
+      <b data-page-node-id="gL81CXKjNGKOtHSybdu2L3">三个隐藏关的准确位置（实测）：</b><br data-page-node-id="Sp96AhWKMueLDbEbRl9ujJ">
+      1、<b data-page-node-id="S62FZn3nMvZUR80Sh1dyaP">水帘洞</b>——第三景，跟着箱子往下跳。<br data-page-node-id="0CSYDFtSNuyCxgZnqq0pRT">
+      2、<b data-page-node-id="LTkoBXJ1AT7E48YWJ44D5u">潜龙渊</b>——第二景，有个章鱼触手，打一下。<br data-page-node-id="aR9R7X4K9Usk9VIUhbORwC">
+      3、<b data-page-node-id="orE1BDDI7FFQctLVtfkw8I">赤云颠</b>——有个爱心，打一下。这里给的戒指<b data-page-node-id="RldJAPqQosflDjj87GdsoG">回血回蓝属性不错</b>，别漏。
+    </div>
+    <div class="fix" data-page-node-id="jCczCdlZjmH6HC7vlSV3fh"><b data-page-node-id="3xAMm5XuijevNuJWwk7WIq">正确做法：</b>进图先做的事从"找水面"改成"看有没有可疑的箱子、触手、爱心"。判断标准很简单——<b data-page-node-id="IstC6arG0L0x7oXLFQ4pzd">场景里长得像装饰、但能被攻击命中的东西，就是入口</b>。</div>
+  </div>
+</section>
+
+<!-- ========== 4 路线 ========== -->
+<section id="s4" data-page-node-id="NpFJTqnzpwM37DJAjGFWzR">
+  <div class="sec-title" data-page-node-id="8LvO1suzOqSPro2itWgSPj"><div class="sec-num" data-page-node-id="sMEn2bPzkNCXalvzYjFrtF">4</div><h2 data-page-node-id="DLamvhrReqsI36oGzxYi97">0→30 级迁移路线</h2></div>
+  <p class="sec-desc" data-page-node-id="VBH8vNMd48C2VXyEIBFH4R">因为满级只有 30 级、主线只有十五道关卡，所以这不是"前期攻略"，而是<b data-page-node-id="BTlPg8sdTSktRs0zSeOJl8">全程攻略</b>。按下面顺序走，几小时能通。</p>
+
+  <div class="flow" data-page-node-id="bNwFLTsmGX3fflVNzvi8Bd">
+    <div class="step" data-page-node-id="ztGYuLqgTFQlb1KaqcWkvU"><span class="k" data-page-node-id="cGtsFxHq62OhjNOLiv7TSt">花果山<span class="lv" data-page-node-id="ukSzeNXtxfHX6Cn2zr20WJ">1–3 级</span></span><span class="v" data-page-node-id="ntf46lAwB8zbP9Z1Z8uZNS">别急着推图。这一段只做一件事：把手感找回来。旧连段能不能接上、闪避的判定有多宽、跳跃高度改没改，都在这里试。顺路打掉被关在笼子里的猴子，它会帮你打——两只以上会叠起来丢石头，这就是宠物系统的前身。</span></div>
+    <div class="step" data-page-node-id="uPuoiQIZheeUaLsRcW5t02"><span class="k" data-page-node-id="jgEuCn2KtIlqlxjPXmVq4w">水帘洞 1–3 景<span class="lv" data-page-node-id="iFXpuljAgcWNRCJ8hegs4B">猕猴王</span></span><span class="v" data-page-node-id="DKxgXj8xLCepUm9AZ9WlCk">第三景，跟着箱子往下跳 → <b data-page-node-id="EevHwz3r61cd9cNRKZw2eE">隐藏关 1</b>。猕猴王的"通风回旋"和页游一样是横向突进，往它背后绕。</span></div>
+    <div class="step" data-page-node-id="Dty2cCthRuvU8vdqdxJp4A"><span class="k" data-page-node-id="aAaToINHDDdGBvGtBhe0fp">潜龙渊<span class="lv" data-page-node-id="u4MmqfUL7tjymCQ66rWUE7">蛟魔王 / 东海龙王</span></span><span class="v" data-page-node-id="lPnE5e207a7pbdPE6PHbWe">第二景，章鱼触手打一下 → <b data-page-node-id="MmcVmLP2ZcjajtHSrbKWIK">隐藏关 2</b>。这一段顺便刷<b data-page-node-id="Fd4rB4tnKzqzhmuJHbMcoe">螃蟹</b>——蛇的捕捉道具就靠它。法宝"葫芦"在这一带解锁。</span></div>
+    <div class="step" data-page-node-id="Lz0Nuv3IB6RwW6vtF0wDRI"><span class="k" data-page-node-id="GpxbGA3SuIMEatNwPbWf17">解锁葫芦后：抓宠，目标紫鼠<span class="lv" data-page-node-id="fvJferaGW28tZ6HFvgbPEu">战力跳一档</span></span><span class="v" data-page-node-id="3UyoMBbvDmS2gPKCoThKju">葫芦两个用途：战斗里把敌人吸过来打，以及去专门的地图<b data-page-node-id="9A9YOJalV7Q6e0A4V88rZj">捕捉兽宠</b>。教程会引你抓<b data-page-node-id="DvwecEerverEGl1QrA01sG">火猴</b>，先凑用，但它强度一般；<b data-page-node-id="MkX5PNcYoORqccjFWCAlMo">三只常驻（火猴 / 蛇 / 紫鼠）里紫鼠最强</b>，老鼠要推到<b data-page-node-id="J6jD0NAukA0lsroeYbN3en">火焰山</b>才解锁。宠物在这版偏强，成型能顶掉一大截输出压力。</span></div>
+    <div class="step" data-page-node-id="o1QXpovPOpE3fx7hfuFczT"><span class="k" data-page-node-id="LMLEexgiVAFAlUcHdyuwgT">牛魔谷 / 赤云颠<span class="lv" data-page-node-id="iJyK9JumFnYNzCeqZxNgBi">中段</span></span><span class="v" data-page-node-id="xHJgEf3WCdxigLh0cdmZYg">赤云颠那个<b data-page-node-id="MljphPKzwbtWpz7iheBvUY">爱心</b>打一下 → <b data-page-node-id="5MfxX3d6NbeO546DebhaN0">隐藏关 3</b>，给的戒指回血回蓝，性价比最高的一件，优先拿。</span></div>
+    <div class="step" data-page-node-id="kOgsCPP5c0IpuZJsaWDk3H"><span class="k" data-page-node-id="q7KjY8Op32HMsPcFeGBZHD">回头补配置<span class="lv" data-page-node-id="loMIcvAS0Jho1TDPCujWuK">此处是关键分水岭</span></span><span class="v" data-page-node-id="ZeFiMoFcwJ3NUKb7E3yCyT">装备强化（武器 → 防具）、法宝刷五行（<b data-page-node-id="LgcnmK1grNFOLkgTiziLGd">优先木属性减 CD</b>）、被动槽装<b data-page-node-id="uPHLhDcWwUKJp2LGlF76aY">吸血</b>。这三件不做，后面 BOSS 会硬得像墙。</span></div>
+    <div class="step last" data-page-node-id="GVKbGvdUnMoQ2hQSk4mDM4"><span class="k" data-page-node-id="2jQNr00jHwLjdksb3oOheu">牛魔王三阶段<span class="lv" data-page-node-id="ouv8EexpWCzXaWQPdcBUFL">终局</span></span><span class="v" data-page-node-id="2BBHAYjiRV8sHk7E0SPXuD">第三形态大招覆盖面广，硬碰硬必被秒。变身在它出招后摇时开，不要开场就交。熟招之后是流程怪，不是数值怪。</span></div>
+  </div>
+
+  <div class="warn" data-page-node-id="WCjrJSLVqQN4DNgFkGHLXf">
+    <b data-page-node-id="wADCXFLHoTnnzEkglJRANU">注意！</b>这条路线的顺序是有依据的：先把宠物和法宝补上再打中后段，因为端游的战力来源高度集中在"装备 + 法宝 + 宠物"三条线，而等级这条线在 30 级就封死了。<b data-page-node-id="MdUwQdTxw1DDTKkX6Prij9">先补短板再推图，比先推图再补装备少死很多次。</b>
+  </div>
+</section>
+
+<!-- ========== 5 资源表 ========== -->
+<section id="s5" data-page-node-id="DsmS9bLNhdMpki6LgNC1Zj">
+  <div class="sec-title" data-page-node-id="6LSAmhJYJ7aoBACNwPsLC3"><div class="sec-num" data-page-node-id="CZSuRlGJWNincqsoWBlpyZ">5</div><h2 data-page-node-id="Sfc5lo0r197cfy9KlbVK4N">资源优先级表</h2></div>
+  <p class="sec-desc" data-page-node-id="bPK6cCjaD5NKvZVc6PrmvA">端游没有点券、没有元宝，所以这张表里没有"钱"这一行。所有资源都是刷出来的，浪费＝重刷。</p>
+
+  <table class="tbl-res" data-page-node-id="Q2cVFKQZz9nFFGZdYnwm2B">
+    <thead data-page-node-id="S57RhmDs2AjUEPGzVuZaHm"><tr data-page-node-id="KzKrcCxM0XlCC6WLRPTfAk"><th data-page-node-id="pRytd1DvlKCZ7NQ8RVkKpa">资源</th><th data-page-node-id="eD9eU0L1KIWNW27wTJOPYi">优先投给</th><th data-page-node-id="9KQFRb6sVYhoYUrCETexww">不要浪费在</th></tr></thead>
+    <tbody data-page-node-id="aShmruPxcG9TiJFRpsPzQK">
+      <tr data-page-node-id="vgAQvswn6uZAhOeCPAeS73">
+        <td data-page-node-id="FZWAl2FSSmdihWiwCTXuyV">强化石</td>
+        <td class="yes" data-page-node-id="uAOFIVMawLMTB3ISqEpjQT">武器 → 防具。<br data-page-node-id="h26OjrFqBb3FpyF1xUz50m">先把两件拉到同级上限，再考虑其他部位。</td>
+        <td class="no" data-page-node-id="f167dQKHeIXuTO39pQOkpL">带"守护"词条的装备。<br data-page-node-id="z4OiLJmqu0N65C2n0qV7oo">30 级封顶的前提下，防御类收益最低，攻略作者的结论是"守护属性确实没啥用"。</td>
+      </tr>
+      <tr data-page-node-id="zZCkFRzHq0DilkblAN7ddS">
+        <td data-page-node-id="9hWDpBcBFxWy7MUubZQK6U">法宝材料<br data-page-node-id="xoCYzyRDt7cYmkq62P1fsH">（花瓣等）</td>
+        <td class="yes" data-page-node-id="Ipd99cJ2Wp9viFmETKASgm">先把法宝<b data-page-node-id="2nuvsCHq2FdhXks4glTGlG">五行刷全</b>，其中<b data-page-node-id="V92QN6re9yP1lVMbuFtoEn">木属性减 CD</b> 是第一优先；五行齐了再刷成长。<br data-page-node-id="gdfVd9Ib2CW5umCmW54DKg">前期可先用"三五行"过渡。</td>
+        <td class="no" data-page-node-id="Dbu7fTT9rYiOTfIP7P6Sf0">先刷成长、后刷五行。<br data-page-node-id="8s6ddU51corDBruQmPZhAB">顺序反了等于白刷——五行比成长难出，先啃硬骨头。</td>
+      </tr>
+      <tr data-page-node-id="z74IUdnYcCItLOaQkCkZCz">
+        <td data-page-node-id="Ubul0Kuy4bxBHn3zXwjPRQ">捕捉道具</td>
+        <td class="yes" data-page-node-id="JnKzqOjIunHgGuNuI4eSyj">目标先定<b data-page-node-id="qxyplsmHEbQrFZAUNXfAss">紫鼠</b>（火猴 / 蛇 / 紫鼠三只常驻里最强），再考虑别的。<br data-page-node-id="UpuFEkXrdYAIiIjEIUfEKQ">蛇的道具去刷<b data-page-node-id="D35IkeH9350wBuRvxu8Mrf">螃蟹</b>；老鼠要推到<b data-page-node-id="i6AyTxBrYvgDG8w3roB3OT">火焰山</b>才解锁。</td>
+        <td class="no" data-page-node-id="GHd2phPKR3SRIQaZyG7TvF">凭印象猜掉落地图。<br data-page-node-id="qf5cRck5gbFzd2OGodTRke">游戏内<b data-page-node-id="c2bYUtuAKu6nYtoTJsQpI8">没有道具图鉴、不写来源</b>——有玩家认定"应该在神兽森林"，刷了几十趟全是空的。刷之前先确认来源。</td>
+      </tr>
+      <tr data-page-node-id="CewRxv4z1NNEAq5sSkmnXI">
+        <td data-page-node-id="18yaH12yhhKWFdD985LGNX">宝石</td>
+        <td class="yes" data-page-node-id="S3UtBo6nZ2oHAnk494k13D">攻击、暴击。<br data-page-node-id="N5TZcl1716swJGYNKmewGJ">按输出方向堆，收益最直接。</td>
+        <td class="no" data-page-node-id="O3nJWsVfPqj1EsISGdHCiu">生命、防御类宝石的过量堆叠。<br data-page-node-id="jGahzGByIXXZ7M8jzPVnNu">不是不能用，是优先级排在后面。</td>
+      </tr>
+      <tr data-page-node-id="ncZ4yG3ATZSxHnoK7WECzq">
+        <td data-page-node-id="5HTFGFEpgI2mXy1f4qdPpX">技能 / 被动道具</td>
+        <td class="yes" data-page-node-id="meEU64ziG8yiqUts166GhG"><b data-page-node-id="ijaO1Ad1y5yS3lmtfpmdf2">吸血被动</b>优先解锁。<br data-page-node-id="lC7YL464gd2irAzGgtuI10">它是这版最直接的容错来源。</td>
+        <td class="no" data-page-node-id="lVjA0DfROZeS9lw2Ge1DPp">每个技能槽只装一个被动，别指望全都要。<br data-page-node-id="0tEqEudFjX6CruqkzCOd7x">先解决"活得下来"，再考虑加伤。</td>
+      </tr>
+      <tr data-page-node-id="GD46oHLHoMR2OrKCHmOAGE">
+        <td data-page-node-id="xYSKHV6sKuggW5I4gpRDpX">时间</td>
+        <td class="yes" data-page-node-id="ztb3rhGxRYiGsV0aSTeGpO">重复刷同一关拿对应装备。<br data-page-node-id="U0sVfB4wdxfwOKwCFPsgGX">单机版爆率被调高，刷几次基本能出。</td>
+        <td class="no" data-page-node-id="0syORBK4HPBtvcb8dOkRoc">练级。<br data-page-node-id="QMrh95VeITstMH4XaDlgjw">30 级封顶，满级后多刷小怪只有材料价值。</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ========== 6 FAQ ========== -->
+<section id="s6" data-page-node-id="TnNp7SUrzTgSMY2KhEUelD">
+  <div class="sec-title" data-page-node-id="Hu1Evkt5G3DQeqT6xmdBtD"><div class="sec-num" data-page-node-id="73HPowdWesKoMfD4hBbNCC">6</div><h2 data-page-node-id="DGcUaiG22HGSv5SkdHOYvD">老玩家五问</h2></div>
+  <p class="sec-desc" data-page-node-id="WOSzeKWYq9DpkzVtUIm3jG">这五个问题在小黑盒、TapTap、贴吧的回坑帖里反复出现，答案集中放在这里。</p>
+
+  <div class="faq" data-page-node-id="9fTwmvPweZbaeNUPGD1m4I">
+    <div class="qa" data-page-node-id="b1FVKOJA9QaMjfsoMD3EdE">
+      <p class="q" data-page-node-id="AZC5OwUkUdUKbsYaPiiCK2"><span data-page-node-id="P61W575lRdnKtoY3rS5G3G">Q1</span>我页游的号、我的八戒和唐僧呢？</p>
+      <p class="a" data-page-node-id="GEE8KErbQxEwGLWXdwLU6j">都没有。这一版是单机新作，只有悟空一个角色，页游账号也不会继承。官方把它定位成"十四周年怀旧之作"，从头开始是设计的一部分，不是阉割。</p>
+    </div>
+    <div class="qa" data-page-node-id="mBCATZ7DbiM6lEQfumIUyc">
+      <p class="q" data-page-node-id="WBhQAB6WCCScyXeKxllOxg"><span data-page-node-id="zelMwUK3D4F6m1fZ6qteR9">Q2</span>要肝多久？我一天只有一小时。</p>
+      <p class="a" data-page-node-id="kIp6M8xQMYrMXDaDbnvYdd">通关很快。玩家实测的说法是"单机版改动让游戏不再那么费肝了，几小时即可轻松通关"。一天一小时的话，一周内能走完主线，剩下的是刷装备和宠物。</p>
+    </div>
+    <div class="qa" data-page-node-id="YqpGhDGXyqSVA13VCa7prB">
+      <p class="q" data-page-node-id="XwR3Y9LKdYfEO1hPmnGGiw"><span data-page-node-id="6Q6rFMsscqGQDjOfSAdYND">Q3</span>为什么评价两极？我看到有人说"没那味了"。</p>
+      <p class="a" data-page-node-id="Nzi0HXh9o6qbvns4plsk9U">上线 48 小时好评率一度低到 68%。差评集中在两点：一是<b data-page-node-id="7wi49SDS4fgJJsps6EJCyg">内容量偏少</b>（十五关、30 级封顶），二是<b data-page-node-id="HfWTt5J7pNEMsxK8eh2qKz">美术和技术换了新引擎，"感觉"变了</b>。好评集中在"免费、无内购、不逼氪"。<br data-page-node-id="9HZdSZiTwzqlBXPE29Qb5b"><span style="font-size:13.5px;color:#7a6a5a" data-page-node-id="okgptlrUavGT73784Ff4Vk">你截图里那条测评的原话是「端上桌内容太少」——这五个字就是第一条差评的全部内容，它也确实是这版最实在的短板：不是做得不好，是做完了但不多。</span><br data-page-node-id="QBky3oLFwYHAbbGOCs7nxL"><span style="font-size:13.5px;color:#7a6a5a" data-page-node-id="wTTHtnPAitJsn7PKGWOZCK">"少"具体少在哪？另一位老玩家的说法是「他删了很多，造二的图应附带幻境去刷灵丹。坐骑和宠物的培养也缺少很多」。同一批反馈里还有难度断层的抱怨——「噩梦牛魔……战斗力飙到五万多，一般新手三万就过普通牛魔了吧」。<b data-page-node-id="LNpcErAPcOAhHoEE1OHRF6">内容少，曲线却陡</b>，这两件事叠在一起，才是评价分裂的真正原因。</span></p>
+    </div>
+    <div class="qa" data-page-node-id="6SF8qd1727YkPfonV26aoC">
+      <p class="q" data-page-node-id="U6iemZF0xckGPtkzXRYHS1"><span data-page-node-id="Ufa20gRnW09XopPPjrokDY">Q4</span>那到底值不值得玩？</p>
+      <p class="a" data-page-node-id="d3brGFI0tivWqSg7mOF1OE">看你要什么。想要"当年那个手感 1:1 复刻"，会失望；想花一个周末把七魔王篇重走一遍、还不用花钱，这版的性价比没有对手。有位玩家的评价我觉得最准确：<b data-page-node-id="JcM4HiNlUk1AxKo4GOWoCp">"免费单机无内购，绝对值得一试"</b>。</p>
+    </div>
+    <div class="qa" data-page-node-id="HvWQv5rD3IrnKDPK1DavmH">
+      <p class="q" data-page-node-id="Pgz4xlZrhkZK3a2BuO7glN"><span data-page-node-id="NnCMogaxnNfWMKXF7Nd1wP">Q5</span>以后会加其他角色和新地图吗？</p>
+      <p class="a" data-page-node-id="wGGPJh1UnAsrabEpDiGuVw">有可能，但官方没承诺。玩家社区的判断是"后续内容会以 DLC 形式发布，比如其他角色或新地图"。所以别按"等唐僧出了再玩"来规划，现在这版就是完整的一轮体验。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 附录 ========== -->
+<div class="appendix" id="s7" data-page-node-id="dDfxIsH1PiatG6EPBpYtu8">
+  <h2 data-page-node-id="6uNCQhyWGjZi3On6ZzTxxs">资料来源与版本说明</h2>
+  <table class="src" data-page-node-id="cdrJQWzCF3EttPG2ghYVP7">
+    <thead data-page-node-id="akBQp4qEeqvhtzezYaSKiJ"><tr data-page-node-id="MVHUNKJYokKapAlk3BCuf7"><th data-page-node-id="EP4yZfpGUGEkt3yFrYSBKe">内容</th><th data-page-node-id="k7VHTb0DYyABVzi8AYIVwf">来源</th></tr></thead>
+    <tbody data-page-node-id="kAAbQn0HACKCR31feObsGb">
+      <tr data-page-node-id="0sNNaowad44gWaDDxASwL9"><td data-page-node-id="38nog01OEgwRQ5fFf026E4">上线时间、免费无内购、十五关、以悟空为主角</td><td data-page-node-id="Dr7IOcAdMeUwdCCsjbva0d">造梦工作室官方公告（2025-08-15 Steam 上线）</td></tr>
+      <tr data-page-node-id="pKTA4yGXJXyrAWpGHALUE2"><td data-page-node-id="NsCpLRoWiIdjmKEaiaQCH5">30 级封顶、三个隐藏关位置、法宝五行、装备词条、吸血被动、分身流</td><td data-page-node-id="UbnQdiIOylkFs1xbNHH8sL"><a href="https://news.17173.com/content/08232025/181526397.shtml" data-page-node-id="Eeak2OZFB0Sm1wpUlboIdC">17173《造梦西游无双》属性养成及隐藏关卡位置</a>（转 Steam 实测）</td></tr>
+      <tr data-page-node-id="PXPoFaw20h3c9Mrn6C2CQ5"><td data-page-node-id="q1vqsdjE8ID2vkytBchHRZ">变身替代无双爆气、葫芦抓宠、莲花需花瓣、主城与彩蛋、通关时长</td><td data-page-node-id="olTuP1V5uoNfDtLf68ikW6"><a href="https://www.taptap.cn/topic/45729829" data-page-node-id="AeoY9V9Tf11EGLucUU3xFy">TapTap 玩家评测：免费无氪金单机上线 Steam 究竟如何</a></td></tr>
+      <tr data-page-node-id="ixkrzehHmC6saWuUULqxCM"><td data-page-node-id="GcpVcM7K0i6qVBLvxiBNAm">68% 好评率、回坑玩家现状</td><td data-page-node-id="cduKRwcf9ciYUYouwtGAbX">TapTap 社区讨论（上线 48 小时）</td></tr>
+      <tr data-page-node-id="C5mUVDwjz11HyWMyyJ7et5"><td data-page-node-id="XP5Ff5K7H1Ky9YwFJBjlSV">页游原版设定：四角色、水晶宫 S+K 入口、龙王掉落表</td><td data-page-node-id="3rtsGyJfCMJ0zJL7lxTfOP">百度百科《造梦西游七魔王篇》</td></tr>
+      <tr data-page-node-id="LZVq3RD8Fvaz9MGSFk1kHs"><td data-page-node-id="kBgmfLcEBqqXsR0erv9DFf">玩家原话：火猴 / 紫鼠梯度、捕捉道具无图鉴、隐藏关不知怎么进、刷九把出一紫、噩梦牛魔战力跨度、"删了很多"、技能无冷却</td><td data-page-node-id="GH7cLegDKTU0cMRTx7BFRz">小黑盒《造梦老玩家无双深度玩家全面测评新作》《真悔改还是买情怀？》及《DLC 别填数值了》评论区（用户提供截图）</td></tr>
+      <tr data-page-node-id="xzGh21MnzAb4zKmdS1U1S7"><td data-page-node-id="STHvLTeMkgMh4NiMcRzHOk">"选什么宠"是最高频需求（669 赞 / 576 收藏）</td><td data-page-node-id="unHBZNDsH2BcUH60HSwrOf">小黑盒《造梦无双宠物攻略》（用户提供截图）</td></tr>
+      <tr data-page-node-id="iB7BN6fNb5ck6R5Lou4ZwQ"><td data-page-node-id="Mf1jyJmGOXMAqRTlUajLyt">写法参考：惯用语前置、流程箭头、材料来源编号、门槛标注</td><td data-page-node-id="LXnU0rgTTnFq6KRA036Wv9"><a href="https://docs.qq.com/aio/DSkhDbmZ4VVBqVUJs" data-page-node-id="iC8Qh4M6LF0jaEKZLD8ajv">玩家自维护《OL 详解 · 造梦百科》</a></td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="s8" data-page-node-id="VZKGfkhB4ItYiRifQOJchH">附录 B · 素材使用台账</h2>
+
+  <p style="font-size:14.5px;color:var(--ink-soft);margin:8px 0 4px" data-page-node-id="2tAZu4FxtEZVJBV1xcJHpS">
+    这一节回答一个问题：<b data-page-node-id="KwGPZKyLBEF5JdLRM1wgd7">你找的那些素材，到底用在哪了。</b>结论：截图里的 10 条痛点，<b data-page-node-id="vrznhcf5TZ4B7T1MaaMKsT">8 条已经进了正文</b>，1 条转为资源表的一行规则，1 条因为只是玩家推测而没有采用。
+  </p>
+  <p style="font-size:14.5px;color:var(--ink-soft);margin:0 0 8px" data-page-node-id="FanjsK0zgYlEiim8jQ4v8l">
+    先更正我上一轮的判断：这 7 张截图里的评论，<b data-page-node-id="enZ40GBl2mnBXqfAJhe3gF">几乎全是关于 Steam 端游《造梦西游：无双》的，不是手游。</b>证据是其中那篇长测评的作者一直在拿它和"造二"（页游第二代）作对比——「造二的图应附带幻境去刷灵丹」。<b data-page-node-id="FuFWdB6x7eTr9SHEWBj8G9">他就是本文的目标读者：页游老兵，回头玩端游，然后发现少了很多东西。</b>
+  </p>
+  <p style="font-size:14.5px;color:var(--ink-soft);margin:0 0 14px" data-page-node-id="9nw9pVURj3EsZBzem36V0U">
+    素材的价值有两层，很多人只看到第二层：<b data-page-node-id="EOg3H7DZQkFxQqcRBq1oxw">第一层是决定「写什么」</b>——比如"隐藏关不知道怎么进"这条评论，直接决定了坑三要不要存在；这层价值不体现在引用里，但它是选题的地基。<b data-page-node-id="rmdd4JIYkTiMFOAJD6cViv">第二层才是提供「引用句」</b>，也就是正文里那些带引号的原话。下面逐条交代去向。
+  </p>
+
+  <style>
+    .ledger{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;
+      box-shadow:0 1px 3px rgba(0,0,0,.04);font-size:13.5px;margin-top:10px}
+    .ledger th{background:#5b4b3c;color:#fff;text-align:left;padding:11px 14px;font-weight:600;font-size:13px}
+    .ledger td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top;line-height:1.65}
+    .ledger tr:nth-child(even) td{background:#fffcf5}
+    .ledger .id{color:var(--gold);font-weight:700;white-space:nowrap;width:42px}
+    .use{color:#3f7d55;font-weight:700}
+    .drop{color:#b8342a;font-weight:700}
+    .shift{color:#b8862f;font-weight:700}
+    .ver{font-size:12px;color:var(--ink-soft);white-space:nowrap}
+  </style>
+
+  <table class="ledger" data-page-node-id="8VXF1SKr5z9g1RCXk0ff2P">
+    <thead data-page-node-id="z1q1X5Syx3Ov4siAaWHBnf"><tr data-page-node-id="r9fpmwFUjxUONXCU20FmrJ"><th data-page-node-id="LAsOcEnLE7a6KkhRGUNwbq">编号</th><th data-page-node-id="7nQjgInYge3k2dwi5tfRhf">素材内容</th><th data-page-node-id="IRQYZIogOaAkqoWg2pK5u2">版本归属</th><th data-page-node-id="DXKGsmHSW3cW2WeqGpsqBW">处理</th><th data-page-node-id="IuYoccvVyndmIfjlnA5A7i">去向</th></tr></thead>
+    <tbody data-page-node-id="2ijkHWPHE9Hm0n7iWo8noz">
+      <tr data-page-node-id="t1l2CKEk0dSiDC9Cm6Icpw">
+        <td class="id" data-page-node-id="3SziWbBAKVVACZts8R0z6d">A1</td>
+        <td data-page-node-id="0Lw9GFax13M58Dz0qqWcUk">「第二章就原形毕露了，正常人要刷九把才能出一个紫色装备是何意味」</td>
+        <td class="ver" data-page-node-id="HrTWbRkBUaL7Qwd8BOhQlM">端游 · S1</td>
+        <td class="use" data-page-node-id="Xig5nST4NTuJ9vIB8icphN">采用</td>
+        <td data-page-node-id="G75ceKQcBDQ3X0jAYywEIC"><b class="use" data-page-node-id="3Bc8Ee3pwrcs5iNFemHsaJ">已入正文 · 坑二</b>。作为"刷"的真实成本证据——和 TapTap 的"几小时通关"并置，呈现口碑分歧。</td>
+      </tr>
+      <tr data-page-node-id="XfnZI89BtDxlK3sK5t93n1">
+        <td class="id" data-page-node-id="B6Aeij6kLiyP13xyZYMnQD">A2</td>
+        <td data-page-node-id="Bn3r0rGzKqJ72ianLgIZVY">「噩梦牛魔……战斗力飙到五万多，一般新手三万就过普通牛魔了吧，剩下一万多你给我补啊」</td>
+        <td class="ver" data-page-node-id="EqFtHEbG3AnCZmBLijByZd">端游 · S1</td>
+        <td class="use" data-page-node-id="MPDPN5mZiUzxmVPsNCVzHC">采用</td>
+        <td data-page-node-id="0P6aPwyYcIo3Y7iyKUuFAv"><b class="use" data-page-node-id="2OSgaOvwELInbhDPUIWdzl">已入正文 · FAQ Q3</b>。难度曲线断层的实例，也是"内容太少但曲线很陡"这一矛盾的来源。</td>
+      </tr>
+      <tr data-page-node-id="bYRkE75M9nS2l7KRF3IMot">
+        <td class="id" data-page-node-id="LpoAXJCM73tHZy2KzN7NK7">A3</td>
+        <td data-page-node-id="AhGHrjBHwswcSlGjBeFwuy">「他删了很多，造二的图应附带幻境去刷灵丹。坐骑和宠物的培养也缺少很多」</td>
+        <td class="ver" data-page-node-id="JxF8g6QSnMlHhDCvvfYXat">端游 · S1</td>
+        <td class="use" data-page-node-id="BCSNCEJ07wTHAHSaFE2el1">采用</td>
+        <td data-page-node-id="GiR4mogOsEJFU7RwDyJqgr"><b class="use" data-page-node-id="aiabYjpwhe1DozuaYpJNsp">已入正文 · FAQ Q3</b>。老玩家说的"删了很多"具体指什么，这条给了答案：相对造梦二少了幻境、灵丹、坐骑宠物深度。</td>
+      </tr>
+      <tr data-page-node-id="pyjIsXde7qtLpZ0AYA2K3j">
+        <td class="id" data-page-node-id="qSYErUX7jpNrwHAPSZnBdB">A4</td>
+        <td data-page-node-id="H3iDTkdH508J2AdUi5ZGtC">「本质还是个刷子游戏……不刷你又打不过去……只有无奈的回头刷装备刷材料」</td>
+        <td class="ver" data-page-node-id="RGfPVi5t3oehNahI9jptQU">端游 · S2</td>
+        <td class="use" data-page-node-id="WcFfNasLDXug5GLHkI5ufH">采用</td>
+        <td data-page-node-id="fi1jesFyDCCk3FZHb1C72y"><b class="use" data-page-node-id="62pJAZLkSkI9ClGCYxtwud">已入正文 · 坑二</b>。核心引用。</td>
+      </tr>
+      <tr data-page-node-id="9zHTE8yuZbK4XM8m90Y7G7">
+        <td class="id" data-page-node-id="ydqvq1hdhFdf9xFFZCWxiw">A5</td>
+        <td data-page-node-id="drGj7UZgMbYQRuORL5fxPh">「隐藏关不是误打误撞或者去查网游，大部分人不知道怎么进」</td>
+        <td class="ver" data-page-node-id="rwaDezfCcaQ5BI7qp3nCOH">端游 · S2</td>
+        <td class="use" data-page-node-id="pFqG8ZacBrc8dSc09A4WZw">采用</td>
+        <td data-page-node-id="kewTydRrGyKos1wZJttuE4"><b class="use" data-page-node-id="iZ9zSDzzJcWahDDSuH2VRD">已入正文 · 坑三</b>。坑三的<b data-page-node-id="HiBRkdvTqLShi6qqNg1Cgs">立项依据</b>，正文里作为玩家原话引用。</td>
+      </tr>
+      <tr data-page-node-id="pYpBhrGo9TEZMOanmEzkQj">
+        <td class="id" data-page-node-id="zC0P8snW0qTUlxVamrdFkD">A6</td>
+        <td data-page-node-id="wHbI8B7K0Dgv1i1N8yfiWu">「教程指引抓火猴，但火猴其实强度一般……三大常驻火猴、蛇、紫鼠中，目前紫鼠是最好的」</td>
+        <td class="ver" data-page-node-id="OSptYvxpPuhlHJh9ervZen">端游 · S2</td>
+        <td class="use" data-page-node-id="QsFGpyCtEsfyqjmDrSEqHa">采用</td>
+        <td data-page-node-id="fKnmrBuEizZEHixkgzNl8B"><b class="use" data-page-node-id="l28RKEttmiikjSHVnInVHc">已入正文 · 路线 + 资源表</b>。直接改写了抓宠顺序：教程给的先凑用，紫鼠才是主力。</td>
+      </tr>
+      <tr data-page-node-id="14q8EqR0KeGcifvmDpUXvI">
+        <td class="id" data-page-node-id="4f137Gn8Fl50Fn5FgVaifl">A7</td>
+        <td data-page-node-id="xeBh9AGpHSsffc58gzZQiP">「我认定道具会在神兽森林掉落，于是开始了几十丈的刷道具之旅……道具没有图鉴，介绍没有来源」</td>
+        <td class="ver" data-page-node-id="cUFJOaXWFzFoGw2ZkDu3Et">端游 · S2</td>
+        <td class="use" data-page-node-id="Q1IzE4r87gmAatOqLCVMYL">采用</td>
+        <td data-page-node-id="6913Nb8hg2hkb7F4QKCJH2"><b class="use" data-page-node-id="dyLGdsmjsYgydyaPDDW3Lm">已入正文 · 资源表</b>。资源表"捕捉道具"一行的"不要浪费在"就来自这里：别凭猜测刷图。</td>
+      </tr>
+      <tr data-page-node-id="GHnrlkWIFCDQWmllhtCw68">
+        <td class="id" data-page-node-id="xSgDlKRDRcMYRQ8Hqsj4BE">A8</td>
+        <td data-page-node-id="qiZIVu5uprP5Yri6CZ5CAz">「捕捉后养成要花很多材料……不断抓宠物抓坐骑放生来刷新随机养成道具」</td>
+        <td class="ver" data-page-node-id="Hl2gIFGmidTBcMLeQBGorz">端游 · S2</td>
+        <td class="shift" data-page-node-id="oMTeq77pTpHlUckZ89Gqyk">转用</td>
+        <td data-page-node-id="jy1JeR5yJUnEqDIZyqElsN">已入资源表「时间」行——把时间从"反复放生刷随机词条"挪到"定向刷装备"。</td>
+      </tr>
+      <tr data-page-node-id="I5vSYBOechA7DDDl21CgFX">
+        <td class="id" data-page-node-id="f8aTQ2uFBo0alcXfKmPB5p">A9</td>
+        <td data-page-node-id="78M2CuIjjCKSQcyDcu29fj">「后续唐僧免费，其他角色八戒、沙僧、小白龙等大概率收费」</td>
+        <td class="ver" data-page-node-id="T5LhvIaqIUbOJw3VATTRyd">端游 · S2</td>
+        <td class="drop" data-page-node-id="gJtnZDVTkq1F1SwpM2HSdN">不采用</td>
+        <td data-page-node-id="F4hggCMVqyErryywHtxcv8">纯属玩家推测。FAQ Q5 只用"社区判断"的措辞写 DLC 可能性，不作事实陈述。</td>
+      </tr>
+      <tr data-page-node-id="t6Zn4OGldUl4jl7ApUZIQz">
+        <td class="id" data-page-node-id="bTOFci3qkhx83SIpFShI86">A10</td>
+        <td data-page-node-id="GLmSu2CxkO7ddlYfhShOkp">「所有技能都没有冷却，只有最关键的烈焰闪有冷却」「人物手感很差，跑起来慢吞吞」</td>
+        <td class="ver" data-page-node-id="glYzxbF3c5dn7gjHsctL6m">端游 · S4</td>
+        <td class="use" data-page-node-id="eU01OGtDpE78BEMksnskAP">采用</td>
+        <td data-page-node-id="f113ijJpHUqdhn5BGCR9bf"><b class="use" data-page-node-id="lA28ekeSFuXtEI01HCmyoT">已入正文 · 记忆校准第 7 条</b>。这条对老玩家尤其重要：页游的技能是有 CD 的，端游几乎无 CD，节奏完全不同。</td>
+      </tr>
+      <tr data-page-node-id="eSFauz55ELuybnyjahwlcA">
+        <td class="id" data-page-node-id="gjfloc6pqXXnM1ym8gPQkZ">B1</td>
+        <td data-page-node-id="mYvcv0BhSqZFufr1M9EcG9">《OL 详解 · 造梦百科》全文（约 11.7 万字）</td>
+        <td class="ver" data-page-node-id="DhLLYVz2ZfegEMJGKkUR8i">OL 专版</td>
+        <td class="shift" data-page-node-id="grODHg8kFBSGl54fVdwp7z">不搬内容，作三用</td>
+        <td data-page-node-id="2ulPiGht6kgQ2YPXb7ZTr1">① <b data-page-node-id="yze7QIXchzFQD95i7DqlTf">文风范本</b>——惯用语前置、箭头流程、来源编号全部照搬；② <b data-page-node-id="Fg7m4eRTfsGvwW54vcxQc3">进阶阅读外链</b>——放在资料来源里；③ <b data-page-node-id="QogklFcdlw979fFcPPHuVC">反证</b>——它证明"资料层已有人做完，缺的是入口层"，本文的定位由此确立。</td>
+      </tr>
+      <tr data-page-node-id="DLaB7wj5rjSTcUHZOZrkPz">
+        <td class="id" data-page-node-id="GYNDSf1DsbIBLtzWHCbu4e">C1–C4</td>
+        <td data-page-node-id="ueG8val6ciMioiOFEMzmEw">早期检索所得（OL/造梦4）：元宝攒着买打折宠、9000 元宝抽时装卡青狮王、灵魂升经文、教官带九尾 / 多倍战</td>
+        <td class="ver" data-page-node-id="FRoGd9OG46kyxr5Z4CGOqz">OL / 造梦4</td>
+        <td class="drop" data-page-node-id="9iHGw1nAm757mWXHMAKgAt">不采用</td>
+        <td data-page-node-id="05hkLgyx6L2RCZc2wkCFN5">端游无点券、无元宝、无经文、无组队次数机制，整组失去作用对象。只保留一条底层原则（资源不要摊平）进入资源表"集中喂一只"那行。</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="warn" style="margin-top:18px" data-page-node-id="ECv6ES4Nc4WUb8KSDzk29y">
+    <b data-page-node-id="jc8LYPsEzmEB1jCjlxrdrG">用这批素材，必须分清"事实"和"修辞"。</b>「第二章要刷九把才出一件紫」是<b data-page-node-id="eCeZFSIX4BLWJhmPNpOU3F">事实</b>，可以写成断言；「这个游戏又叫宠物无双」是<b data-page-node-id="gLKcSuEKkhvDbqRNiRZwo7">修辞</b>，只能写成"有玩家认为"。同理，「噩梦牛魔五万战力」是某一次的实测数值，版本一更新就可能变；「他删了很多」是相对体感，取决于你拿它跟造梦二比。
+    <br data-page-node-id="hptgvgmAwBVxH1Bn8LV2ac"><br data-page-node-id="UE8zsKFOUqKB52MFNJHTGs">所以正文的处理原则只有一条：<b data-page-node-id="6XT9fXoaZ1flMoKguDpYVF">可验证的写死，主观的标明是谁说的。</b>这也是这篇东西和"百度抄一段"的区别所在。
+  </div>
+
+  <p class="note" data-page-node-id="SfIEZzEF2TEj0eTk8lDX7w">
+    说明：本文为老玩家经验整理，非官方攻略。端游处于持续更新状态，具体数值、掉落表与关卡设计以你所在版本为准。文中"实测"均引自第三方玩家攻略或评测，未做二次验证；如与你实际游玩不符，以你的实测为准。本文不构成任何消费建议（该版本本身无内购）。
+  </p>
+
+  <div class="sign" data-page-node-id="Kdml07CLGHZ2HuexBzDEv9">
+    <b data-page-node-id="znLee8kOYG9U2BcExVbmJW">给读者的说明：</b>小编是页游老兵转端游，本文按"先校准认知、再给路线、最后给资源分配"的顺序写。如果哪一条和你实测不一致，欢迎指出来——尤其是隐藏关位置和掉落表这两块，版本更新最容易让它们过期。合集见评论区置顶。
+  </div>
+</div>
+
+<footer data-page-node-id="gXqayPkZW33t36LQ7f5NbG">《造梦西游：无双》老兵迁移指南 · 页游 → 端游 · 整理于 2026-12</footer>
+
+</div>
+
+
+
+</body></html>

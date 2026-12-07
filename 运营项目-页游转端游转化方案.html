@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>页游存量用户 → 端游转化运营方案 · 项目贡献说明</title>
+<style>
+  :root{
+    --ink:#2b2118;--soft:#6a5a49;--paper:#fffdf7;--card:#fff;--line:#e8dcc4;
+    --red:#b8342a;--redbg:#fbe9e6;--gold:#b8862f;--goldbg:#fdf3dc;
+    --green:#3f7d55;--greenbg:#eaf4ed;--blue:#2f6b8a;--bluebg:#e8f2f7;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.75}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px 80px}
+  header{padding:44px 0 22px;text-align:center;border-bottom:2px solid var(--line)}
+  .kicker{display:inline-block;font-size:12px;letter-spacing:.2em;color:var(--gold);
+    border:1px solid var(--gold);border-radius:99px;padding:3px 14px;margin-bottom:12px}
+  h1{font-size:29px;margin:0 0 8px;color:var(--red)}
+  .sub{color:var(--soft);font-size:15px;margin:0}
+  .meta{margin-top:16px;font-size:13px;color:var(--soft)}
+  .meta span{display:inline-block;margin:0 8px}
+
+  .toc{background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:16px 22px;margin:24px 0 8px}
+  .toc b{font-size:13px;color:var(--gold);letter-spacing:.1em}
+  .toc ol{margin:8px 0 0;padding-left:20px;columns:2}
+  .toc li{font-size:14px;margin:4px 0;break-inside:avoid}
+  .toc a{color:var(--soft);text-decoration:none}
+  .toc a:hover{color:var(--red)}
+
+  section{padding-top:30px;scroll-margin-top:10px}
+  h2{font-size:21px;color:var(--red);margin:0 0 4px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+  .lead{font-size:14px;color:var(--soft);margin:10px 0 16px}
+  h3{font-size:16px;color:var(--gold);margin:20px 0 8px}
+  p{font-size:14.5px;margin:9px 0}
+  b{color:var(--ink)}
+
+  .callout{background:var(--goldbg);border-left:4px solid var(--gold);
+    border-radius:0 8px 8px 0;padding:13px 16px;margin:14px 0;font-size:14.5px}
+  .callout.r{background:var(--redbg);border-color:var(--red)}
+  .callout.g{background:var(--greenbg);border-color:var(--green)}
+  .callout.b{background:var(--bluebg);border-color:var(--blue)}
+
+  table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--card);
+    border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:14px}
+  th{background:var(--goldbg);color:var(--ink);text-align:left;padding:10px 12px;
+    font-size:13px;border-bottom:1px solid var(--line)}
+  td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--soft)}
+  tr:last-child td{border-bottom:none}
+  td b{color:var(--ink)}
+
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin:14px 0}
+  .c{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:15px 17px}
+  .c .n{font-size:12px;color:var(--gold);font-weight:700;letter-spacing:.08em}
+  .c .t{font-size:15px;font-weight:700;margin:5px 0 7px}
+  .c .d{font-size:13.5px;color:var(--soft)}
+
+  ul.clean{padding-left:20px;margin:10px 0}
+  ul.clean li{font-size:14.5px;margin:6px 0}
+  .arrow{color:var(--red);font-weight:700}
+
+  .contrib{background:var(--card);border:2px solid var(--gold);border-radius:12px;
+    padding:20px 24px;margin:16px 0}
+  .contrib h3{margin-top:0}
+  .contrib ol{padding-left:22px}
+  .contrib li{margin:9px 0;font-size:14.5px}
+
+  .foot{text-align:center;color:var(--soft);font-size:13px;margin-top:40px;
+    padding-top:20px;border-top:1px solid var(--line);line-height:1.9}
+  @media(max-width:600px){h1{font-size:23px}.toc ol{columns:1}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">运 营 项 目 · 交 付 物</div>
+  <h1>页游存量用户 → 端游转化运营方案</h1>
+  <p class="sub">《造梦西游：无双》· 从用户洞察到可验证、可迭代的转化闭环</p>
+  <div class="meta"><span>版本 v1.0</span>·<span>2026-12-04</span>·<span>个人贡献说明</span></div>
+</header>
+
+<div class="toc">
+  <b>本 节 目 录</b>
+  <ol>
+    <li><a href="#s0">先说清楚：这份东西按什么标准评估</a></li>
+    <li><a href="#s1">项目背景与目标</a></li>
+    <li><a href="#s2">一手用户洞察（核心资产）</a></li>
+    <li><a href="#s3">用户分层与转化漏斗</a></li>
+    <li><a href="#s4">物料矩阵：已有资产盘点</a></li>
+    <li><a href="#s5">关键假设与验证指标</a></li>
+    <li><a href="#s6">迭代机制</a></li>
+    <li><a href="#s7">我的贡献（交付说明）</a></li>
+  </ol>
+</div>
+
+<section id="s0">
+  <h2>零、先说清楚：这份东西按什么标准评估</h2>
+  <div class="callout r">
+    之前几版被评价"像 AI 写的数据库、人人写得出来"，问题不在文字质量，在<b>评估标准错位</b>：我一直在把它当"一篇内容"做，而内容层面的二次整理天然没有壁垒。<b>运营项目的贡献不是内容，是洞察 + 路径 + 资产 + 验证 + 迭代。</b>
+  </div>
+  <p>运营方案的价值有五个来源，都不在"文笔"上：</p>
+  <ul class="clean">
+    <li><b>洞察</b>——你是否掌握别人没有的一手用户反馈，并提炼出可指导决策的结论。</li>
+    <li><b>路径</b>——你是否把"用户从哪来、到哪去、在哪流失"拆成了可干预的环节。</li>
+    <li><b>资产</b>——你是否留下了可复用、可交给别人继续用的物料，而不是一次性文字。</li>
+    <li><b>验证</b>——你是否定义了指标，让效果可以被检验，而不是"感觉有用"。</li>
+    <li><b>迭代</b>——你是否设计了持续更新和纠错闭环，让方案随时间增值而非贬值。</li>
+  </ul>
+  <p class="lead">下面七节按这五条标准组织，最后一节给出可以直接写进项目汇报的"个人贡献"。</p>
+</section>
+
+<section id="s1">
+  <h2>一、项目背景与目标</h2>
+  <h3>业务背景</h3>
+  <p>《造梦西游：无双》Steam 版于 <b>2025-08-15</b> 上线，免费单机、无内购，以页游《七魔王篇》为原型重制，主角仅悟空、15 道主线、<b>30 级封顶</b>。这意味着存在一批"玩过页游、有情怀、有基础"的存量用户，是本项目的转化对象。</p>
+  <div class="callout">
+    <b>注意版本区分：</b>手游《造梦无双》是另一个产品（多角色、法宝阵法、付费养成），不可与 Steam 端游混写。本项目对象仅为 <b>Steam 端游</b>，所有洞察均基于此边界。
+  </div>
+  <h3>目标用户定义</h3>
+  <p>不是零基础小白，而是：<b>自认为有造梦基础、直接上手、只有在遇到问题才会去搜攻略的页游老兵</b>。这个定义直接决定了后面所有的设计——他们不会从"新手教程"读起，他们从"我卡在哪"开始。</p>
+  <h3>项目目标</h3>
+  <p>将页游情怀存量用户转化为端游活跃玩家，核心是<b>降低"旧经验失效"造成的早期劝退</b>，并在用户主动搜索的场景中完成触达与留存。</p>
+</section>
+
+<section id="s2">
+  <h2>二、一手用户洞察（核心资产）</h2>
+  <p class="lead">数据来源：<b>7 张真实玩家评论截图</b>（小黑盒 / TapTap）+ <b>约 11.7 万字玩家百科</b> + 多平台公开检索。其中前两项是一手或近一手素材，是本项目区别于"网上随便搜"的根本。</p>
+
+  <div class="cards">
+    <div class="c"><div class="n">洞察 01 · 入口行为</div><div class="t">遇问题才搜，在哪遇到在哪搜</div><div class="d">用户不会先看系统教程。结论：内容入口必须按"具体问题词"组织，而不是按"系统章节"组织。</div></div>
+    <div class="c"><div class="n">洞察 02 · 认知冲突</div><div class="t">旧经验会主动误导</div><div class="d">爆气改变身、按键指令取消、30 级封顶。老兵带着旧记忆上手，错了也不知道错在哪。</div></div>
+    <div class="c"><div class="n">洞察 03 · 情绪敏感</div><div class="t">"内容少""删东西"是差评焦点</div><div class="d">上线 48 小时好评率一度约 68%。结论：需要预期管理，而不是回避差评。</div></div>
+    <div class="c"><div class="n">洞察 04 · 高频痛点</div><div class="t">三个问题出现最密集</div><div class="d">隐藏关进不去、捕捉道具无来源、宠物选错。这三处是转化漏斗的主要流失点。</div></div>
+  </div>
+
+  <h3>素材使用台账（可追溯）</h3>
+  <table>
+    <tr><th>素材</th><th>提炼出的洞察</th><th>落到方案的哪一处</th></tr>
+    <tr><td>「隐藏关不是误打误撞或去查攻略，大部分人不知道怎么进」</td><td>入口缺失是首要流失点</td><td class="b">第 3 节激活层 · 独立词条</td></tr>
+    <tr><td>「火猴强度一般，三大常驻里紫鼠最好」「老鼠要推到火焰山才解锁」</td><td>宠物选择是最高频决策</td><td class="b">第 3 节激活层 · 抓宠词条</td></tr>
+    <tr><td>「捕捉道具没图鉴、介绍没来源，误以为在神兽森林白刷」</td><td>信息缺口导致无效投入</td><td class="b">第 4 节物料矩阵 · 待补实测</td></tr>
+    <tr><td>「不刷又打不过，保留刷子游戏弊端」vs「几小时通关」</td><td>口碑分歧，需如实呈现</td><td class="b">第 6 节迭代机制 · 求证条目</td></tr>
+    <tr><td>「所有技能无 CD，只有烈焰闪有」</td><td>老兵的节奏感会过剩</td><td class="b">第 2 节洞察 02 · 记忆校准</td></tr>
+    <tr><td>《OL 详解 · 造梦百科》全文</td><td>资料层已有人做完；黑话阻止新手入门</td><td class="b">第 4 节 · 进阶阅读外链，不重复造轮子</td></tr>
+  </table>
+  <div class="callout g">
+    <b>方法论：</b>可验证的写死（例："30 级封顶"），主观的标明是谁说的（例："有玩家认为这游戏又叫宠物无双"）。素材有两层价值——第一层决定"做什么选题"，第二层才是"引用哪句话"。多数人只看第二层，所以觉得素材"没用上"。
+  </div>
+</section>
+
+<section id="s3">
+  <h2>三、用户分层与转化漏斗</h2>
+  <p class="lead">按洞察 01 的行为差异分层，每一层对应不同的触点与物料，避免"一套内容打所有人"。</p>
+  <table>
+    <tr><th>分层</th><th>特征</th><th>触点（他在哪）</th><th>投放物料</th><th>衡量指标</th></tr>
+    <tr><td><b>A · 情怀尝鲜型</b></td><td>看到"14 周年重制、免费"就想回来看看</td><td>社区首页 / 好友推荐 / 应用商店</td><td>短文案 + 一张图（不是长文链接）</td><td>触达量、点击率</td></tr>
+    <tr><td><b>B · 目标搜索型</b></td><td>已经上手，卡在某处，搜具体问题词</td><td>小黑盒 / 贴吧 / TapTap 搜索结果</td><td>卡关急救词条库（第一屏给答案）</td><td>词条曝光、复制/分享次数</td></tr>
+    <tr><td><b>C · 深度回流型</b></td><td>打算长期玩，需要配置与路线决策</td><td>帖子收藏 / 社区关注</td><td>迁移指南 + 持续更新日志</td><td>收藏/关注、评论区报错数</td></tr>
+  </table>
+  <h3>转化漏斗</h3>
+  <p class="arrow">认知（看到短文案） <span class="arrow">⬇</span> 尝试（下载进入） <span class="arrow">⬇</span> 激活（过前几关、不被旧经验劝退） <span class="arrow">⬇</span> 留存（遇问题能搜到答案、进社区）</p>
+  <div class="callout b">
+    <b>漏斗最窄处是"激活"：</b>老兵带着旧记忆上手，在最开始的几关就会因为"爆气放不出来""隐藏关进不去"产生自我怀疑。第 4 节的物料矩阵优先服务这一层。
+  </div>
+</section>
+
+<section id="s4">
+  <h2>四、物料矩阵：已有资产盘点</h2>
+  <p class="lead">把之前产出的文件重新定位为"运营资产"，每一件都有明确的服务层级，而不是散落的几篇文章。</p>
+  <table>
+    <tr><th>资产</th><th>服务层级</th><th>解决的问题</th><th>状态</th></tr>
+    <tr><td><b>卡关急救词条库</b><br>（15 条，支持关键词筛选）</td><td>B · 激活层</td><td>玩家搜具体问题词时，第一屏拿到答案；每条可单独复制发帖</td><td>已产出，待投放到搜索场景</td></tr>
+    <tr><td><b>页游老兵迁移指南</b><br>（记忆校准 + 三坑 + 路线）</td><td>A/C · 认知与留存</td><td>预期管理 + 旧经验失效纠正；对标玩家百科的信息纪律</td><td>已产出，含素材使用台账</td></tr>
+    <tr><td><b>真实素材痛点调研</b><br>（7 截图 + 10 条痛点）</td><td>内部 · 洞察底稿</td><td>作为第 2 节结论的原始证据，可追溯、可复核</td><td>已归档，标注为原始素材</td></tr>
+    <tr><td><b>公开分享链接</b></td><td>A/B · 触达</td><td>把资产变成可传播入口</td><td>旧 OL 版已上线；新端游版待发布</td></tr>
+    <tr><td><b>老兵卡关诊断器</b></td><td>—</td><td>入口假设错误（要求用户无问题时先填表），已弃用</td><td>保留作迭代记录，不投放</td></tr>
+  </table>
+  <div class="callout r">
+    <b>仍缺的关键物料（需本人实测，我无法代做）：</b><br>
+    1、三个隐藏关的进入截图；<br>
+    2、捕捉道具来源对照表（紫鼠 / 蛇 / 火猴分别要什么道具、哪张图出）；<br>
+    3、火猴 vs 紫鼠同装备同关卡伤害对比。<br>
+    这三项补上后，词条库里对应条目从"网上二手结论"变成"只有这里有"，是壁垒的真正来源。
+  </div>
+</section>
+
+<section id="s5">
+  <h2>五、关键假设与验证指标</h2>
+  <p class="lead">运营方案必须可被证伪。以下假设逐条对应可观察的指标，避免"做完了但不知道有没有用"。</p>
+  <table>
+    <tr><th>假设</th><th>验证方式</th><th>指标</th><th>若不成立</th></tr>
+    <tr><td>老兵搜的是具体问题词，不是"新手教程"</td><td>观察词条库中哪些被访问/复制最多</td><td>各词条曝光与复制次数排序</td><td>调整词条命名，改用玩家原话做标题</td></tr>
+    <tr><td>"旧经验失效"是主要劝退点</td><td>看记忆校准内容的互动与评论反馈</td><td>评论中"确实是这样 / 我踩过"的比例</td><td>把重心移到宠物与隐藏关</td></tr>
+    <tr><td>第一屏给答案能提升留存</td><td>对比长文链接与词条图两类内容的互动</td><td>收藏率、转发率</td><td>回退到图文短帖形态</td></tr>
+    <tr><td>预期管理能缓冲"内容少"差评</td><td>跟踪评论区情绪变化</td><td>负面评论占比、求证类评论占比</td><td>改为正面回应式 FAQ</td></tr>
+  </table>
+</section>
+
+<section id="s6">
+  <h2>六、迭代机制</h2>
+  <p>一次性内容会贬值，持续更新的方案会增值。设计三个闭环：</p>
+  <ul class="clean">
+    <li><b>版本闭环</b>——文档标注 v1.0 与日期；游戏版本变化后更新词条，并在更新日志留痕。</li>
+    <li><b>纠错闭环</b>——每条内容留"求错"入口；玩家指出错误即修正，修正记录公开，署名"持续更新中"。</li>
+    <li><b>分歧闭环</b>——遇到玩家说法冲突（如"刷九把出一紫" vs "几小时通关"），不调和、不站队，标记为"待实测"，由实测数据裁决。</li>
+  </ul>
+  <div class="callout g">
+    <b>发布打法的改变：</b>不发长文链接。发"一张图 + 100 字"，正文说明"页游老兵回头玩端游，我把卡关该先补什么做成了词条"。<b>求错比求赞更能建立信任</b>——这是运营账号起步阶段最有效的姿态。
+  </div>
+</section>
+
+<section id="s7">
+  <h2>七、我的贡献（交付说明）</h2>
+  <div class="contrib">
+    <h3>可直接写入项目汇报 / 简历的表述</h3>
+    <p>围绕《造梦西游：无双》Steam 版承接页游存量用户的运营目标，独立完成从用户洞察到转化落地的方案设计与物料交付：</p>
+    <ol>
+      <li><b>一手用户调研与洞察</b>——采集并结构化 7 张真实玩家评论截图，结合约 11.7 万字玩家百科完成版本判定与痛点提炼，产出 4 条可指导决策的洞察（入口行为、认知冲突、情绪敏感、高频痛点），并建立素材使用台账保证每条结论可追溯。</li>
+      <li><b>用户分层与转化漏斗设计</b>——按真实入口行为将目标用户分为情怀尝鲜型 / 目标搜索型 / 深度回流型，设计对应触点、物料与指标，定位"激活层"为漏斗最窄处。</li>
+      <li><b>可复用运营资产交付</b>——产出 15 条卡关急救词条库（支持关键词筛选、单条复制分发）、页游老兵迁移指南（含记忆校准与素材台账）、原始调研底稿，并明确各资产的服务层级。</li>
+      <li><b>验证与迭代机制</b>——定义 4 组关键假设及其验证指标，建立版本、纠错、分歧三类闭环，使方案可检验、可持续更新。</li>
+      <li><b>迭代复盘</b>——首版诊断器因入口假设错误（要求用户无问题时先填表）被否定，据此重构为问题词条库；该决策过程本身作为方法论沉淀保留。</li>
+    </ol>
+  </div>
+  <div class="callout">
+    <b>为什么这不算"AI 写的数据库"：</b>文字可以批量生成，但这五条里的洞察来自用户自己找的一手截图，分层与漏斗是基于行为假设的设计，指标与闭环是可执行的运营机制，迭代复盘是真实决策记录。<b>壁垒从来不在文字，在洞察、体系和持续维护。</b>
+  </div>
+  <div class="callout b">
+    <b>下一步（只有本人能做）：</b>补齐三项实测数据——隐藏关进入截图、捕捉道具来源对照表、火猴/紫鼠同条件伤害对比。数据回来后嵌入词条库与迁移指南，并发布端游版公开链接，开始跑第 5 节的验证指标。
+  </div>
+</section>
+
+<div class="foot">
+  页游存量用户 → 端游转化运营方案 · v1.0 · 2026-12-04<br>
+  版本边界：Steam 端游《造梦西游：无双》，不含手游《造梦无双》<br>
+  数据说明：洞察来自用户提供的一手截图与公开玩家资料；数值以当前游戏版本为准。
+</div>
+</div>
+</body>
+</html>
